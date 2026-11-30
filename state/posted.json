@@ -72,7 +72,17 @@
   "72c3575d2d77a640": 1796041846.9532273,
   "c916836e48f47454": 1796041848.1041412,
   "e82d1084df9211b5": 1796041849.045427,
-  "afff92e682a12654": 1796041850.1289594
+  "afff92e682a12654": 1796041850.1289594,
+  "67713a471bb61afd": 1796048208.1481597,
+  "62402b279a63d630": 1796048208.4771974,
+  "82057cee40a43f56": 1796048208.609522,
+  "6f9e0a8258c47418": 1796048208.8671782,
+  "36b644d08892c711": 1796048208.970999,
+  "d3a5241cd7a726c7": 1796048209.121332,
+  "a14f244207fd543e": 1796048209.1557784,
+  "c6e86ea25d19e72a": 1796048210.4223294,
+  "ef94a2598449ef17": 1796048215.2361653,
+  "b9edc53c5dcf0b55": 1796048216.2010443
  },
  "posts": [
   {
@@ -108,6 +118,13 @@
    "title": "Sensex, Nifty Surge Over 2% As Bulls Return To Dalal Street; Nifty Rebounds 14% In Nov",
    "headline": "Sensex and Nifty surge over two percent in market rally",
    "file": "20261130-180051-afff92.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796048217.9400516,
+   "title": "Nifty Outlook for December 1: Index closes above 26,000 after 10 months; analysts see 27,000 in sight",
+   "headline": "Nifty closes above 26,000 for the first time in ten months",
+   "file": "20261130-194657-b9edc5.jpg",
    "status": "dry-run"
   }
  ]
