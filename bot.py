@@ -329,6 +329,17 @@ def ig_publish(image_url, caption, alt):
     return r.json()["id"]
 
 
+def cmd_merge_state(local_path):
+    """Merge this run's state into the latest state on GitHub (so overlapping runs never clash)."""
+    local = json.loads(Path(local_path).read_text())
+    remote = load_state()
+    seen = {**remote.get("seen", {})}
+    for k, v in local.get("seen", {}).items():
+        seen[k] = max(v, seen.get(k, 0))
+    posts = {(p["ts"], p.get("file")): p for p in remote.get("posts", []) + local.get("posts", [])}
+    save_state({"seen": seen, "posts": sorted(posts.values(), key=lambda p: p["ts"])})
+
+
 def cmd_refresh_token():
     r = requests.get("https://graph.instagram.com/refresh_access_token", timeout=30,
                      params={"grant_type": "ig_refresh_token", "access_token": os.environ["IG_ACCESS_TOKEN"]})
@@ -338,5 +349,8 @@ def cmd_refresh_token():
 
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
-    {"prepare": cmd_prepare, "publish": cmd_publish, "refresh-token": cmd_refresh_token}.get(
-        cmd, lambda: sys.exit(__doc__))()
+    if cmd == "merge-state":
+        cmd_merge_state(sys.argv[2])
+    else:
+        {"prepare": cmd_prepare, "publish": cmd_publish, "refresh-token": cmd_refresh_token}.get(
+            cmd, lambda: sys.exit(__doc__))()
