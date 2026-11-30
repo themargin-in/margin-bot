@@ -106,7 +106,9 @@
   "861b58c9762b6906": 1796057338.5669904,
   "0eccc96f6a001d90": 1796057338.7432804,
   "c942731c50dd228e": 1796057339.7477038,
-  "d666843186f79079": 1796057340.6650405
+  "d666843186f79079": 1796057340.6650405,
+  "2b2b09c8679e77cc": 1796061130.5592265,
+  "d8b1fafc5f9e6e05": 1796061133.1375644
  },
  "posts": [
   {
@@ -163,6 +165,13 @@
    "title": "Credit Card Transactions Surge 25.7% in H1 CY26: RBI Report",
    "headline": "RBI report shows credit card transactions surged in the first half",
    "file": "20261130-221901-d66684.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796061134.6197145,
+   "title": "Citi, SBI raise FY27 GDP growth forecasts after strong Q2 performance",
+   "headline": "Citi and SBI upgrade India fiscal growth projections",
+   "file": "20261130-232214-d8b1fa.jpg",
    "status": "dry-run"
   }
  ]
