@@ -1,0 +1,66 @@
+name: post
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # every 30 min; quiet hours + daily cap are handled in config.yaml
+  workflow_dispatch:          # "Run workflow" button for a manual post
+
+permissions:
+  contents: write
+
+concurrency:
+  group: post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IMAGE_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/media
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Pick a story and render it
+        run: python bot.py prepare
+
+      # Live mode: put the image on a throwaway "media" branch so Instagram can fetch it.
+      # Force-pushed each time, so the repo never fills up with images.
+      - name: Host image
+        if: hashFiles('state/pending.json') != ''
+        run: |
+          DRY=$(python -c "import yaml;print(yaml.safe_load(open('config.yaml')).get('dry_run', True))")
+          FILE=$(python -c "import json;print(json.load(open('state/pending.json'))['file'])")
+          if [ "$DRY" = "True" ]; then
+            mkdir -p previews && cp "$FILE" previews/
+            ls -t previews/*.jpg | tail -n +61 | xargs -r rm   # keep the latest 60 previews
+          else
+            mkdir /tmp/media && cp "$FILE" /tmp/media/
+            cd /tmp/media
+            git init -q -b media
+            git add . && git -c user.name=margin-bot -c user.email=bot@users.noreply.github.com commit -qm media
+            git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" media
+            sleep 8
+          fi
+
+      - name: Publish
+        run: python bot.py publish
+
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name margin-bot
+          git config user.email bot@users.noreply.github.com
+          git add state previews 2>/dev/null || git add state
+          git diff --cached --quiet || git commit -qm "state $(date -u +%H:%M)"
+          git pull -q --rebase && git push -q
