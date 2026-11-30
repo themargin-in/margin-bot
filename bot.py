@@ -119,7 +119,10 @@ def _strip(s):
 
 def _clean_source(s):
     s = re.sub(r"\s*[-|:].*$", "", s or "").strip()  # "Mint - Companies" -> "Mint"
-    return {"livemint": "Mint", "The Economic Times": "Economic Times"}.get(s, s)[:40]
+    fixed = {"livemint": "Mint", "mint": "Mint", "The Economic Times": "Economic Times"}.get(s, s)
+    if fixed and fixed.islower():
+        fixed = fixed.title()  # "moneycontrol" -> "Moneycontrol"
+    return fixed[:40]
 
 
 def article_text(link):
