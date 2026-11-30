@@ -108,7 +108,10 @@
   "c942731c50dd228e": 1796057339.7477038,
   "d666843186f79079": 1796057340.6650405,
   "2b2b09c8679e77cc": 1796061130.5592265,
-  "d8b1fafc5f9e6e05": 1796061133.1375644
+  "d8b1fafc5f9e6e05": 1796061133.1375644,
+  "507b1e9b0b9826f5": 1796064629.4504313,
+  "9f1925a8b34fb4bd": 1796064629.8424606,
+  "240ad3478b06ec6e": 1796064633.3602686
  },
  "posts": [
   {
@@ -172,6 +175,13 @@
    "title": "Citi, SBI raise FY27 GDP growth forecasts after strong Q2 performance",
    "headline": "Citi and SBI upgrade India fiscal growth projections",
    "file": "20261130-232214-d8b1fa.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796064634.641804,
+   "title": "Indian Economy Will Clock 7% GDP Growth In FY27: Chief Economic Adviser",
+   "headline": "Indian economy will record 7 percent GDP growth in fiscal 2027",
+   "file": "20261201-002034-240ad3.jpg",
    "status": "dry-run"
   }
  ]
