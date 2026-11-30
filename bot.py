@@ -4,7 +4,7 @@
   python bot.py publish        post the pending card to Instagram (or log it, in dry-run)
   python bot.py refresh-token  print a refreshed Instagram token (used by the weekly workflow)
 
-Secrets (env vars): ANTHROPIC_API_KEY, IG_USER_ID, IG_ACCESS_TOKEN
+Secrets (env vars): GEMINI_API_KEY (or ANTHROPIC_API_KEY), IG_USER_ID, IG_ACCESS_TOKEN
 """
 import calendar
 import difflib
@@ -168,8 +168,32 @@ Title: {title}
 """
 
 
-def ai_write(item, st):
+def call_ai(prompt):
+    """Returns the model's text. Provider is set in config.yaml (gemini = free tier, claude = paid)."""
+    provider = CFG["ai"].get("provider", "gemini")
+    model = CFG["ai"]["model"]
+    if provider == "gemini":
+        r = requests.post(
+            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+            headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"], "Content-Type": "application/json"},
+            json={"contents": [{"parts": [{"text": prompt}]}],
+                  "generationConfig": {"responseMimeType": "application/json", "maxOutputTokens": 800,
+                                       "temperature": 0.4}},
+            timeout=60,
+        )
+        if r.status_code == 429:
+            raise RuntimeError("Gemini free-tier limit hit for today (resets midnight US Pacific)")
+        r.raise_for_status()
+        parts = r.json()["candidates"][0]["content"]["parts"]
+        return "".join(p.get("text", "") for p in parts)
     import anthropic
+    msg = anthropic.Anthropic().messages.create(
+        model=model, max_tokens=700, messages=[{"role": "user", "content": prompt}]
+    )
+    return "".join(b.text for b in msg.content if b.type == "text")
+
+
+def ai_write(item, st):
     body = item["summary"]
     extra = article_text(item["link"])
     if extra:
@@ -179,11 +203,7 @@ def ai_write(item, st):
         name=CFG["brand"]["name"], niche=CFG["niche"].strip(), cats=", ".join(CFG["categories"]),
         recent=recent, source=item["source"] or "unknown", title=item["title"], body=body[:3500],
     )
-    client = anthropic.Anthropic()
-    msg = client.messages.create(
-        model=CFG["ai"]["model"], max_tokens=700, messages=[{"role": "user", "content": prompt}]
-    )
-    text = "".join(b.text for b in msg.content if b.type == "text")
+    text = call_ai(prompt)
     m = re.search(r"\{.*\}", text, re.S)
     if not m:
         raise ValueError("AI returned no JSON: " + text[:200])

@@ -27,7 +27,8 @@ quiet_hours_ist: [1, 7]     # no posts 1am–7am IST (set to null to post 24/7)
 dry_run: true               # true = render + save only, nothing goes to Instagram
 
 ai:
-  model: "claude-haiku-5-5" # cheap + fast; swap to claude-sonnet-5-5 for better writing
+  provider: "gemini"               # gemini = free tier (no card) | claude = paid Claude API
+  model: "gemini-3.5-flash-lite"   # free: ~500 requests/day. For Claude use: claude-haiku-5-5
 
 hashtags_base: ["#business", "#india", "#startups"]
 
