@@ -62,6 +62,17 @@ jobs:
         run: |
           git config user.name margin-bot
           git config user.email bot@users.noreply.github.com
-          git add state previews 2>/dev/null || git add state
-          git diff --cached --quiet || git commit -qm "state $(date -u +%H:%M)"
-          git pull -q --rebase && git push -q
+          cp state/posted.json /tmp/local-state.json
+          mkdir -p /tmp/new-previews && cp previews/*.jpg /tmp/new-previews/ 2>/dev/null || true
+          for i in 1 2 3; do
+            git fetch -q origin main
+            git reset -q --hard origin/main
+            python bot.py merge-state /tmp/local-state.json
+            mkdir -p previews && cp /tmp/new-previews/*.jpg previews/ 2>/dev/null || true
+            git add state previews 2>/dev/null || git add state
+            git diff --cached --quiet && exit 0
+            git commit -qm "state $(date -u +%H:%M)"
+            git push -q && exit 0
+            sleep 5
+          done
+          exit 1
