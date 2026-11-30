@@ -41,7 +41,11 @@
   "5a9f40f91c8b8ee5": 1796035469.9567006,
   "664079a4b36d6aca": 1796035470.9083104,
   "44a67d524a1071f3": 1796035471.1705742,
-  "24e8ae65fd77b559": 1796035471.8761308
+  "24e8ae65fd77b559": 1796035471.8761308,
+  "9532ee1e6ba73f15": 1796035845.2866397,
+  "47f00c0da01d0572": 1796035845.289408,
+  "4a3e601c4f0ae2f7": 1796035848.240764,
+  "151642972bdd3e20": 1796035850.3678021
  },
  "posts": [
   {
@@ -56,6 +60,13 @@
    "title": "Defence stock to buy: Up 199% in 2026! Multibagger stock retraces after inching close to 52-week high; do you own?",
    "headline": "Raymond aerospace subsidiary secures key US authorization",
    "file": "20261130-161433-24e8ae.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796035851.7164593,
+   "title": "India’s GDP grows 7.9% in July-September By Reuters",
+   "headline": "India records 7.9 percent GDP growth in July through September quarter",
+   "file": "20261130-162051-151642.jpg",
    "status": "dry-run"
   }
  ]
