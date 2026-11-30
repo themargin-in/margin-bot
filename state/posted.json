@@ -93,7 +93,20 @@
   "c6795001182e21e2": 1796052773.7839112,
   "55f15e50ceaa34f8": 1796052773.8845708,
   "0944bd6565f718fc": 1796052774.0120206,
-  "763f3804fc1f8177": 1796052776.997547
+  "763f3804fc1f8177": 1796052776.997547,
+  "27e5ae934ff310d0": 1796057334.159548,
+  "d3462216c062b43c": 1796057334.2087386,
+  "7a0d7b0b20b02324": 1796057334.2305856,
+  "60517aa7e178f074": 1796057334.249362,
+  "da2346cdcf3b4882": 1796057334.2608287,
+  "014bdf5f94fe83d4": 1796057335.2113585,
+  "375f0ce0c3ef4f9e": 1796057336.6608284,
+  "591cff0e85dfba91": 1796057337.3755856,
+  "1b92f0e18528c789": 1796057338.0361643,
+  "861b58c9762b6906": 1796057338.5669904,
+  "0eccc96f6a001d90": 1796057338.7432804,
+  "c942731c50dd228e": 1796057339.7477038,
+  "d666843186f79079": 1796057340.6650405
  },
  "posts": [
   {
@@ -143,6 +156,13 @@
    "title": "Black Friday shopping spree: India sees 63% jump in D2C spending; US online sales hit $13.1 billion",
    "headline": "India records surge in direct-to-consumer spending during Black Friday",
    "file": "20261130-210258-763f38.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796057342.140563,
+   "title": "Credit Card Transactions Surge 25.7% in H1 CY26: RBI Report",
+   "headline": "RBI report shows credit card transactions surged in the first half",
+   "file": "20261130-221901-d66684.jpg",
    "status": "dry-run"
   }
  ]
