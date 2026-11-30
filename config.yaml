@@ -1,0 +1,44 @@
+# ─────────────────────────────────────────────
+#  margin. — auto news page config
+#  Change name/colours/feeds here. No code edits needed.
+# ─────────────────────────────────────────────
+
+brand:
+  name: "margin"            # logo text (the dot is added automatically)
+  handle: "@themargin.in"   # shown in the footer
+  accent: "#FF3B30"         # dot + number label colour
+  background: "#0D0D0D"
+  text: "#FFFFFF"
+  muted: "#8C8C8C"
+
+# What the page covers — the AI uses this to skip off-topic stories
+niche: >
+  Indian business, startups, funding, markets, brands and the economy.
+  Skip politics, crime, sports, celebrity gossip, opinion columns, listicles,
+  sponsored posts and stock tips/recommendations.
+
+categories: [MARKETS, STARTUPS, FUNDING, ECONOMY, BRANDS, TECH, POLICY, DEALS]
+
+# Posting
+posts_per_run: 1            # one post each time the scheduler fires
+max_posts_per_day: 36       # Instagram's API cap is 50/day — stay under it
+max_story_age_hours: 12     # ignore anything older
+quiet_hours_ist: [1, 7]     # no posts 1am–7am IST (set to null to post 24/7)
+dry_run: true               # true = render + save only, nothing goes to Instagram
+
+ai:
+  model: "claude-haiku-5-5" # cheap + fast; swap to claude-sonnet-5-5 for better writing
+
+hashtags_base: ["#business", "#india", "#startups"]
+
+# News sources (RSS). Add/remove freely. Dead feeds are skipped automatically.
+feeds:
+  - https://news.google.com/rss/search?q=startup+funding+India+when:1d&hl=en-IN&gl=IN&ceid=IN:en
+  - https://news.google.com/rss/search?q=Sensex+OR+Nifty+when:1d&hl=en-IN&gl=IN&ceid=IN:en
+  - https://news.google.com/rss/search?q=India+company+revenue+OR+profit+OR+IPO+when:1d&hl=en-IN&gl=IN&ceid=IN:en
+  - https://news.google.com/rss/search?q=RBI+OR+GDP+OR+inflation+India+when:1d&hl=en-IN&gl=IN&ceid=IN:en
+  - https://news.google.com/rss/search?q=D2C+brand+India+when:1d&hl=en-IN&gl=IN&ceid=IN:en
+  - https://inc42.com/feed/
+  - https://entrackr.com/feed/
+  - https://www.livemint.com/rss/companies
+  - https://www.livemint.com/rss/markets
