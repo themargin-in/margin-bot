@@ -82,7 +82,18 @@
   "a14f244207fd543e": 1796048209.1557784,
   "c6e86ea25d19e72a": 1796048210.4223294,
   "ef94a2598449ef17": 1796048215.2361653,
-  "b9edc53c5dcf0b55": 1796048216.2010443
+  "b9edc53c5dcf0b55": 1796048216.2010443,
+  "076e1b619d9ca194": 1796052772.3293245,
+  "8aabe64f64fcac40": 1796052772.767819,
+  "3397abba786edb71": 1796052772.900041,
+  "bc881f0667d8a40a": 1796052773.3489914,
+  "6db39f7aa72a9dd9": 1796052773.4887702,
+  "1658c0d050bdfafc": 1796052773.5159876,
+  "6a747f727ce49d64": 1796052773.6023648,
+  "c6795001182e21e2": 1796052773.7839112,
+  "55f15e50ceaa34f8": 1796052773.8845708,
+  "0944bd6565f718fc": 1796052774.0120206,
+  "763f3804fc1f8177": 1796052776.997547
  },
  "posts": [
   {
@@ -125,6 +136,13 @@
    "title": "Nifty Outlook for December 1: Index closes above 26,000 after 10 months; analysts see 27,000 in sight",
    "headline": "Nifty closes above 26,000 for the first time in ten months",
    "file": "20261130-194657-b9edc5.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796052778.5578225,
+   "title": "Black Friday shopping spree: India sees 63% jump in D2C spending; US online sales hit $13.1 billion",
+   "headline": "India records surge in direct-to-consumer spending during Black Friday",
+   "file": "20261130-210258-763f38.jpg",
    "status": "dry-run"
   }
  ]
