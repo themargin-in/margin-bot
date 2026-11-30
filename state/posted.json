@@ -45,7 +45,12 @@
   "9532ee1e6ba73f15": 1796035845.2866397,
   "47f00c0da01d0572": 1796035845.289408,
   "4a3e601c4f0ae2f7": 1796035848.240764,
-  "151642972bdd3e20": 1796035850.3678021
+  "151642972bdd3e20": 1796035850.3678021,
+  "2b8d1748d49e67fb": 1796036632.8072603,
+  "153b1a6ce24921b5": 1796036632.8084228,
+  "e27706c7a6cca49e": 1796036632.8259444,
+  "710856682484e48b": 1796036635.1344213,
+  "4e6ac1aa6c61b17b": 1796036636.7565308
  },
  "posts": [
   {
@@ -67,6 +72,13 @@
    "title": "India’s GDP grows 7.9% in July-September By Reuters",
    "headline": "India records 7.9 percent GDP growth in July through September quarter",
    "file": "20261130-162051-151642.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796036638.07163,
+   "title": "India’s GDP grows 7.9% in Q2, investment and services drive expansion",
+   "headline": "India economy grows by seven point nine percent in second quarter",
+   "file": "20261130-163357-4e6ac1.jpg",
    "status": "dry-run"
   }
  ]
