@@ -159,6 +159,8 @@ Turn the story below into one post. Return ONLY a JSON object:
 
 Hard rules:
 - Use ONLY facts stated in the source text. Never guess or add numbers, names or dates. If unsure of a figure, number = null.
+- The number must be what the headline is about (the deal size, the raise, the % move in the story). If the only figures are side facts (e.g. a stock's YTD gain in a story about a contract), number = null.
+- Use correct capitalisation for company and brand names.
 - Indian money format: ₹ with Cr / Lakh; keep $ figures as given.
 - Write it fresh in your own words; don't copy sentences from the source.
 
