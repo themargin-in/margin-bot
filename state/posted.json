@@ -172,7 +172,14 @@
   "cbffc43ad45e94cc": 1796145204.762584,
   "529e26afc70e6bae": 1796145205.599164,
   "328e141ae1a48d7e": 1796145206.27952,
-  "de0415d6995cd764": 1796145209.1968687
+  "de0415d6995cd764": 1796145209.1968687,
+  "f9c8a0b2603fc715": 1796152393.1926389,
+  "df10359831e387d6": 1796152393.2341945,
+  "26509d0838b969d2": 1796152393.3552263,
+  "1681fa6b5f3caf55": 1796152393.636005,
+  "8132a41c2473c8c3": 1796152394.2385352,
+  "cc051fea487603a0": 1796152399.5716982,
+  "b59c039bf10a8dbe": 1796152400.6450174
  },
  "posts": [
   {
@@ -292,6 +299,13 @@
    "title": "Anthropic delays the training of its latest AI model over safety concerns",
    "headline": "Anthropic delays new AI model training by six weeks",
    "file": "20261201-224330-de0415.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796152402.0214202,
+   "title": "India's current account deficit at $19.2 bn in Sept quarter: RBI data",
+   "headline": "India records current account deficit in September quarter",
+   "file": "20261202-004321-b59c03.jpg",
    "status": "dry-run"
   }
  ]
