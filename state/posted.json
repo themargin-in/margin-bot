@@ -122,7 +122,11 @@
   "0c1662fe98fcd869": 1796103255.991639,
   "d2ce99e1aedb5f3c": 1796103256.0179708,
   "df2a1185c23a9c75": 1796103256.975924,
-  "7bc9632c74b9ff74": 1796103258.1471355
+  "7bc9632c74b9ff74": 1796103258.1471355,
+  "d64ce0df1b6b3155": 1796111974.2762656,
+  "8303b65a8c476281": 1796111974.5856066,
+  "da134cbdac916d11": 1796111976.1126263,
+  "3af15ca1101c1368": 1796111976.8272433
  },
  "posts": [
   {
@@ -207,6 +211,13 @@
    "title": "NeuralGarage Raises $3 Mn To Take Its AI Video Models To Global Studios",
    "headline": "NeuralGarage Secures Series A Funding to Expand AI Video Models Globally",
    "file": "20261201-110420-7bc963.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796111978.673192,
+   "title": "Dabur completes merger of Sesa Care",
+   "headline": "Dabur completes the full acquisition and merger of Sesa Care",
+   "file": "20261201-132938-3af15c.jpg",
    "status": "dry-run"
   }
  ]
