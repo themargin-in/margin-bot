@@ -111,7 +111,10 @@
   "d8b1fafc5f9e6e05": 1796061133.1375644,
   "507b1e9b0b9826f5": 1796064629.4504313,
   "9f1925a8b34fb4bd": 1796064629.8424606,
-  "240ad3478b06ec6e": 1796064633.3602686
+  "240ad3478b06ec6e": 1796064633.3602686,
+  "0cfa0684d7fef4e5": 1796094418.5927103,
+  "d2c8d581fed570b4": 1796094418.6243174,
+  "b5f3aef3e47fda65": 1796094419.7100458
  },
  "posts": [
   {
@@ -182,6 +185,13 @@
    "title": "Indian Economy Will Clock 7% GDP Growth In FY27: Chief Economic Adviser",
    "headline": "Indian economy will record 7 percent GDP growth in fiscal 2027",
    "file": "20261201-002034-240ad3.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796094421.308361,
+   "title": "Trade Setup for Today: Nifty Surges Past 26,150 as FIIs Pour In; Global Markets Mixed Ahead of December as of December 1, 2026",
+   "headline": "Nifty surges past 26,150 following foreign institutional investor inflows",
+   "file": "20261201-083700-b5f3ae.jpg",
    "status": "dry-run"
   }
  ]
