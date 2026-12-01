@@ -114,7 +114,15 @@
   "240ad3478b06ec6e": 1796064633.3602686,
   "0cfa0684d7fef4e5": 1796094418.5927103,
   "d2c8d581fed570b4": 1796094418.6243174,
-  "b5f3aef3e47fda65": 1796094419.7100458
+  "b5f3aef3e47fda65": 1796094419.7100458,
+  "7db020b443960e57": 1796103255.4497428,
+  "b8886fdfb418111b": 1796103255.4778883,
+  "f7ef02aba2df7c99": 1796103255.529074,
+  "def0c408f3c13ea8": 1796103255.6686654,
+  "0c1662fe98fcd869": 1796103255.991639,
+  "d2ce99e1aedb5f3c": 1796103256.0179708,
+  "df2a1185c23a9c75": 1796103256.975924,
+  "7bc9632c74b9ff74": 1796103258.1471355
  },
  "posts": [
   {
@@ -192,6 +200,13 @@
    "title": "Trade Setup for Today: Nifty Surges Past 26,150 as FIIs Pour In; Global Markets Mixed Ahead of December as of December 1, 2026",
    "headline": "Nifty surges past 26,150 following foreign institutional investor inflows",
    "file": "20261201-083700-b5f3ae.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796103261.177074,
+   "title": "NeuralGarage Raises $3 Mn To Take Its AI Video Models To Global Studios",
+   "headline": "NeuralGarage Secures Series A Funding to Expand AI Video Models Globally",
+   "file": "20261201-110420-7bc963.jpg",
    "status": "dry-run"
   }
  ]
