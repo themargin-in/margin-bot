@@ -143,7 +143,21 @@
   "7af47c868bc19b96": 1796130020.266274,
   "5c8c9a7369c0e54d": 1796130022.9487076,
   "5edf81df9b4fe2ff": 1796130023.3738093,
-  "918c5e586524306e": 1796130024.1484244
+  "918c5e586524306e": 1796130024.1484244,
+  "5bba34be37b4ecce": 1796137242.8526285,
+  "62acf14bdbf614ac": 1796137242.9245508,
+  "2754a97219d713f2": 1796137243.3580933,
+  "8ca605b1f7b5c80e": 1796137243.5937834,
+  "bdbb0405c074877e": 1796137244.0926616,
+  "9ab727e13df25b18": 1796137244.406709,
+  "7a3d330ec3d563bc": 1796137244.914583,
+  "f9c266dc61464abf": 1796137245.1390247,
+  "82e163df0c848ed3": 1796137246.711195,
+  "247e30fce3dba5a3": 1796137247.6194131,
+  "4174969279fe31e0": 1796137248.0712178,
+  "33567614af57e003": 1796137251.9451067,
+  "ea6f57d9d20e40dc": 1796137252.2764497,
+  "fb452dfda94fe5e3": 1796137252.8888571
  },
  "posts": [
   {
@@ -249,6 +263,13 @@
    "title": "Big development on Tata Steel-APL Apollo Tubes  ₹28k deal - How news will impact shares, stock market tomorrow 2nd Dec",
    "headline": "Tata Steel terminates planned ₹28,000 crore deal with APL Apollo Tubes",
    "file": "20261201-183025-918c5e.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796137254.3219423,
+   "title": "Block Deal: Why Lenskart shares will remain in focus on Wednesday, December 2? Check details, stock returns",
+   "headline": "SoftBank plans to offload 1.5% stake in Lenskart via block deal",
+   "file": "20261201-203053-fb452d.jpg",
    "status": "dry-run"
   }
  ]
