@@ -219,7 +219,18 @@
   "919da9e1206eeca2": 1796207019.2666478,
   "0f20b4da2af8415e": 1796207019.6483886,
   "b439404d3f5a5b92": 1796207020.0275602,
-  "a0544b36cd8fc128": 1796207021.2721367
+  "a0544b36cd8fc128": 1796207021.2721367,
+  "e9e397434487f4c9": 1796215037.6409261,
+  "cfb4adce3ca3675b": 1796215037.8422344,
+  "2d30585ba25aa1d8": 1796215037.845521,
+  "990d1018cb4fab09": 1796215037.866868,
+  "bbe5418409383ba3": 1796215037.985373,
+  "6c8ed82f2e64af76": 1796215038.9153144,
+  "d897443c81c45b3b": 1796215039.930849,
+  "8ef81bf4f4913f87": 1796215040.1923506,
+  "93f8d99c5650a653": 1796215040.5875082,
+  "33d4e404b66aa9e8": 1796215041.2019906,
+  "999a9c63703e98ef": 1796215041.500082
  },
  "posts": [
   {
@@ -367,6 +378,13 @@
    "title": "Sensex plunges over 850 points, Nifty slips below 25,700 as oil prices, global concerns weigh on sentiment",
    "headline": "Sensex plunges over 850 points and Nifty slips below 25,700",
    "file": "20261202-155342-a0544b.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796215043.0969691,
+   "title": "Mukesh Ambani's Jio, Accenture launch $480 million AI venture targeting US, Europe in telecom, retail & energy",
+   "headline": "Jio Platforms and Accenture partner for artificial intelligence venture",
+   "file": "20261202-180722-999a9c.jpg",
    "status": "dry-run"
   }
  ]
