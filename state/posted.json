@@ -230,7 +230,26 @@
   "8ef81bf4f4913f87": 1796215040.1923506,
   "93f8d99c5650a653": 1796215040.5875082,
   "33d4e404b66aa9e8": 1796215041.2019906,
-  "999a9c63703e98ef": 1796215041.500082
+  "999a9c63703e98ef": 1796215041.500082,
+  "243b8188acdd8f94": 1796223956.0275617,
+  "d8b5fb520deb58ea": 1796223956.0771668,
+  "1c439c3ab9cf5c0a": 1796223956.3987129,
+  "a05781cba64c4def": 1796223956.4506307,
+  "ede8ac392cf51c1b": 1796223956.5270967,
+  "f53c80fcb38d1334": 1796223956.633539,
+  "a74571a0cb258408": 1796223957.3031492,
+  "19f38c3ad657cf15": 1796223957.3674347,
+  "a46498332f420e99": 1796223957.638488,
+  "24f39a266828569c": 1796223957.6440852,
+  "5e04b98c454a6205": 1796223957.6708443,
+  "2b11247fa2042393": 1796223957.6944666,
+  "1ab71f0513f2262f": 1796223961.3678224,
+  "1b0721517ed45649": 1796223961.4225368,
+  "9a2d798b4bc4a1aa": 1796223961.737373,
+  "daf7312baab458cb": 1796223961.8461394,
+  "338278cec5361381": 1796223962.1606102,
+  "a804d6f106be571e": 1796223963.3076382,
+  "adf89985a4124c0e": 1796223964.3332164
  },
  "posts": [
   {
@@ -385,6 +404,13 @@
    "title": "Mukesh Ambani's Jio, Accenture launch $480 million AI venture targeting US, Europe in telecom, retail & energy",
    "headline": "Jio Platforms and Accenture partner for artificial intelligence venture",
    "file": "20261202-180722-999a9c.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796223966.346434,
+   "title": "Axis Bank targets 200 deeptech startups as it expands lending portfolio",
+   "headline": "Axis Bank targets 200 deeptech startups for new lending portfolio",
+   "file": "20261202-203605-adf899.jpg",
    "status": "dry-run"
   }
  ]
