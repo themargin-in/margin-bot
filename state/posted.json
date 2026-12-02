@@ -189,7 +189,12 @@
   "8e7dc926cf147d64": 1796183022.4246595,
   "42772fc460997224": 1796183023.371346,
   "2a19ac2dd0f725e0": 1796183024.4917183,
-  "62ca1a743fe1aac2": 1796183025.3836923
+  "62ca1a743fe1aac2": 1796183025.3836923,
+  "c4e2349eb556f472": 1796190907.4775202,
+  "83e14e8e69ea14e8": 1796190907.5212085,
+  "ad99a0f2310b51c4": 1796190907.6783276,
+  "659ef7effde4fcec": 1796190908.2365932,
+  "fb7da1f8f85efd86": 1796190909.340297
  },
  "posts": [
   {
@@ -316,6 +321,13 @@
    "title": "India's current account deficit at $19.2 bn in Sept quarter: RBI data",
    "headline": "India records current account deficit in September quarter",
    "file": "20261202-004321-b59c03.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796190910.6925833,
+   "title": "This multibagger small-cap stock rallies 12% today on heavy volumes; soars over 300% in 5 years. Do you own?",
+   "headline": "Techno Electric shares jump 12 percent following strong quarterly results",
+   "file": "20261202-112510-fb7da1.jpg",
    "status": "dry-run"
   }
  ]
