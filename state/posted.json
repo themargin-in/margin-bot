@@ -288,7 +288,22 @@
   "61a5246ebe6fbd07": 1796278163.4983037,
   "2502d06168a6bc17": 1796278163.5335255,
   "96cf8d50f770cb2e": 1796278163.7478426,
-  "8f51c3133fd90cf4": 1796278164.8775392
+  "8f51c3133fd90cf4": 1796278164.8775392,
+  "2ee248e48a85fb99": 1796288782.5037239,
+  "06bcc33f884c29b5": 1796288782.5597646,
+  "2e4997f73e80386f": 1796288782.664638,
+  "988de7df23bb9da9": 1796288782.8540957,
+  "90a7be81d54d6f61": 1796288783.5180304,
+  "851766be42795bf5": 1796288783.6919434,
+  "333a7ed6fb86109d": 1796288784.6286035,
+  "bd1c96925030607f": 1796288784.6435192,
+  "f8e3b75fb33e3891": 1796288785.325323,
+  "6f3977c33ea4f272": 1796288786.5702024,
+  "6a517a66eb3b0479": 1796288786.816663,
+  "e3eb12bd93a25a7f": 1796288786.8690186,
+  "0be473a6a8a1ede0": 1796288787.3712294,
+  "e077f34adbd89549": 1796288787.831442,
+  "c381d8010881e8ee": 1796288788.420853
  },
  "posts": [
   {
@@ -478,6 +493,13 @@
    "title": "UPL share price slips 3%; board to consider preferential issue on Dec 08",
    "headline": "UPL shares fall as board plans preferential issue",
    "file": "20261203-113925-8f51c3.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796288789.9440708,
+   "title": "Banks, autos, and realty: where rate-sensitive stocks stand ahead of RBI policy",
+   "headline": "Dalal Street awaits RBI rate decision amid inflation and growth debate",
+   "file": "20261203-143629-c381d8.jpg",
    "status": "dry-run"
   }
  ]
