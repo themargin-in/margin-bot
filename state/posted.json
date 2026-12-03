@@ -308,7 +308,13 @@
   "044e22092e9ad10a": 1796295054.8064911,
   "4b6183d4b8dc4d7c": 1796295057.1180675,
   "67052490faec32ac": 1796295058.722981,
-  "eea5339c83c711be": 1796295062.0474167
+  "eea5339c83c711be": 1796295062.0474167,
+  "368ba2225bbe9a4f": 1796298448.1242363,
+  "f713fe8e5c9eb34b": 1796298451.66117,
+  "aedd41bfd9f975e6": 1796298451.9282916,
+  "1960841c80bd1e84": 1796298452.595648,
+  "cea5f59e79991a7a": 1796298452.7579682,
+  "b78aee09cccdde6c": 1796298455.5779116
  },
  "posts": [
   {
@@ -512,6 +518,13 @@
    "title": "Gold price prediction:  ₹1 lakh or  ₹1.50 lakh? Where may rates go in India on MCX after the US Fed meeting? Explained",
    "headline": "Gold prices recover sharply on MCX ahead of US Fed meeting",
    "file": "20261203-162108-eea533.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796298456.9238148,
+   "title": "Bitcoin price forecast: World's most traded crypto falls 9%, lowest since Sept 2024 | Can it rise to $65,000 mark again?",
+   "headline": "Bitcoin hits lowest level since September 2024 after sharp plunge",
+   "file": "20261203-171736-b78aee.jpg",
    "status": "dry-run"
   }
  ]
