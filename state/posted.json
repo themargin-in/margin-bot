@@ -314,7 +314,15 @@
   "aedd41bfd9f975e6": 1796298451.9282916,
   "1960841c80bd1e84": 1796298452.595648,
   "cea5f59e79991a7a": 1796298452.7579682,
-  "b78aee09cccdde6c": 1796298455.5779116
+  "b78aee09cccdde6c": 1796298455.5779116,
+  "d2de107063c9b146": 1796305606.477456,
+  "4c7104c8fc66c6d9": 1796305606.6561265,
+  "952ceedf6d928876": 1796305607.526251,
+  "8c1cc97605a2d07d": 1796305607.852598,
+  "78b55265cb33e776": 1796305609.1540468,
+  "de5bd5604b451b68": 1796305612.0136197,
+  "dbc838fe9d875676": 1796305614.1221564,
+  "db572260f6843cfe": 1796305616.0516837
  },
  "posts": [
   {
@@ -525,6 +533,13 @@
    "title": "Bitcoin price forecast: World's most traded crypto falls 9%, lowest since Sept 2024 | Can it rise to $65,000 mark again?",
    "headline": "Bitcoin hits lowest level since September 2024 after sharp plunge",
    "file": "20261203-171736-b78aee.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796305619.5248423,
+   "title": "RBI asks banks to disclose forex transaction charges, processing timelines upfront",
+   "headline": "RBI mandates transparent disclosure of foreign exchange transaction fees",
+   "file": "20261203-191659-db5722.jpg",
    "status": "dry-run"
   }
  ]
