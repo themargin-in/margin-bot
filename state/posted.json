@@ -266,7 +266,18 @@
   "c85fb18884005beb": 1796239165.954599,
   "38308f0e29af7854": 1796239170.209621,
   "d93ab7ec8bdcad03": 1796239171.296218,
-  "755fd50c98bcf12f": 1796239172.35643
+  "755fd50c98bcf12f": 1796239172.35643,
+  "c3662ade3808b762": 1796270347.366487,
+  "622e6f052a6511ae": 1796270347.4096656,
+  "fcd8f0ffdac48f35": 1796270347.4257777,
+  "e7a35263fee53478": 1796270347.508221,
+  "e8122ffea126d20d": 1796270347.6364467,
+  "9a9aa811a1e48199": 1796270347.717327,
+  "cc8536bcc0008613": 1796270348.1157055,
+  "e9f991984b23da46": 1796270348.1206536,
+  "ee589af03ec463e9": 1796270348.1308334,
+  "59ccc8f50a91eaf2": 1796270348.2156153,
+  "3e6f9237c2188c0e": 1796270348.3100517
  },
  "posts": [
   {
@@ -442,6 +453,13 @@
    "title": "Neo Alt Asset Managers closes maiden secondaries fund at  ₹2,100 crore",
    "headline": "Neo Alternative Asset Managers closes maiden secondaries fund at ₹2,100 crore",
    "file": "20261203-004933-755fd5.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796270349.7299316,
+   "title": "3 December, 2026 Stock Market Updates: Sensex surges 500 points, Nifty above 25,750 amid firm Asian trade",
+   "headline": "Sensex surges 500 points as Indian markets rebound",
+   "file": "20261203-092909-3e6f92.jpg",
    "status": "dry-run"
   }
  ]
