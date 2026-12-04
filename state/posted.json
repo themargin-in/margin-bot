@@ -405,7 +405,24 @@
   "9da9858e807bafb4": 1796367231.7370505,
   "d102df587ed07e45": 1796367232.5390282,
   "3755dd79644091fb": 1796367233.0239618,
-  "bf7f578c937decd6": 1796367233.5775788
+  "bf7f578c937decd6": 1796367233.5775788,
+  "ad7033476d58d23c": 1796372534.3004014,
+  "d0525e366146f53d": 1796372534.3188648,
+  "0bdcdc7a153bb434": 1796372534.4353757,
+  "b249569d17ec924d": 1796372534.5380518,
+  "0165aa54c39e9fa4": 1796372534.676069,
+  "15692da82add7d5e": 1796372534.7611794,
+  "d96708fe13ba6a6e": 1796372534.8085175,
+  "704df24c7b9f20aa": 1796372535.0323322,
+  "53352c56da807f3d": 1796372535.2023258,
+  "8195db15f12597b2": 1796372535.4006968,
+  "29be8fca59c376d6": 1796372535.4850214,
+  "1052785d088ef7ef": 1796372535.7047625,
+  "08bd6f325729b090": 1796372536.1157563,
+  "b263487d55cf7150": 1796372537.7783809,
+  "493b1c1e31dc50af": 1796372543.1022518,
+  "8f729d97f53f69b4": 1796372543.9966402,
+  "f75661855138bb40": 1796372547.9522543
  },
  "posts": [
   {
@@ -665,6 +682,13 @@
    "title": "RBI MPC Meeting 2026: Repo rate hiked by 50 bps to 6.0% as 'silent killer' inflation threatens growth, red carpet for FPIs",
    "headline": "Reserve Bank of India raises repo rate by 50 basis points",
    "file": "20261204-122400-bf7f57.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796372551.672794,
+   "title": "India’s RBI Delivers Bigger-Than-Forecast Half-Point Hike",
+   "headline": "Reserve Bank of India hikes repo rate by fifty basis points",
+   "file": "20261204-135231-f75661.jpg",
    "status": "dry-run"
   }
  ]
