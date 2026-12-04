@@ -444,7 +444,15 @@
   "09ac63adaeb5ac17": 1796384973.4075108,
   "d664e88dc1abc5c0": 1796384975.1283607,
   "fb9c5ddc283a4129": 1796384975.7755544,
-  "8953f644272e9e3a": 1796384978.257322
+  "8953f644272e9e3a": 1796384978.257322,
+  "e8080e49300e8e90": 1796389080.0872643,
+  "7472126863e81188": 1796389080.1679442,
+  "5a4d5cbee07ea0bd": 1796389080.3805013,
+  "0726663485c7c90e": 1796389080.4909205,
+  "1af917b04934a4b5": 1796389080.9901555,
+  "c581dd755953497c": 1796389082.7211764,
+  "8ff184f040571083": 1796389083.1590106,
+  "965d39a4fb533685": 1796389089.0102127
  },
  "posts": [
   {
@@ -732,6 +740,13 @@
    "title": "RBI removes corporate-bond investment caps under new foreign access route",
    "headline": "RBI removes corporate bond investment caps for foreign investors",
    "file": "20261204-171939-8953f6.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796389096.7397087,
+   "title": "Indian venture capital firms chase ₹132,000 crore of govt-backed funds",
+   "headline": "Indian venture capital firms eye massive government-backed capital pool",
+   "file": "20261204-182816-965d39.jpg",
    "status": "dry-run"
   }
  ]
