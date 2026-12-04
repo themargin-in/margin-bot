@@ -452,7 +452,10 @@
   "1af917b04934a4b5": 1796389080.9901555,
   "c581dd755953497c": 1796389082.7211764,
   "8ff184f040571083": 1796389083.1590106,
-  "965d39a4fb533685": 1796389089.0102127
+  "965d39a4fb533685": 1796389089.0102127,
+  "d654787d939bad7e": 1796393208.607567,
+  "c0fda3294a592f4b": 1796393211.2590737,
+  "1d014ddf460deae1": 1796393211.8028982
  },
  "posts": [
   {
@@ -747,6 +750,13 @@
    "title": "Indian venture capital firms chase ₹132,000 crore of govt-backed funds",
    "headline": "Indian venture capital firms eye massive government-backed capital pool",
    "file": "20261204-182816-965d39.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796393214.0797203,
+   "title": "OECD Raises India’s FY2026–27 Growth Forecast to 7.5%, but Sees Slower Growth Next Year",
+   "headline": "OECD raises India growth forecast to 7.5% for current fiscal",
+   "file": "20261204-193653-1d014d.jpg",
    "status": "dry-run"
   }
  ]
