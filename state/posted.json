@@ -431,7 +431,14 @@
   "1d357b019c6d1bb5": 1796377271.4053557,
   "bb2ce2fd553da7ee": 1796377271.7977903,
   "849d91fe46eeba02": 1796377274.3792462,
-  "6cfb28103f4d0f99": 1796377278.4151516
+  "6cfb28103f4d0f99": 1796377278.4151516,
+  "4fe7153a32bda029": 1796381150.68837,
+  "085d650ecd87e4d1": 1796381150.7754655,
+  "260dd6bec77e3c12": 1796381151.6343207,
+  "563f83bd05db1da0": 1796381152.2776463,
+  "5ff61b7ad4247043": 1796381154.0208519,
+  "6a1781d093bbf2e7": 1796381154.7213552,
+  "538c2b44d6bbb1a8": 1796381156.9245453
  },
  "posts": [
   {
@@ -705,6 +712,13 @@
    "title": "RBI MPC: 4 Measures For Improving Ease Of Foreign Investment Proposed; Know Details",
    "headline": "RBI proposes four new measures to ease foreign investment in India",
    "file": "20261204-151119-6cfb28.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796381164.125321,
+   "title": "RBI Raises India’s GDP Growth Forecast for FY 2026–27 to 7.5%",
+   "headline": "RBI raises India economic growth forecast to 7.5 percent for FY27",
+   "file": "20261204-161603-538c2b.jpg",
    "status": "dry-run"
   }
  ]
