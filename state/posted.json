@@ -473,7 +473,14 @@
   "b0dc762780ad6ae6": 1796406498.5983808,
   "f2567eef95fcefa2": 1796406498.783694,
   "f3c8ae1bc698e9f2": 1796406500.1052759,
-  "81a93088676db97e": 1796406501.7208102
+  "81a93088676db97e": 1796406501.7208102,
+  "77146f008e42f723": 1796410179.2931728,
+  "abcf7f4014a43c69": 1796410179.8282728,
+  "421405f0e55bb596": 1796410179.9236832,
+  "8ef879eb57f2e93b": 1796410180.4414947,
+  "0b6c88c6d5b651ec": 1796410181.1257818,
+  "2b46813ca30d4f7d": 1796410182.1114788,
+  "b9ba7b920d4071fd": 1796410184.178691
  },
  "posts": [
   {
@@ -796,6 +803,13 @@
    "title": "AI breakthrough rattles Bitcoin: Why are fears over post-quantum cryptography triggering a sell-off?",
    "headline": "Bitcoin drops sharply as AI and quantum cryptography fears rattle markets",
    "file": "20261204-231822-81a930.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796410193.5275497,
+   "title": "AI exports to help Asia-Pacific growth in 2027, says Fitch",
+   "headline": "Fitch projects artificial intelligence exports to drive regional growth",
+   "file": "20261205-001953-b9ba7b.jpg",
    "status": "dry-run"
   }
  ]
