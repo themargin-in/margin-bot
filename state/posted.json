@@ -455,7 +455,13 @@
   "965d39a4fb533685": 1796389089.0102127,
   "d654787d939bad7e": 1796393208.607567,
   "c0fda3294a592f4b": 1796393211.2590737,
-  "1d014ddf460deae1": 1796393211.8028982
+  "1d014ddf460deae1": 1796393211.8028982,
+  "1234c88ea9a4588f": 1796398222.8952208,
+  "2f9477181f91a112": 1796398223.7816334,
+  "89736eb9c1b23b79": 1796398224.6953974,
+  "bfdbd57f848acdab": 1796398225.8130083,
+  "e2c605d4f6d99ff3": 1796398228.4371204,
+  "8d3d80270441253f": 1796398231.7696073
  },
  "posts": [
   {
@@ -757,6 +763,13 @@
    "title": "OECD Raises India’s FY2026–27 Growth Forecast to 7.5%, but Sees Slower Growth Next Year",
    "headline": "OECD raises India growth forecast to 7.5% for current fiscal",
    "file": "20261204-193653-1d014d.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796398254.8605275,
+   "title": "Zetwerk to buy battery maker Ogo India for Rs 8 crore, less than its Rs 9 crore annual revenue",
+   "headline": "Zetwerk acquires battery manufacturer Ogo India for Rs 8 crore",
+   "file": "20261204-210054-8d3d80.jpg",
    "status": "dry-run"
   }
  ]
