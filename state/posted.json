@@ -480,7 +480,10 @@
   "8ef879eb57f2e93b": 1796410180.4414947,
   "0b6c88c6d5b651ec": 1796410181.1257818,
   "2b46813ca30d4f7d": 1796410182.1114788,
-  "b9ba7b920d4071fd": 1796410184.178691
+  "b9ba7b920d4071fd": 1796410184.178691,
+  "61157deb4ae42693": 1796437397.9195104,
+  "5d19b4f6458b08a1": 1796437398.1770232,
+  "d78415a80a03c8ce": 1796437398.838938
  },
  "posts": [
   {
@@ -810,6 +813,13 @@
    "title": "AI exports to help Asia-Pacific growth in 2027, says Fitch",
    "headline": "Fitch projects artificial intelligence exports to drive regional growth",
    "file": "20261205-001953-b9ba7b.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796437406.2501125,
+   "title": "SGB 2021-22 Series VIII: RBI sets 7 December premature redemption date; Sovereign Gold Bond investors to gain up to 166%",
+   "headline": "RBI schedules premature redemption for Sovereign Gold Bond Series VIII",
+   "file": "20261205-075325-d78415.jpg",
    "status": "dry-run"
   }
  ]
