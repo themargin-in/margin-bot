@@ -544,7 +544,10 @@
   "e75760a1fb04e0e5": 1796481407.1454093,
   "cd9d803a3c64efd1": 1796481408.5218818,
   "e1e565de842ab3b9": 1796481410.087517,
-  "7d93690dfdfff5e9": 1796481411.437804
+  "7d93690dfdfff5e9": 1796481411.437804,
+  "004bcb860cdb21dd": 1796484812.6441536,
+  "0323a2dc74dfc6cf": 1796484816.3380857,
+  "3d3b641747dbe005": 1796484817.7028937
  },
  "posts": [
   {
@@ -958,6 +961,13 @@
    "title": "Stock market weekly recap: Sensex, Nifty post modest gains as profit-booking caps rally",
    "headline": "Sensex and Nifty post modest weekly gains amid profit booking",
    "file": "20261205-200652-7d9369.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796484819.4195557,
+   "title": "Inflation has to be addressed, says Nirmala Sitharaman after RBI rate hike",
+   "headline": "Finance Minister stresses need to address inflation following rate hike",
+   "file": "20261205-210338-3d3b64.jpg",
    "status": "dry-run"
   }
  ]
