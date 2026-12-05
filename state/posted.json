@@ -497,7 +497,9 @@
   "e54be151bd8a8090": 1796449718.1441257,
   "e5621ec6a9dd16a4": 1796449718.3084283,
   "71c311e79fab9a5f": 1796449718.4585004,
-  "728b97ef2ae3d370": 1796449719.9581056
+  "728b97ef2ae3d370": 1796449719.9581056,
+  "270728abddb130b4": 1796453389.7719522,
+  "64ad896beeaea798": 1796453390.380626
  },
  "posts": [
   {
@@ -855,6 +857,13 @@
    "title": "IREDA board approves up to  ₹2,994 crore fundraising through QIP. What does it mean for PSU shares?",
    "headline": "IREDA board approves raising up to ₹2,994 crore through QIP",
    "file": "20261205-111843-728b97.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796453393.4190443,
+   "title": "Blur India Cosmetics Raises Seed Funding Led By The Chennai Angels",
+   "headline": "Blur India Cosmetics secures seed funding led by The Chennai Angels",
+   "file": "20261205-121953-64ad89.jpg",
    "status": "dry-run"
   }
  ]
