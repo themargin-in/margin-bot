@@ -559,7 +559,8 @@
   "238a7740cea87619": 1796492194.8308406,
   "6ce982803d17a3e2": 1796492197.0578914,
   "3f802726b6eca768": 1796492199.3554404,
-  "a89e5db671864c0e": 1796492200.831742
+  "a89e5db671864c0e": 1796492200.831742,
+  "41d84588658ea9e2": 1796495732.367994
  },
  "posts": [
   {
@@ -994,6 +995,13 @@
    "title": "RBI Deputy Governor Rohit Jain calls for deeper, resilient debt markets to meet India’s financing needs",
    "headline": "RBI Deputy Governor calls for deeper and resilient debt markets",
    "file": "20261205-230642-a89e5d.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796495734.0264928,
+   "title": "Microsoft’s voluntary buyout offer deadline nears end for US employees: What are financial benefits? Who is eligible?",
+   "headline": "Microsoft Voluntary Exit Offer Deadline Approaches For Eligible Employees",
+   "file": "20261206-000533-41d845.jpg",
    "status": "dry-run"
   }
  ]
