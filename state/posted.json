@@ -517,7 +517,12 @@
   "14f8f870ea1cfa20": 1796466082.5392776,
   "04c6eb16ed184cd1": 1796466085.4364965,
   "d7145049108d29be": 1796466087.775569,
-  "859d009de9af7787": 1796466090.8457177
+  "859d009de9af7787": 1796466090.8457177,
+  "0060e2975968ed25": 1796469497.2464256,
+  "ad66c87235ead105": 1796469497.395972,
+  "d545e9fa84c1b98f": 1796469499.3825085,
+  "9d81125ac8e3d89c": 1796469499.3959978,
+  "7eead00bb704122d": 1796469504.1055079
  },
  "posts": [
   {
@@ -903,6 +908,13 @@
    "title": "Union Bank of India Revises RLLR To 6% From 5.5% After RBI Rate Decision",
    "headline": "Union Bank of India raises lending rate to 6 percent",
    "file": "20261205-155133-859d00.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796469508.7142265,
+   "title": "Air India cuts free airport lounge access for Maharaja Club members: Which airports will retain the benefit",
+   "headline": "Air India cuts free lounge access for economy loyalty members",
+   "file": "20261205-164828-7eead0.jpg",
    "status": "dry-run"
   }
  ]
