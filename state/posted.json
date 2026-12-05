@@ -554,7 +554,12 @@
   "23b78f11496c1722": 1796488650.8675802,
   "fbecb21246a1e54f": 1796488652.072413,
   "5097ea08ae0fa361": 1796488653.6141372,
-  "a003068428f46fa3": 1796488655.237047
+  "a003068428f46fa3": 1796488655.237047,
+  "b8ac63fd122119a5": 1796492192.6490462,
+  "238a7740cea87619": 1796492194.8308406,
+  "6ce982803d17a3e2": 1796492197.0578914,
+  "3f802726b6eca768": 1796492199.3554404,
+  "a89e5db671864c0e": 1796492200.831742
  },
  "posts": [
   {
@@ -982,6 +987,13 @@
    "title": "Weekly Startup Funding: Indian Startups Raise $219 Mn As Funding Surges 49%",
    "headline": "Indian startups raise $219 million in weekly funding surge",
    "file": "20261205-220736-a00306.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796492202.4483545,
+   "title": "RBI Deputy Governor Rohit Jain calls for deeper, resilient debt markets to meet India’s financing needs",
+   "headline": "RBI Deputy Governor calls for deeper and resilient debt markets",
+   "file": "20261205-230642-a89e5d.jpg",
    "status": "dry-run"
   }
  ]
