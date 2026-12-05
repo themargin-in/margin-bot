@@ -547,7 +547,14 @@
   "7d93690dfdfff5e9": 1796481411.437804,
   "004bcb860cdb21dd": 1796484812.6441536,
   "0323a2dc74dfc6cf": 1796484816.3380857,
-  "3d3b641747dbe005": 1796484817.7028937
+  "3d3b641747dbe005": 1796484817.7028937,
+  "06821336a3d7d982": 1796488645.5677674,
+  "eb4b7ff13fc52913": 1796488646.7603636,
+  "cbc8558e417b1d12": 1796488649.419983,
+  "23b78f11496c1722": 1796488650.8675802,
+  "fbecb21246a1e54f": 1796488652.072413,
+  "5097ea08ae0fa361": 1796488653.6141372,
+  "a003068428f46fa3": 1796488655.237047
  },
  "posts": [
   {
@@ -968,6 +975,13 @@
    "title": "Inflation has to be addressed, says Nirmala Sitharaman after RBI rate hike",
    "headline": "Finance Minister stresses need to address inflation following rate hike",
    "file": "20261205-210338-3d3b64.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796488657.033786,
+   "title": "Weekly Startup Funding: Indian Startups Raise $219 Mn As Funding Surges 49%",
+   "headline": "Indian startups raise $219 million in weekly funding surge",
+   "file": "20261205-220736-a00306.jpg",
    "status": "dry-run"
   }
  ]
