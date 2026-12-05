@@ -527,7 +527,19 @@
   "ce6d7cd3be6b796c": 1796472996.31516,
   "2c4771f6f68750e7": 1796472998.4382317,
   "0bc64c287343b0b0": 1796472998.6623073,
-  "ef1b22a851c992c6": 1796472999.5591354
+  "ef1b22a851c992c6": 1796472999.5591354,
+  "f56700c1bea68005": 1796477758.1056838,
+  "d032d81866d17667": 1796477758.335598,
+  "752dbeca9aa61256": 1796477758.4903803,
+  "45c4b11e1456b2cb": 1796477758.596049,
+  "a84422d5503d139e": 1796477759.20063,
+  "0ef2b30da5e638b0": 1796477759.478515,
+  "02802c05593fd33f": 1796477759.7259042,
+  "9d021fe8a9b22447": 1796477759.793052,
+  "38d4a4e69534df0e": 1796477760.4595346,
+  "1d745ac88d5e279b": 1796477761.838947,
+  "d1be7d7743ab841c": 1796477764.326006,
+  "3e5b9ac9beb6a228": 1796477766.2534478
  },
  "posts": [
   {
@@ -927,6 +939,13 @@
    "title": "El Nino, global inflation risks may push RBI to deliver two more rate hikes: Bank of Baroda Research",
    "headline": "Bank of Baroda expects two additional Reserve Bank rate hikes",
    "file": "20261205-174641-ef1b22.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796477768.6408594,
+   "title": "Gold price prediction 2027: Can MCX gold rate in India reclaim  ₹1.50 lakh or fall towards  ₹1 lakh? Experts' views",
+   "headline": "MCX gold recovers above ₹1.30 lakh per 10 grams after US jobs data",
+   "file": "20261205-190608-3e5b9a.jpg",
    "status": "dry-run"
   }
  ]
