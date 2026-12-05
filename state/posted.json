@@ -522,7 +522,12 @@
   "ad66c87235ead105": 1796469497.395972,
   "d545e9fa84c1b98f": 1796469499.3825085,
   "9d81125ac8e3d89c": 1796469499.3959978,
-  "7eead00bb704122d": 1796469504.1055079
+  "7eead00bb704122d": 1796469504.1055079,
+  "2cc1bf9fd9e7ac98": 1796472996.2025836,
+  "ce6d7cd3be6b796c": 1796472996.31516,
+  "2c4771f6f68750e7": 1796472998.4382317,
+  "0bc64c287343b0b0": 1796472998.6623073,
+  "ef1b22a851c992c6": 1796472999.5591354
  },
  "posts": [
   {
@@ -915,6 +920,13 @@
    "title": "Air India cuts free airport lounge access for Maharaja Club members: Which airports will retain the benefit",
    "headline": "Air India cuts free lounge access for economy loyalty members",
    "file": "20261205-164828-7eead0.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796473001.5985036,
+   "title": "El Nino, global inflation risks may push RBI to deliver two more rate hikes: Bank of Baroda Research",
+   "headline": "Bank of Baroda expects two additional Reserve Bank rate hikes",
+   "file": "20261205-174641-ef1b22.jpg",
    "status": "dry-run"
   }
  ]
