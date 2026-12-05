@@ -492,7 +492,12 @@
   "e6f52dab98b68004": 1796446104.7413075,
   "f4e0080762fa3d82": 1796446104.825594,
   "54b4bf64e99b2a6d": 1796446105.3995216,
-  "1b051c2eee691414": 1796446106.3462405
+  "1b051c2eee691414": 1796446106.3462405,
+  "073e00d4a1f7a55d": 1796449717.903894,
+  "e54be151bd8a8090": 1796449718.1441257,
+  "e5621ec6a9dd16a4": 1796449718.3084283,
+  "71c311e79fab9a5f": 1796449718.4585004,
+  "728b97ef2ae3d370": 1796449719.9581056
  },
  "posts": [
   {
@@ -843,6 +848,13 @@
    "title": "Berkshire’s stock after Buffett",
    "headline": "Berkshire Hathaway outlook after Warren Buffett",
    "file": "20261205-101829-1b051c.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796449723.695722,
+   "title": "IREDA board approves up to  ₹2,994 crore fundraising through QIP. What does it mean for PSU shares?",
+   "headline": "IREDA board approves raising up to ₹2,994 crore through QIP",
+   "file": "20261205-111843-728b97.jpg",
    "status": "dry-run"
   }
  ]
