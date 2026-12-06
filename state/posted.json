@@ -620,7 +620,10 @@
   "54a80ce743915da5": 1796565217.746433,
   "6158711817d1dd40": 1796565218.043567,
   "0aad6ec5aaab31e0": 1796565220.6009262,
-  "ff48377ce0037181": 1796565220.6021228
+  "ff48377ce0037181": 1796565220.6021228,
+  "e2766f0a637c8f4e": 1796567772.5108962,
+  "02f313a6055c1293": 1796567773.426455,
+  "c35d63d1be3292b8": 1796567775.578034
  },
  "posts": [
   {
@@ -1139,6 +1142,13 @@
    "title": "SpiceJet's survival plans run into auditor doubts",
    "headline": "SpiceJet auditor issues disclaimer of opinion amid survival doubts",
    "file": "20261206-192341-ff4837.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796567778.2225986,
+   "title": "Fibe Joins Year-End IPO Rush, Issue To Open On December 10",
+   "headline": "Lending startup Fibe sets initial public offering for December 10",
+   "file": "20261206-200617-c35d63.jpg",
    "status": "dry-run"
   }
  ]
