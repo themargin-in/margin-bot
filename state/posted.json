@@ -568,7 +568,9 @@
   "81972f15671576c0": 1796522422.9365838,
   "11c21f59cda21418": 1796522423.930131,
   "102368bbd83fe3c4": 1796522425.0531404,
-  "a9e5f9e6b10545ca": 1796527130.6632314
+  "a9e5f9e6b10545ca": 1796527130.6632314,
+  "c11c42befccbea17": 1796531269.1689236,
+  "09f6453f2f7e680f": 1796531269.7716317
  },
  "posts": [
   {
@@ -1024,6 +1026,13 @@
    "title": "What will Bumble CEO Whitney Wolfe Herd get after $1.3 billion Ithaca deal? Inside her $5.7 million exit payout",
    "headline": "Ithaca Holdings acquires Bumble in $1.3 billion sale agreement",
    "file": "20261206-084851-a9e5f9.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796531271.0960295,
+   "title": "Tata Sons IPO: Holding Company Forms Taskforce, Targets June-August 2027 Listing",
+   "headline": "Tata Sons sets up taskforce to prepare for public listing",
+   "file": "20261206-095750-09f645.jpg",
    "status": "dry-run"
   }
  ]
