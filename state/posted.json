@@ -574,7 +574,13 @@
   "116dc142ab3c8a78": 1796534919.3491752,
   "83e2050765fb5e42": 1796534919.905288,
   "2d215e6eed38fc57": 1796534920.8664455,
-  "60b17e311c299bd5": 1796534922.1282823
+  "60b17e311c299bd5": 1796534922.1282823,
+  "d509424b377b6d3b": 1796538067.7134814,
+  "49519ef555b152d9": 1796538067.759577,
+  "4752cd6c6bd00b6a": 1796538068.4157052,
+  "34b9c2baf2e35eed": 1796538069.5490663,
+  "b282c95f6916d808": 1796538070.5095494,
+  "ae888f775ee9682f": 1796538071.140954
  },
  "posts": [
   {
@@ -1044,6 +1050,13 @@
    "title": "RBI easing bond access may attract Rs 7.25 tn in forex inflows",
    "headline": "RBI bond access relaxation expected to draw massive foreign inflows",
    "file": "20261206-105843-60b17e.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796538072.506638,
+   "title": "He Left Home at 15 to Study at IIT Delhi. Now, His AI Startup Coram AI Has Raised Rs 615 Crore",
+   "headline": "Coram AI raises ₹615 crore in new funding",
+   "file": "20261206-115112-ae888f.jpg",
    "status": "dry-run"
   }
  ]
