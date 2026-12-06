@@ -560,7 +560,14 @@
   "6ce982803d17a3e2": 1796492197.0578914,
   "3f802726b6eca768": 1796492199.3554404,
   "a89e5db671864c0e": 1796492200.831742,
-  "41d84588658ea9e2": 1796495732.367994
+  "41d84588658ea9e2": 1796495732.367994,
+  "f03c36c00593aaa7": 1796522418.676784,
+  "7770f511bb19425f": 1796522419.137334,
+  "d05f02c92f5951ae": 1796522420.334016,
+  "49c4b9c5322e5bb5": 1796522421.6267562,
+  "81972f15671576c0": 1796522422.9365838,
+  "11c21f59cda21418": 1796522423.930131,
+  "102368bbd83fe3c4": 1796522425.0531404
  },
  "posts": [
   {
@@ -1002,6 +1009,13 @@
    "title": "Microsoft’s voluntary buyout offer deadline nears end for US employees: What are financial benefits? Who is eligible?",
    "headline": "Microsoft Voluntary Exit Offer Deadline Approaches For Eligible Employees",
    "file": "20261206-000533-41d845.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796522426.7259665,
+   "title": "Stock Market Today, 6 December 2026: Sensex Rises 430 Points, Nifty Near 25,700; What to Watch on Monday?",
+   "headline": "Sensex rises 430 points as benchmark indices close higher",
+   "file": "20261206-073026-102368.jpg",
    "status": "dry-run"
   }
  ]
