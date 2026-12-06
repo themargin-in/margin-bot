@@ -630,7 +630,9 @@
   "1addae7150802ed5": 1796571216.3328083,
   "2b0f0fa553073897": 1796571216.6016958,
   "8453e95242b0f864": 1796571219.9730964,
-  "fa5d567353b3e7f5": 1796571221.8480985
+  "fa5d567353b3e7f5": 1796571221.8480985,
+  "d7d75757c0ebe4d7": 1796574819.7571588,
+  "2a70ca29e5f25d56": 1796574821.9209511
  },
  "posts": [
   {
@@ -1163,6 +1165,13 @@
    "title": "RBI raises India's GDP growth forecast to 7.5% despite El Niño pressure: What's powering the economy?",
    "headline": "RBI raises India GDP growth forecast to 7.5 percent",
    "file": "20261206-210344-fa5d56.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796574824.0654356,
+   "title": "Stock market changes from December 7: Closing auction timings, derivatives trading and F&O settlement explained",
+   "headline": "SEBI revises stock market closing auction timings and derivatives trading rules",
+   "file": "20261206-220343-2a70ca.jpg",
    "status": "dry-run"
   }
  ]
