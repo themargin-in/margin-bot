@@ -567,7 +567,8 @@
   "49c4b9c5322e5bb5": 1796522421.6267562,
   "81972f15671576c0": 1796522422.9365838,
   "11c21f59cda21418": 1796522423.930131,
-  "102368bbd83fe3c4": 1796522425.0531404
+  "102368bbd83fe3c4": 1796522425.0531404,
+  "a9e5f9e6b10545ca": 1796527130.6632314
  },
  "posts": [
   {
@@ -1016,6 +1017,13 @@
    "title": "Stock Market Today, 6 December 2026: Sensex Rises 430 Points, Nifty Near 25,700; What to Watch on Monday?",
    "headline": "Sensex rises 430 points as benchmark indices close higher",
    "file": "20261206-073026-102368.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796527132.208879,
+   "title": "What will Bumble CEO Whitney Wolfe Herd get after $1.3 billion Ithaca deal? Inside her $5.7 million exit payout",
+   "headline": "Ithaca Holdings acquires Bumble in $1.3 billion sale agreement",
+   "file": "20261206-084851-a9e5f9.jpg",
    "status": "dry-run"
   }
  ]
