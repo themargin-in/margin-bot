@@ -580,7 +580,8 @@
   "4752cd6c6bd00b6a": 1796538068.4157052,
   "34b9c2baf2e35eed": 1796538069.5490663,
   "b282c95f6916d808": 1796538070.5095494,
-  "ae888f775ee9682f": 1796538071.140954
+  "ae888f775ee9682f": 1796538071.140954,
+  "8e821ccb7d7335da": 1796542979.5557332
  },
  "posts": [
   {
@@ -1057,6 +1058,13 @@
    "title": "He Left Home at 15 to Study at IIT Delhi. Now, His AI Startup Coram AI Has Raised Rs 615 Crore",
    "headline": "Coram AI raises ₹615 crore in new funding",
    "file": "20261206-115112-ae888f.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796542981.062081,
+   "title": "Adani Ports acquires Karanja Terminal for  ₹682 crore; plans  ₹2,000-crore investment over next decade | What we know",
+   "headline": "Adani Ports acquires Karanja Terminal for ₹682 crore through insolvency",
+   "file": "20261206-131300-8e821c.jpg",
    "status": "dry-run"
   }
  ]
