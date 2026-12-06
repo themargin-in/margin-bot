@@ -616,7 +616,11 @@
   "cfbe13e82b6b02e4": 1796560923.6197386,
   "3dffae710ff22225": 1796560923.8475618,
   "e5d37922c4e3ac46": 1796560924.5266707,
-  "2f08bb106c31fbdb": 1796560926.6094348
+  "2f08bb106c31fbdb": 1796560926.6094348,
+  "54a80ce743915da5": 1796565217.746433,
+  "6158711817d1dd40": 1796565218.043567,
+  "0aad6ec5aaab31e0": 1796565220.6009262,
+  "ff48377ce0037181": 1796565220.6021228
  },
  "posts": [
   {
@@ -1128,6 +1132,13 @@
    "title": "India Glycols’ Specialty Materials Margins Fall to 14.6%. Can Its Rapidly Growing New Chemicals Business Reverse the Trend?",
    "headline": "India Glycols reports specialty materials margins at 14 percent",
    "file": "20261206-181207-2f08bb.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796565222.0431929,
+   "title": "SpiceJet's survival plans run into auditor doubts",
+   "headline": "SpiceJet auditor issues disclaimer of opinion amid survival doubts",
+   "file": "20261206-192341-ff4837.jpg",
    "status": "dry-run"
   }
  ]
