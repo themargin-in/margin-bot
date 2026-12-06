@@ -634,7 +634,13 @@
   "d7d75757c0ebe4d7": 1796574819.7571588,
   "2a70ca29e5f25d56": 1796574821.9209511,
   "4272a64c41a3be5b": 1796578360.604103,
-  "71d5a1d8154265c6": 1796578362.661226
+  "71d5a1d8154265c6": 1796578362.661226,
+  "e3de8622e5f29db9": 1796581859.645765,
+  "41c6eff429f6a6a8": 1796581859.964096,
+  "653e106d0bd3f83e": 1796581861.8383987,
+  "6c3f22df48e43f73": 1796581862.3490918,
+  "d7d68b3ac62ac4bf": 1796581863.149059,
+  "159ac01217716935": 1796581864.4164538
  },
  "posts": [
   {
@@ -1181,6 +1187,13 @@
    "title": "Otis India expects annual revenue to grow in the high teens over 5 yrs",
    "headline": "Otis India targets high teens annual revenue growth over five years",
    "file": "20261206-230243-71d5a1.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796581865.9587166,
+   "title": "Between November 30 and December 05, 2026, as many as 18 Indian startups from diverse sectors raised over $222 million in funding from investors. These sectors include Spacetech, Proptech, Traveltech, D2C, Fintech, AI, Cleantech, Enterprise AI, Gaming,",
+   "headline": "Indian startups secure over $222 million across 18 deals",
+   "file": "20261207-000105-159ac0.jpg",
    "status": "dry-run"
   }
  ]
