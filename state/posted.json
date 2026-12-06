@@ -632,7 +632,9 @@
   "8453e95242b0f864": 1796571219.9730964,
   "fa5d567353b3e7f5": 1796571221.8480985,
   "d7d75757c0ebe4d7": 1796574819.7571588,
-  "2a70ca29e5f25d56": 1796574821.9209511
+  "2a70ca29e5f25d56": 1796574821.9209511,
+  "4272a64c41a3be5b": 1796578360.604103,
+  "71d5a1d8154265c6": 1796578362.661226
  },
  "posts": [
   {
@@ -1172,6 +1174,13 @@
    "title": "Stock market changes from December 7: Closing auction timings, derivatives trading and F&O settlement explained",
    "headline": "SEBI revises stock market closing auction timings and derivatives trading rules",
    "file": "20261206-220343-2a70ca.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796578363.983879,
+   "title": "Otis India expects annual revenue to grow in the high teens over 5 yrs",
+   "headline": "Otis India targets high teens annual revenue growth over five years",
+   "file": "20261206-230243-71d5a1.jpg",
    "status": "dry-run"
   }
  ]
