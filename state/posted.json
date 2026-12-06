@@ -611,7 +611,12 @@
   "e1f26c342e23a97b": 1796557145.053128,
   "ed24d2e2c6da4a27": 1796557145.8173244,
   "105ed51cc05342f6": 1796557146.814671,
-  "7ce5b7c14b3d4992": 1796557148.0304193
+  "7ce5b7c14b3d4992": 1796557148.0304193,
+  "8b03bba243b75c24": 1796560923.3572133,
+  "cfbe13e82b6b02e4": 1796560923.6197386,
+  "3dffae710ff22225": 1796560923.8475618,
+  "e5d37922c4e3ac46": 1796560924.5266707,
+  "2f08bb106c31fbdb": 1796560926.6094348
  },
  "posts": [
   {
@@ -1116,6 +1121,13 @@
    "title": "Foreign Investors Turn Net Sellers Ahead of RBI Policy Announcement, Offload Rs. 1,552 Crore Worth of Shares in Two Sessions; Domestic Funds Step In",
    "headline": "Foreign investors offload shares ahead of RBI policy announcement",
    "file": "20261206-170910-7ce5b7.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796560928.0287712,
+   "title": "India Glycols’ Specialty Materials Margins Fall to 14.6%. Can Its Rapidly Growing New Chemicals Business Reverse the Trend?",
+   "headline": "India Glycols reports specialty materials margins at 14 percent",
+   "file": "20261206-181207-2f08bb.jpg",
    "status": "dry-run"
   }
  ]
