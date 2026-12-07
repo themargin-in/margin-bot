@@ -1,8 +1,5 @@
 {
  "seen": {
-  "507b1e9b0b9826f5": 1796064629.4504313,
-  "9f1925a8b34fb4bd": 1796064629.8424606,
-  "240ad3478b06ec6e": 1796064633.3602686,
   "0cfa0684d7fef4e5": 1796094418.5927103,
   "d2c8d581fed570b4": 1796094418.6243174,
   "b5f3aef3e47fda65": 1796094419.7100458,
@@ -653,7 +650,12 @@
   "3a1ef23918daa41f": 1796665964.7796628,
   "7a4c6123d6866146": 1796665966.4795568,
   "f6329e9d5db3a92c": 1796665968.7007322,
-  "6c146c848ad31e9e": 1796665969.09158
+  "6c146c848ad31e9e": 1796665969.09158,
+  "dd4fd8652f5ccce6": 1796669505.2841434,
+  "df91c87a75d6b8e9": 1796669507.1635609,
+  "96382f1a4d1b0fc1": 1796669510.5951762,
+  "d95fece4572af6d3": 1796669524.5566056,
+  "99f7bc986877a865": 1796669526.1123025
  },
  "posts": [
   {
@@ -1298,6 +1300,13 @@
    "title": "Equity markets rally for second day on heavy buying in IT stocks, Sensex jumps 681 points",
    "headline": "Sensex jumps 681 points as equity markets rally on IT buying",
    "file": "20261207-232253-6c146c.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796669527.7333317,
+   "title": "Monomark Engineering IPO Allotment Status: Check allotment online on Bigshare, BSE and NSE; here's a step-by-step guide",
+   "headline": "Monomark Engineering finalizes IPO allotment after drawing 140 times subscription",
+   "file": "20261208-002207-99f7bc.jpg",
    "status": "dry-run"
   }
  ]
