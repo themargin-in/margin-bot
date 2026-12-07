@@ -657,7 +657,16 @@
   "4318eb75760087d3": 1796614047.9798636,
   "8d1ca3397448886e": 1796614048.2570758,
   "ae02d92068f6df31": 1796614050.105767,
-  "f7f58a36691e174d": 1796614050.135984
+  "f7f58a36691e174d": 1796614050.135984,
+  "b84e71e49f2a45cb": 1796618714.7928555,
+  "1995fadf0d676a15": 1796618715.5517266,
+  "a3d9960413206ce2": 1796618715.7746675,
+  "f0da610af3b830bd": 1796618715.808995,
+  "44a89d2db3ba285c": 1796618716.4068406,
+  "698d6543c98a4e81": 1796618717.1207247,
+  "244b95cea9ad9a4d": 1796618717.977411,
+  "d9346200c08c6d3a": 1796618720.939113,
+  "0a9dd0992f54652e": 1796618721.837688
  },
  "posts": [
   {
@@ -1225,6 +1234,13 @@
    "title": "RBI Hikes Repo Rate to 6.00% as India Battles Broad-Based Inflation Pressures",
    "headline": "RBI increases repo rate to 6 percent amid inflation pressures",
    "file": "20261207-085731-f7f58a.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796618723.6622443,
+   "title": "Sensex gains 109 points, Nifty above 25,700 as IT stocks rally, banks slip",
+   "headline": "Sensex rises 109 points and Nifty holds above 25,700",
+   "file": "20261207-101523-0a9dd0.jpg",
    "status": "dry-run"
   }
  ]
