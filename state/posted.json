@@ -711,7 +711,14 @@
   "80f68f02835da716": 1796730540.4247859,
   "aa4bc38402269543": 1796730545.7180707,
   "f5f92af7e9f318ce": 1796730556.5921912,
-  "8917ce40fee2a916": 1796730557.9787679
+  "8917ce40fee2a916": 1796730557.9787679,
+  "2e08e37065da6530": 1796734620.6594565,
+  "905d842c8d1f865b": 1796734624.4296827,
+  "2cd5fa8f9e08a98b": 1796734626.4277725,
+  "0496d5e4f02b34db": 1796734627.3275635,
+  "013bf8777ff3dd08": 1796734627.4756215,
+  "8d33970f1e3a38fb": 1796734630.814845,
+  "795f35c779c191d1": 1796734631.5706868
  },
  "posts": [
   {
@@ -1419,6 +1426,13 @@
    "title": "Generali Central Insurance penalised  ₹1.89 crore for operating without appointed actuary; compliance lapse flagged again",
    "headline": "IRDAI penalises Generali Central Insurance for operating without actuary",
    "file": "20261208-161703-01003c.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796734632.8697338,
+   "title": "Curefoods Raises Rs 125 Crore from BlackSoil to Expand Krispy Kreme Stores",
+   "headline": "Curefoods raises Rs 125 crore from BlackSoil",
+   "file": "20261208-182712-795f35.jpg",
    "status": "dry-run"
   }
  ]
