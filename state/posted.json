@@ -689,7 +689,14 @@
   "a8024c2bad77b18b": 1796717987.8031096,
   "504825d01bd23adb": 1796717988.5310314,
   "5056196e80e6b088": 1796717988.6883123,
-  "fdcd0516a3f2efa9": 1796717989.3646863
+  "fdcd0516a3f2efa9": 1796717989.3646863,
+  "bc52643563899a3f": 1796722825.711944,
+  "3b2821361c9d1a5e": 1796722825.7258437,
+  "d0a3d67bbf9981bd": 1796722825.964704,
+  "1ef3684270baaff2": 1796722826.147952,
+  "c7bb74bac6a6d4e4": 1796722827.2815225,
+  "778112a451c462c6": 1796722830.812815,
+  "3cf186f848389eb0": 1796722831.860131
  },
  "posts": [
   {
@@ -1383,6 +1390,13 @@
    "title": "Masters’ Union University placements 2026: 4 students get  ₹1 cr salary package offers; Swiggy, Zomato among top firms",
    "headline": "Masters Union students secure four salary offers exceeding one crore rupees",
    "file": "20261208-134950-fdcd05.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796722833.3577833,
+   "title": "Nifty rebounds past 26,000 after six days; is a new all-time high ahead?",
+   "headline": "Nifty reclaims 26000 mark after six sessions",
+   "file": "20261208-151033-3cf186.jpg",
    "status": "dry-run"
   }
  ]
