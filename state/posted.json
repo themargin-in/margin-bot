@@ -658,7 +658,13 @@
   "99f7bc986877a865": 1796669526.1123025,
   "3440b3b65d649474": 1796694582.7279704,
   "09b1460ce3b45e20": 1796694582.8089397,
-  "ae20121cfc4c5809": 1796694582.841385
+  "ae20121cfc4c5809": 1796694582.841385,
+  "2ac81de51e84acb2": 1796698027.6160069,
+  "4ef6de1ea9a506a2": 1796698027.8512993,
+  "6aa07a80d5d784e6": 1796698027.877291,
+  "bdce0d14d4b94a50": 1796698028.0093434,
+  "11d2085a10fe0f5c": 1796698029.7006054,
+  "7e476a63c40e7684": 1796698031.7192
  },
  "posts": [
   {
@@ -1317,6 +1323,13 @@
    "title": "Bharat Forge-led consortium wins bid to develop fifth-gen fighter jets; to boost IAF’s AMCA programme | Details",
    "headline": "Bharat Forge Consortium Wins Bid To Build Fifth-Generation Fighter Jets",
    "file": "20261208-071943-ae2012.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796698033.0576804,
+   "title": "Indian shares seen higher as oil slides; Fed in focus",
+   "headline": "Indian shares set for higher opening as oil prices slide",
+   "file": "20261208-081712-7e476a.jpg",
    "status": "dry-run"
   }
  ]
