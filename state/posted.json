@@ -1,9 +1,5 @@
 {
  "seen": {
-  "d64ce0df1b6b3155": 1796111974.2762656,
-  "8303b65a8c476281": 1796111974.5856066,
-  "da134cbdac916d11": 1796111976.1126263,
-  "3af15ca1101c1368": 1796111976.8272433,
   "5260d2b122b814df": 1796121158.7691143,
   "45bcebb69119aea7": 1796121158.8470924,
   "1ad1514c1f20bdbb": 1796121158.9973907,
@@ -685,7 +681,15 @@
   "e588d7dd70782438": 1796712869.6274652,
   "80b6abcbd431b23d": 1796712870.0773764,
   "b6f00ef63fe6c316": 1796712870.203413,
-  "70e27a34dc2ce7a9": 1796712873.4733212
+  "70e27a34dc2ce7a9": 1796712873.4733212,
+  "8af6835cd0e1d654": 1796717984.0523574,
+  "bc2da6a53db0c653": 1796717985.064775,
+  "5727a3b913f066ba": 1796717985.4879153,
+  "399508c9cebd5f21": 1796717987.060623,
+  "a8024c2bad77b18b": 1796717987.8031096,
+  "504825d01bd23adb": 1796717988.5310314,
+  "5056196e80e6b088": 1796717988.6883123,
+  "fdcd0516a3f2efa9": 1796717989.3646863
  },
  "posts": [
   {
@@ -1372,6 +1376,13 @@
    "title": "PC Jeweller share price rises 77% in 6 months: What's driving the rally? Should you buy, sell or hold - What experts say",
    "headline": "PC Jeweller shares jump as company reports strong quarterly profit",
    "file": "20261208-122434-70e27a.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796717990.7130518,
+   "title": "Masters’ Union University placements 2026: 4 students get  ₹1 cr salary package offers; Swiggy, Zomato among top firms",
+   "headline": "Masters Union students secure four salary offers exceeding one crore rupees",
+   "file": "20261208-134950-fdcd05.jpg",
    "status": "dry-run"
   }
  ]
