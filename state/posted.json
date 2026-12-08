@@ -707,7 +707,10 @@
   "8eb91d0bb1d57e5e": 1796747679.5212393,
   "98930d9d295e148c": 1796747681.0741637,
   "42e95f8abdfa6b52": 1796747682.0646107,
-  "a5aacb21bfd66fe2": 1796751987.9816146
+  "a5aacb21bfd66fe2": 1796751987.9816146,
+  "5610d85429a1f552": 1796755388.1557522,
+  "a49b7a74bc747d58": 1796755391.2362092,
+  "a81707f8f9af6c23": 1796755392.167555
  },
  "posts": [
   {
@@ -1450,6 +1453,13 @@
    "title": "Eternal, DMart to Meesho: India’s top 10 self-made companies and their valuations in 2026",
    "headline": "Eternal tops India self-made companies list with ₹3.23 lakh crore valuation",
    "file": "20261208-231629-a5aacb.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796755405.0637338,
+   "title": "Lululemon to Phase Out Footwear in New CEO’s First Major Shift",
+   "headline": "Lululemon to exit footwear business under new CEO Heidi O'Neill",
+   "file": "20261209-001324-a81707.jpg",
    "status": "dry-run"
   }
  ]
