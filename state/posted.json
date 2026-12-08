@@ -1,20 +1,5 @@
 {
  "seen": {
-  "26250e42a2714d9e": 1796145201.4967017,
-  "f54edffa083f31c9": 1796145201.7462184,
-  "ca39159686a212b6": 1796145201.8075821,
-  "eeb27e70b15004ae": 1796145201.8863223,
-  "0b6e6dffdc234e7e": 1796145201.917711,
-  "9262b71afc6b39fc": 1796145202.5057766,
-  "9b688e9b5cad9d08": 1796145202.6112337,
-  "95da0e17f4d4624f": 1796145202.7128227,
-  "bc3f83accc9f6fc8": 1796145202.731272,
-  "eff7eb76944d1482": 1796145203.9138365,
-  "70eae04799c7107c": 1796145204.5224843,
-  "cbffc43ad45e94cc": 1796145204.762584,
-  "529e26afc70e6bae": 1796145205.599164,
-  "328e141ae1a48d7e": 1796145206.27952,
-  "de0415d6995cd764": 1796145209.1968687,
   "f9c8a0b2603fc715": 1796152393.1926389,
   "df10359831e387d6": 1796152393.2341945,
   "26509d0838b969d2": 1796152393.3552263,
@@ -721,7 +706,8 @@
   "70e441159d04872b": 1796747674.0156841,
   "8eb91d0bb1d57e5e": 1796747679.5212393,
   "98930d9d295e148c": 1796747681.0741637,
-  "42e95f8abdfa6b52": 1796747682.0646107
+  "42e95f8abdfa6b52": 1796747682.0646107,
+  "a5aacb21bfd66fe2": 1796751987.9816146
  },
  "posts": [
   {
@@ -1457,6 +1443,13 @@
    "title": "Banks Hike Deposit Rates After RBI Repo Rate Increase",
    "headline": "Banks increase fixed deposit interest rates following repo rate hike",
    "file": "20261208-220443-42e95f.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796751990.1315992,
+   "title": "Eternal, DMart to Meesho: India’s top 10 self-made companies and their valuations in 2026",
+   "headline": "Eternal tops India self-made companies list with ₹3.23 lakh crore valuation",
+   "file": "20261208-231629-a5aacb.jpg",
    "status": "dry-run"
   }
  ]
