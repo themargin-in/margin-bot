@@ -655,7 +655,10 @@
   "df91c87a75d6b8e9": 1796669507.1635609,
   "96382f1a4d1b0fc1": 1796669510.5951762,
   "d95fece4572af6d3": 1796669524.5566056,
-  "99f7bc986877a865": 1796669526.1123025
+  "99f7bc986877a865": 1796669526.1123025,
+  "3440b3b65d649474": 1796694582.7279704,
+  "09b1460ce3b45e20": 1796694582.8089397,
+  "ae20121cfc4c5809": 1796694582.841385
  },
  "posts": [
   {
@@ -1307,6 +1310,13 @@
    "title": "Monomark Engineering IPO Allotment Status: Check allotment online on Bigshare, BSE and NSE; here's a step-by-step guide",
    "headline": "Monomark Engineering finalizes IPO allotment after drawing 140 times subscription",
    "file": "20261208-002207-99f7bc.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796694584.277291,
+   "title": "Bharat Forge-led consortium wins bid to develop fifth-gen fighter jets; to boost IAF’s AMCA programme | Details",
+   "headline": "Bharat Forge Consortium Wins Bid To Build Fifth-Generation Fighter Jets",
+   "file": "20261208-071943-ae2012.jpg",
    "status": "dry-run"
   }
  ]
