@@ -664,7 +664,19 @@
   "7e476a63c40e7684": 1796698031.7192,
   "f307a94801f1adef": 1796701792.8899622,
   "cfc93af4094803ac": 1796701794.1564248,
-  "a8234e9d8e0f97df": 1796701794.2131808
+  "a8234e9d8e0f97df": 1796701794.2131808,
+  "16806dc55121b544": 1796705643.6173005,
+  "9c36a12e1fdfb03a": 1796705644.232807,
+  "ddd280b3eae8b257": 1796705644.3376653,
+  "978914f13538cae1": 1796705644.9052734,
+  "ad8659545c3b2165": 1796705645.4547184,
+  "0d431cf4c1185eff": 1796705645.545041,
+  "07323264a28766c2": 1796705645.956481,
+  "4d47b30584f20c9e": 1796705647.0617547,
+  "bfffb192dba410ac": 1796705647.4604082,
+  "127f1825da8de818": 1796705647.7356057,
+  "eb37a48c703515ba": 1796705647.8145487,
+  "268f82c8acaba371": 1796705658.6660187
  },
  "posts": [
   {
@@ -1337,6 +1349,13 @@
    "title": "Ladakh launches Rs 100 Cr startup fund, targets 200 ventures annually",
    "headline": "Ladakh launches Rs 100 crore venture fund for local startups",
    "file": "20261208-091957-a8234e.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796705660.0975926,
+   "title": "Premji Invest names Ravi Kiran Vadapally CEO as TK Kurien set to retire",
+   "headline": "Premji Invest names Ravi Kiran Vadapally CEO as TK Kurien retires",
+   "file": "20261208-102419-268f82.jpg",
    "status": "dry-run"
   }
  ]
