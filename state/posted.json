@@ -1,8 +1,5 @@
 {
  "seen": {
-  "0cfa0684d7fef4e5": 1796094418.5927103,
-  "d2c8d581fed570b4": 1796094418.6243174,
-  "b5f3aef3e47fda65": 1796094419.7100458,
   "7db020b443960e57": 1796103255.4497428,
   "b8886fdfb418111b": 1796103255.4778883,
   "f7ef02aba2df7c99": 1796103255.529074,
@@ -664,7 +661,10 @@
   "6aa07a80d5d784e6": 1796698027.877291,
   "bdce0d14d4b94a50": 1796698028.0093434,
   "11d2085a10fe0f5c": 1796698029.7006054,
-  "7e476a63c40e7684": 1796698031.7192
+  "7e476a63c40e7684": 1796698031.7192,
+  "f307a94801f1adef": 1796701792.8899622,
+  "cfc93af4094803ac": 1796701794.1564248,
+  "a8234e9d8e0f97df": 1796701794.2131808
  },
  "posts": [
   {
@@ -1330,6 +1330,13 @@
    "title": "Indian shares seen higher as oil slides; Fed in focus",
    "headline": "Indian shares set for higher opening as oil prices slide",
    "file": "20261208-081712-7e476a.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796701797.77701,
+   "title": "Ladakh launches Rs 100 Cr startup fund, targets 200 ventures annually",
+   "headline": "Ladakh launches Rs 100 crore venture fund for local startups",
+   "file": "20261208-091957-a8234e.jpg",
    "status": "dry-run"
   }
  ]
