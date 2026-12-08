@@ -1,10 +1,5 @@
 {
  "seen": {
-  "4521ab11474816d4": 1796130018.3684018,
-  "7af47c868bc19b96": 1796130020.266274,
-  "5c8c9a7369c0e54d": 1796130022.9487076,
-  "5edf81df9b4fe2ff": 1796130023.3738093,
-  "918c5e586524306e": 1796130024.1484244,
   "5bba34be37b4ecce": 1796137242.8526285,
   "62acf14bdbf614ac": 1796137242.9245508,
   "2754a97219d713f2": 1796137243.3580933,
@@ -718,7 +713,17 @@
   "0496d5e4f02b34db": 1796734627.3275635,
   "013bf8777ff3dd08": 1796734627.4756215,
   "8d33970f1e3a38fb": 1796734630.814845,
-  "795f35c779c191d1": 1796734631.5706868
+  "795f35c779c191d1": 1796734631.5706868,
+  "750f01319f05a45e": 1796738889.1293023,
+  "203d788f5595679a": 1796738889.480996,
+  "054d42f41d81412f": 1796738889.9545145,
+  "171661b917114ab0": 1796738890.2379887,
+  "7ac78eece4f77f00": 1796738890.281802,
+  "70961eaae9d37077": 1796738890.4009864,
+  "0b498368b44f1442": 1796738897.558259,
+  "4d0cf89b541cc659": 1796738898.6869426,
+  "075cc789d995f171": 1796738903.309007,
+  "5221494539ff774a": 1796738903.9175286
  },
  "posts": [
   {
@@ -1433,6 +1438,13 @@
    "title": "Curefoods Raises Rs 125 Crore from BlackSoil to Expand Krispy Kreme Stores",
    "headline": "Curefoods raises Rs 125 crore from BlackSoil",
    "file": "20261208-182712-795f35.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796738908.480818,
+   "title": "Nifty 50 eyes positive 2026 close after sharp November recovery: How close is Dalal Street to a comeback?",
+   "headline": "Nifty 50 targets positive annual close following November recovery",
+   "file": "20261208-193828-522149.jpg",
    "status": "dry-run"
   }
  ]
