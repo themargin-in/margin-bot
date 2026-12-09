@@ -734,7 +734,21 @@
   "76377131fc285c3b": 1796820966.3319178,
   "ae5599ec6c4687b8": 1796820967.2031355,
   "72b2da53bf2e0818": 1796820968.0283377,
-  "4b6f0f2994ad99e3": 1796820969.1895428
+  "4b6f0f2994ad99e3": 1796820969.1895428,
+  "24dec4e4e38ea716": 1796827382.246031,
+  "63af1f595be3b80d": 1796827382.606217,
+  "f6e24708f76374fa": 1796827382.6761317,
+  "206927eef39d5385": 1796827382.9548793,
+  "4ed9375e88a86d79": 1796827383.113772,
+  "f37124327b607f8b": 1796827383.5487883,
+  "9fa1289e40c93e70": 1796827384.0306911,
+  "944830ac3ece085f": 1796827385.270891,
+  "d6990ed9fb250ba8": 1796827385.8303459,
+  "83684e93e59a7696": 1796827386.8747492,
+  "caa29fab3d07c630": 1796827387.9595397,
+  "76b04558aa88807b": 1796827392.426954,
+  "99173e1cc072df16": 1796827393.5671089,
+  "41a25c8a0d53e779": 1796827394.853873
  },
  "posts": [
   {
@@ -1533,6 +1547,13 @@
    "title": "Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of U.S. Fed decision",
    "headline": "Sensex rises 105 points as markets trade cautiously ahead of US Fed rate decision",
    "file": "20261209-182610-4b6f0f.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796827396.5551696,
+   "title": "Dec. 9: Sensex, Nifty end higher as investors await US Fed decision; IT, PSU banks support gains",
+   "headline": "Sensex and Nifty close higher ahead of US Federal Reserve decision",
+   "file": "20261209-201316-41a25c.jpg",
    "status": "dry-run"
   }
  ]
