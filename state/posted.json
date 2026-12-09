@@ -1,10 +1,5 @@
 {
  "seen": {
-  "c4e2349eb556f472": 1796190907.4775202,
-  "83e14e8e69ea14e8": 1796190907.5212085,
-  "ad99a0f2310b51c4": 1796190907.6783276,
-  "659ef7effde4fcec": 1796190908.2365932,
-  "fb7da1f8f85efd86": 1796190909.340297,
   "36197590a3c56d85": 1796198322.423912,
   "f2f2383bad2822bd": 1796198322.6744664,
   "f2f61dc3a4513261": 1796198322.7717524,
@@ -718,7 +713,17 @@
   "014f3c833934547e": 1796793293.6763275,
   "b635b2317a157c7e": 1796793293.9542036,
   "bf1682519a041cd6": 1796793295.9662015,
-  "ed363bfc2bf4f8e0": 1796793296.2504947
+  "ed363bfc2bf4f8e0": 1796793296.2504947,
+  "411738ddf293a504": 1796799875.4527233,
+  "b7416b3e4a16fdf5": 1796799875.7216396,
+  "9599bdf1c9746d2b": 1796799876.164154,
+  "503aaf89393d5e09": 1796799876.4522102,
+  "c0cdbd01690e1df7": 1796799876.544126,
+  "042c1103a60f5ef3": 1796799876.6250694,
+  "7e6df58d3fd937cf": 1796799876.862699,
+  "14ce550c79950e0a": 1796799877.3407829,
+  "3c71262add2128f2": 1796799878.8551776,
+  "c4ee19ca8f3390c5": 1796799890.5424762
  },
  "posts": [
   {
@@ -1489,6 +1494,13 @@
    "title": "Nifty breaches 26,000 before easing as India waits for US Fed decision",
    "headline": "Nifty touches 26,000 mark before easing ahead of US Federal Reserve decision",
    "file": "20261209-104457-ed363b.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796799892.4492145,
+   "title": "Indian sector diversity carries value in AI age, Macquarie says; sets Nifty target at 29,000",
+   "headline": "Macquarie sets Nifty target at 29,000 citing India sector diversity",
+   "file": "20261209-123452-c4ee19.jpg",
    "status": "dry-run"
   }
  ]
