@@ -1,15 +1,5 @@
 {
  "seen": {
-  "a5df1150b1ed188c": 1796314526.3851087,
-  "492f6119c427d6b7": 1796314526.4061913,
-  "a956247da9129cc5": 1796314526.4848342,
-  "5d503783fbff860c": 1796314526.6708536,
-  "08c6a6afa82a209b": 1796314526.8647451,
-  "4b3adc3cf579337b": 1796314527.1677213,
-  "53ba62761d1ab9de": 1796314527.444911,
-  "1cd601ec8fbf2b0f": 1796314527.993075,
-  "2436de172497b84c": 1796314528.0073006,
-  "7833a59eb9684b9a": 1796314532.5452332,
   "a93e0a590a46263f": 1796322224.233637,
   "845a38b9e70e0344": 1796322226.9729457,
   "1f9c61f479ef1dfe": 1796322228.3913488,
@@ -768,7 +758,12 @@
   "5c5a712938c3910f": 1796914306.6590028,
   "137e6a1d83c248f0": 1796914307.6372082,
   "48d39afbaf8e55d0": 1796914308.6440248,
-  "96af69925ed64bac": 1796914310.237566
+  "96af69925ed64bac": 1796914310.237566,
+  "e4c5ba3381701e30": 1796920058.3802085,
+  "cabc93dfe7e106c4": 1796920059.0120347,
+  "242b054bdf66a702": 1796920059.203214,
+  "48d492bc512b78a1": 1796920062.2744622,
+  "a273e79194f0e674": 1796920067.7775667
  },
  "posts": [
   {
@@ -1637,6 +1632,13 @@
    "title": "Amazon targets 10 pc of India's textile and apparel retail exports by 2030",
    "headline": "Amazon aims for 10 percent share of Indian textile exports",
    "file": "20261210-202151-96af69.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796920069.140034,
+   "title": "Nifty falls nearly 1% as IT slump and Reliance drop follow Fed rate hike",
+   "headline": "Nifty drops nearly one percent following Federal Reserve rate hike",
+   "file": "20261210-215748-a273e7.jpg",
    "status": "dry-run"
   }
  ]
