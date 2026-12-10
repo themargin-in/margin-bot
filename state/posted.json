@@ -742,7 +742,23 @@
   "b8aaedb2557866a2": 1796842107.2668848,
   "12c88d315492bf36": 1796842107.3656807,
   "c6414a1b4eb12534": 1796842107.9778814,
-  "dd3c34198c28e043": 1796842111.267519
+  "dd3c34198c28e043": 1796842111.267519,
+  "621eeaafb7cc68de": 1796872302.2026353,
+  "baa90330f82f6f91": 1796872302.4075298,
+  "6464a0dd2784dc13": 1796872302.4620006,
+  "53a93916259ea6e2": 1796872302.564395,
+  "77a2483b468c4110": 1796872302.7388608,
+  "deaa28aff44cb9cb": 1796872302.8774168,
+  "c649e5ef4a16eb50": 1796872302.8888447,
+  "d65fe44823b1e599": 1796872302.975981,
+  "c81c60edd187cb16": 1796872303.2087023,
+  "9085de5eb375b128": 1796872303.5930517,
+  "e3a7ce6418865c0b": 1796872303.709849,
+  "334cee38d9c29c60": 1796872303.8878949,
+  "f7246491fd37f9f1": 1796872304.0815377,
+  "52247560f9cb614c": 1796872304.7788424,
+  "b9f0b4f9218d5e13": 1796872305.07299,
+  "d0fcda9439456a81": 1796872305.698162
  },
  "posts": [
   {
@@ -1562,6 +1578,13 @@
    "title": "Apollo CEO warns of some risks to AI ecosystem if Nvidia steps back",
    "headline": "Apollo CEO Marc Rowan warns of risks if Nvidia steps back from AI financing",
    "file": "20261210-001835-dd3c34.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796872307.193759,
+   "title": "India: Bessemer leads $45m funding in fintech startup Oolka",
+   "headline": "Fintech startup Oolka raises $45 million in funding round led by Bessemer",
+   "file": "20261210-084146-d0fcda.jpg",
    "status": "dry-run"
   }
  ]
