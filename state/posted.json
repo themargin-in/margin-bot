@@ -1,10 +1,5 @@
 {
  "seen": {
-  "2d51a38930925b11": 1796295054.686052,
-  "044e22092e9ad10a": 1796295054.8064911,
-  "4b6183d4b8dc4d7c": 1796295057.1180675,
-  "67052490faec32ac": 1796295058.722981,
-  "eea5339c83c711be": 1796295062.0474167,
   "368ba2225bbe9a4f": 1796298448.1242363,
   "f713fe8e5c9eb34b": 1796298451.66117,
   "aedd41bfd9f975e6": 1796298451.9282916,
@@ -751,7 +746,18 @@
   "46916018463f5cab": 1796895250.6748853,
   "02ab5a6a6950b1bc": 1796895250.8506012,
   "6ea0ffc926c55972": 1796895250.879775,
-  "b1a25262dcbac32a": 1796895251.1401377
+  "b1a25262dcbac32a": 1796895251.1401377,
+  "a431630bc90e6049": 1796901938.9410155,
+  "0616d90f85149302": 1796901939.1748435,
+  "43f9625010289437": 1796901939.3118024,
+  "b27a2c8363b256e7": 1796901940.3343804,
+  "40208b3312d6447e": 1796901940.3939123,
+  "bfb4de878761d212": 1796901940.5489824,
+  "a045d9e1fab94333": 1796901943.0238366,
+  "fabd0e935fb47069": 1796901943.8145812,
+  "24e1861532bfbfca": 1796901946.1253183,
+  "1c27376e9034caf7": 1796901946.7147515,
+  "6a14a6e8622e7d54": 1796901946.826521
  },
  "posts": [
   {
@@ -1599,6 +1605,13 @@
    "title": "Niine Eyes Rs 200 Cr Fundraise to Expand Manufacturing and Distribution",
    "headline": "Niine looks to raise Rs 200 crore for expansion",
    "file": "20261210-150412-b1a252.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796901948.6829238,
+   "title": "SpiceJet seeks $195 million govt bailout through loans, tax refunds as crisis deepens; flights suspended till 17 Dec",
+   "headline": "SpiceJet seeks $195 million government bailout and extends flight suspension",
+   "file": "20261210-165548-6a14a6.jpg",
    "status": "dry-run"
   }
  ]
