@@ -780,7 +780,17 @@
   "73d737f1cbbfd7de": 1796929927.0869975,
   "cfbdc88fa79d74cf": 1796929932.9226067,
   "3fb4b2c092c0a050": 1796929935.3932846,
-  "ef2d2e5c660e1c93": 1796929937.6529276
+  "ef2d2e5c660e1c93": 1796929937.6529276,
+  "3a8be5250b33217f": 1796956751.415659,
+  "86e882939d5843a4": 1796956751.8026164,
+  "592f6bdec1fd6060": 1796956751.9473338,
+  "1da7dad467d1b664": 1796956752.0017796,
+  "a5234dcc217827e4": 1796956752.6834993,
+  "421a96eb3576955f": 1796956753.873064,
+  "ee0ef0dbea4ad334": 1796956754.861422,
+  "dfb9af542b8c16e4": 1796956755.5218756,
+  "f347f4af6030a637": 1796956756.5372639,
+  "cbd1bf3006899a7e": 1796956757.5756183
  },
  "posts": [
   {
@@ -1670,6 +1680,13 @@
    "title": "Ride-Hailing App InDrive Mulls US Share Sale Amid Expansion",
    "headline": "Ride-hailing platform InDrive mulls US initial public offering",
    "file": "20261211-004228-ef2d2e.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796956763.6667755,
+   "title": "K-shaped recovery continues; urban-rural consumption gap may widen: Upasana Chachra of Morgan Stanley",
+   "headline": "Morgan Stanley expects India GDP growth to normalize near 7 percent",
+   "file": "20261211-080923-cbd1bf.jpg",
    "status": "dry-run"
   }
  ]
