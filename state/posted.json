@@ -1,8 +1,5 @@
 {
  "seen": {
-  "d654787d939bad7e": 1796393208.607567,
-  "c0fda3294a592f4b": 1796393211.2590737,
-  "1d014ddf460deae1": 1796393211.8028982,
   "1234c88ea9a4588f": 1796398222.8952208,
   "2f9477181f91a112": 1796398223.7816334,
   "89736eb9c1b23b79": 1796398224.6953974,
@@ -722,7 +719,20 @@
   "e903722814793ae7": 1796994423.7400656,
   "8fede469ce5423b8": 1796994424.0907078,
   "e84ddda24034fda2": 1796994426.9018002,
-  "521dd99539b287c5": 1796994428.3620963
+  "521dd99539b287c5": 1796994428.3620963,
+  "612af7571efea68f": 1797001493.179007,
+  "d54cd982afcfea8a": 1797001493.2371395,
+  "2ae18dffbc2e9abf": 1797001493.296849,
+  "0cd569b12db0c402": 1797001493.4061599,
+  "6e91c77151e33131": 1797001493.4203331,
+  "c5930ee09ed6a74d": 1797001493.6507425,
+  "6cb6fdf102095edf": 1797001493.7235558,
+  "f56b3a43ad08ec8c": 1797001494.3958795,
+  "4b4dadf74fd4db2f": 1797001494.731174,
+  "3aa2691a1697ac89": 1797001495.2099135,
+  "044ae16d95bb6b1b": 1797001497.0562801,
+  "4bfbde6ec1d87236": 1797001502.2409499,
+  "d85e8034f22522b3": 1797001503.4929438
  },
  "posts": [
   {
@@ -1661,6 +1671,13 @@
    "title": "India’s IPO fundraising hits record ₹1.97 lakh crore in 2026, third straight annual high: Bloomberg",
    "headline": "India IPO fundraising hits record ₹1.97 lakh crore in 2026",
    "file": "20261211-183712-521dd9.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797001523.274996,
+   "title": "Nifty prediction for Monday, next week: Breakout above 26,000 or consolidation? Support, resistance, RSI",
+   "headline": "Sensex and Nifty end higher on Friday amid market volatility",
+   "file": "20261211-203522-d85e80.jpg",
    "status": "dry-run"
   }
  ]
