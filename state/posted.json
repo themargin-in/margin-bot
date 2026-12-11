@@ -1,22 +1,5 @@
 {
  "seen": {
-  "c6a530279eb31649": 1796352451.9754703,
-  "0fc12663eae6f1e3": 1796352452.3774655,
-  "b1ae55a4bc5e285a": 1796352453.0899348,
-  "fb3a550ddb94f3a6": 1796352453.517003,
-  "0b2adb3bd41c6aca": 1796352453.5757937,
-  "56ae4b4f7d8ccc9d": 1796352455.7428539,
-  "219122b416ac60ff": 1796352456.6575127,
-  "90523b6228c237ce": 1796352457.8996747,
-  "8512eb06b75badf3": 1796357111.618974,
-  "b9b658ed600a7718": 1796357097.824547,
-  "ea4db186792f14f7": 1796357097.9942198,
-  "1237dd97fc374c5a": 1796357098.889576,
-  "8c5056d462fa88b4": 1796357099.1780527,
-  "3be26dadea9783c4": 1796357099.3461542,
-  "8dadf7ebbe449d95": 1796357104.2933314,
-  "c0bb32915fe4a304": 1796357107.725657,
-  "a6c2d99e078a84e4": 1796357116.7888587,
   "dba1f6ce416c0bed": 1796362571.0138454,
   "f18cb00cea018738": 1796362571.112021,
   "5d8b1397b56e190e": 1796362571.242915,
@@ -790,7 +773,9 @@
   "ee0ef0dbea4ad334": 1796956754.861422,
   "dfb9af542b8c16e4": 1796956755.5218756,
   "f347f4af6030a637": 1796956756.5372639,
-  "cbd1bf3006899a7e": 1796956757.5756183
+  "cbd1bf3006899a7e": 1796956757.5756183,
+  "33d3626458762a11": 1796963187.627974,
+  "2e134c286c0cf5fe": 1796963189.340326
  },
  "posts": [
   {
@@ -1687,6 +1672,13 @@
    "title": "K-shaped recovery continues; urban-rural consumption gap may widen: Upasana Chachra of Morgan Stanley",
    "headline": "Morgan Stanley expects India GDP growth to normalize near 7 percent",
    "file": "20261211-080923-cbd1bf.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796963190.9557917,
+   "title": "Oravel Stays IPO Opens Today: Check the GMP, Price Band, Allotment Date and Other Key Details",
+   "headline": "Oyo parent Oravel Stays launches initial public offering today",
+   "file": "20261211-095630-2e134c.jpg",
    "status": "dry-run"
   }
  ]
