@@ -1,13 +1,5 @@
 {
  "seen": {
-  "e8080e49300e8e90": 1796389080.0872643,
-  "7472126863e81188": 1796389080.1679442,
-  "5a4d5cbee07ea0bd": 1796389080.3805013,
-  "0726663485c7c90e": 1796389080.4909205,
-  "1af917b04934a4b5": 1796389080.9901555,
-  "c581dd755953497c": 1796389082.7211764,
-  "8ff184f040571083": 1796389083.1590106,
-  "965d39a4fb533685": 1796389089.0102127,
   "d654787d939bad7e": 1796393208.607567,
   "c0fda3294a592f4b": 1796393211.2590737,
   "1d014ddf460deae1": 1796393211.8028982,
@@ -725,7 +717,12 @@
   "a5919f51daff7f01": 1796990049.8588455,
   "7102be7f2eca5dd5": 1796990052.0939593,
   "24ec656c20d89c5e": 1796990053.0891001,
-  "72532a2552b35200": 1796990054.4846692
+  "72532a2552b35200": 1796990054.4846692,
+  "0d443a000d0b84d1": 1796994420.4655545,
+  "e903722814793ae7": 1796994423.7400656,
+  "8fede469ce5423b8": 1796994424.0907078,
+  "e84ddda24034fda2": 1796994426.9018002,
+  "521dd99539b287c5": 1796994428.3620963
  },
  "posts": [
   {
@@ -1657,6 +1654,13 @@
    "title": "India IPO Fundraising Hits Record for Third Straight Year",
    "headline": "India IPO fundraising hits record for third consecutive year",
    "file": "20261211-172415-72532a.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1796994433.0449686,
+   "title": "India’s IPO fundraising hits record ₹1.97 lakh crore in 2026, third straight annual high: Bloomberg",
+   "headline": "India IPO fundraising hits record ₹1.97 lakh crore in 2026",
+   "file": "20261211-183712-521dd9.jpg",
    "status": "dry-run"
   }
  ]
