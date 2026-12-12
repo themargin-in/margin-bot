@@ -1,8 +1,5 @@
 {
  "seen": {
-  "61157deb4ae42693": 1796437397.9195104,
-  "5d19b4f6458b08a1": 1796437398.1770232,
-  "d78415a80a03c8ce": 1796437398.838938,
   "b7d7048a5f1fa2f2": 1796441424.1546507,
   "f7cef7d3b9793cef": 1796441424.163665,
   "b0ba8a14054165c6": 1796441424.2157383,
@@ -716,7 +713,11 @@
   "4b1f59094a497cae": 1797008228.2665,
   "f35564aceb1bcb84": 1797008229.0563636,
   "903b10bd026c4900": 1797012963.929146,
-  "8879190abce6173c": 1797012965.1136625
+  "8879190abce6173c": 1797012965.1136625,
+  "2cdf41edb1cf07a3": 1797043534.0411997,
+  "aab0fa9bbee8d9d4": 1797043534.3351698,
+  "2d38c8cdce8319d0": 1797043534.813281,
+  "7c8126d4b0045a1b": 1797043534.8513234
  },
  "posts": [
   {
@@ -1676,6 +1677,13 @@
    "title": "Markets log weekly gains amid inflation concerns as oil prices decline",
    "headline": "Indian stock markets post weekly gains despite persistent inflation concerns",
    "file": "20261211-234606-887919.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797043536.10728,
+   "title": "Nvidia rolls out fresh stock awards amid share rout: What's changing for employees and executives",
+   "headline": "Nvidia issues extra stock grants to newer employees amid share slump",
+   "file": "20261212-081535-7c8126.jpg",
    "status": "dry-run"
   }
  ]
