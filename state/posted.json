@@ -1,9 +1,5 @@
 {
  "seen": {
-  "b7d7048a5f1fa2f2": 1796441424.1546507,
-  "f7cef7d3b9793cef": 1796441424.163665,
-  "b0ba8a14054165c6": 1796441424.2157383,
-  "597f272711941ccf": 1796441425.0461705,
   "0d489bdd42c0b1d8": 1796446104.721941,
   "e6f52dab98b68004": 1796446104.7413075,
   "f4e0080762fa3d82": 1796446104.825594,
@@ -717,7 +713,11 @@
   "2cdf41edb1cf07a3": 1797043534.0411997,
   "aab0fa9bbee8d9d4": 1797043534.3351698,
   "2d38c8cdce8319d0": 1797043534.813281,
-  "7c8126d4b0045a1b": 1797043534.8513234
+  "7c8126d4b0045a1b": 1797043534.8513234,
+  "9f8541e43122080a": 1797049358.9222622,
+  "35e503dcd404e973": 1797049359.052392,
+  "6abe3acae52ef28f": 1797049360.3949683,
+  "4746310eff37026f": 1797049360.7111745
  },
  "posts": [
   {
@@ -1684,6 +1684,13 @@
    "title": "Nvidia rolls out fresh stock awards amid share rout: What's changing for employees and executives",
    "headline": "Nvidia issues extra stock grants to newer employees amid share slump",
    "file": "20261212-081535-7c8126.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797049362.1993618,
+   "title": "Anthropic to Enter Nasdaq 100, CoreWeave Exit in Index Reshuffle",
+   "headline": "Anthropic and four others set to join Nasdaq 100 index",
+   "file": "20261212-095241-474631.jpg",
    "status": "dry-run"
   }
  ]
