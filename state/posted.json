@@ -1,6 +1,5 @@
 {
  "seen": {
-  "41d84588658ea9e2": 1796495732.367994,
   "f03c36c00593aaa7": 1796522418.676784,
   "7770f511bb19425f": 1796522419.137334,
   "d05f02c92f5951ae": 1796522420.334016,
@@ -686,7 +685,9 @@
   "e5ecae329fca6bf1": 1797089460.638265,
   "f7b6faca9dccce05": 1797094350.3403707,
   "cb3e087a82283171": 1797094354.6527522,
-  "c039eb1bbd935ca1": 1797097886.9960704
+  "c039eb1bbd935ca1": 1797097886.9960704,
+  "0bf0c3e24aae20cc": 1797101340.8397212,
+  "1ad28c29469d5a91": 1797101341.7819064
  },
  "posts": [
   {
@@ -1730,6 +1731,13 @@
    "title": "Reserve Bank of India Proposes Overhaul of Internal Customer Grievance Rules Across Banks and NBFCs",
    "headline": "Reserve Bank of India proposes overhaul of internal customer grievance rules",
    "file": "20261212-232127-c039eb.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797101343.1862347,
+   "title": "Agrum Foods plans to raise Rs 180-200 crore via IPO",
+   "headline": "Agrum Foods plans to raise up to Rs 200 crore via IPO",
+   "file": "20261213-001902-1ad28c.jpg",
    "status": "dry-run"
   }
  ]
