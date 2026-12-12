@@ -1,9 +1,5 @@
 {
  "seen": {
-  "31c8978dbd0ea8ec": 1796458070.3164709,
-  "4f856dec47401282": 1796458070.9583907,
-  "c4716b93e0677dd9": 1796458071.0359328,
-  "60df4c914653eb0c": 1796458071.8016913,
   "05dacc9058b5e059": 1796462358.8093967,
   "34a108acc810cec3": 1796462359.0169888,
   "5f0127a28d570755": 1796462361.137544,
@@ -711,7 +707,10 @@
   "7a90ce41793de873": 1797055121.4642682,
   "77fef69e54eb2c21": 1797059721.9862337,
   "900766f27d669f37": 1797059722.0471885,
-  "72d3a5bfe1b75fcd": 1797059723.6827464
+  "72d3a5bfe1b75fcd": 1797059723.6827464,
+  "084014d94c78410a": 1797065914.9563875,
+  "81bb43b07b25c641": 1797065915.9787812,
+  "dc3609a5097f2870": 1797065917.3626812
  },
  "posts": [
   {
@@ -1699,6 +1698,13 @@
    "title": "Bitcoin down for second straight day, at $47,511 — Key things to watch for amid AI and security concerns",
    "headline": "Bitcoin slips for second consecutive day amid artificial intelligence security worries",
    "file": "20261212-124524-72d3a5.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797065918.6624653,
+   "title": "Dockers makes India debut with e-commerce launch; Thomas Scott to drive retail expansion",
+   "headline": "Dockers enters India through e-commerce launch",
+   "file": "20261212-142838-dc3609.jpg",
    "status": "dry-run"
   }
  ]
