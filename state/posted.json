@@ -1,9 +1,5 @@
 {
  "seen": {
-  "05dacc9058b5e059": 1796462358.8093967,
-  "34a108acc810cec3": 1796462359.0169888,
-  "5f0127a28d570755": 1796462361.137544,
-  "4bab101df38db605": 1796462361.313902,
   "9c0706940da1aa46": 1796466076.7547638,
   "fd7b82222b8658e2": 1796466076.7742236,
   "e46a2517cd342024": 1796466078.7924159,
@@ -710,7 +706,9 @@
   "72d3a5bfe1b75fcd": 1797059723.6827464,
   "084014d94c78410a": 1797065914.9563875,
   "81bb43b07b25c641": 1797065915.9787812,
-  "dc3609a5097f2870": 1797065917.3626812
+  "dc3609a5097f2870": 1797065917.3626812,
+  "60fe7281e46c2572": 1797070263.625458,
+  "04d31e64619a12fd": 1797070263.7016559
  },
  "posts": [
   {
@@ -1705,6 +1703,13 @@
    "title": "Dockers makes India debut with e-commerce launch; Thomas Scott to drive retail expansion",
    "headline": "Dockers enters India through e-commerce launch",
    "file": "20261212-142838-dc3609.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797070269.4918022,
+   "title": "Operation Sindoor drone maker Raphe mPhibr is now India's first defencetech unicorn",
+   "headline": "Drone maker Raphe mPhibr enters unicorn club",
+   "file": "20261212-154109-04d31e.jpg",
    "status": "dry-run"
   }
  ]
