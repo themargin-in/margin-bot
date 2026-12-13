@@ -1,15 +1,5 @@
 {
  "seen": {
-  "e2766f0a637c8f4e": 1796567772.5108962,
-  "02f313a6055c1293": 1796567773.426455,
-  "c35d63d1be3292b8": 1796567775.578034,
-  "98a3644cc58ce2cc": 1796571215.9719157,
-  "edce340e7a9c4d07": 1796571216.0710618,
-  "12b581478aadc24d": 1796571216.2132566,
-  "1addae7150802ed5": 1796571216.3328083,
-  "2b0f0fa553073897": 1796571216.6016958,
-  "8453e95242b0f864": 1796571219.9730964,
-  "fa5d567353b3e7f5": 1796571221.8480985,
   "d7d75757c0ebe4d7": 1796574819.7571588,
   "2a70ca29e5f25d56": 1796574821.9209511,
   "4272a64c41a3be5b": 1796578360.604103,
@@ -676,7 +666,9 @@
   "7a8fbabcbefb60f3": 1797171560.9069731,
   "6fb8f1b637f692b8": 1797171561.1170278,
   "9ee6d0b6d5f0c645": 1797171561.385397,
-  "199a63f57beffde0": 1797171561.82477
+  "199a63f57beffde0": 1797171561.82477,
+  "fff02e5661220cb1": 1797176210.5895422,
+  "d504ed54985edf97": 1797176211.7336903
  },
  "posts": [
   {
@@ -1776,6 +1768,13 @@
    "title": "MSEDCL IPO: Rs 10,000 Crore Issue, 19 Utilities Wait",
    "headline": "MSEDCL plans initial public offering to raise ₹10,000 crore",
    "file": "20261213-194924-285cd0.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797176213.0803087,
+   "title": "CCAvenue parent AvenuesAI lands  ₹90-crore Middle East deal to power AI-led fraud and credit scoring",
+   "headline": "CCAvenue parent AvenuesAI wins Middle East AI contract",
+   "file": "20261213-210652-d504ed.jpg",
    "status": "dry-run"
   }
  ]
