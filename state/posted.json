@@ -1,11 +1,5 @@
 {
  "seen": {
-  "e3de8622e5f29db9": 1796581859.645765,
-  "41c6eff429f6a6a8": 1796581859.964096,
-  "653e106d0bd3f83e": 1796581861.8383987,
-  "6c3f22df48e43f73": 1796581862.3490918,
-  "d7d68b3ac62ac4bf": 1796581863.149059,
-  "159ac01217716935": 1796581864.4164538,
   "4435071cb98241c1": 1796609269.811432,
   "1f1f6774eb15f94d": 1796609270.3276176,
   "f5715f41a64a29c6": 1796609270.4655766,
@@ -675,7 +669,9 @@
   "be1d8e0d27e4ac38": 1797184348.092213,
   "d3d19d46cfef478c": 1797184351.3901775,
   "fe91fe0e5baa7b44": 1797184352.1930242,
-  "86ada7d0c8ab73cd": 1797184353.1578686
+  "86ada7d0c8ab73cd": 1797184353.1578686,
+  "543d8c4cb5a29a99": 1797187908.8255582,
+  "a6558d6145dcb592": 1797187909.6782708
  },
  "posts": [
   {
@@ -1796,6 +1792,13 @@
    "title": "India-Canada CEPA may open new revenue streams for export-oriented IT firms",
    "headline": "India Canada trade agreement could unlock growth for export IT firms",
    "file": "20261213-232234-86ada7.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797187911.2615588,
+   "title": "Noida startup clocks  ₹2.5L in sales on  ₹1.5L spend at 2-day Delhi Comic Con; co-founder shares ‘pro-tip’ for brands",
+   "headline": "Noida startup Quoted Dhaaga pulls in ₹2.5 lakh at Comic Con",
+   "file": "20261214-002150-a6558d.jpg",
    "status": "dry-run"
   }
  ]
