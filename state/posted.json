@@ -1,11 +1,5 @@
 {
  "seen": {
-  "d6c9aaeda8b49173": 1796557141.829851,
-  "88c2bdbeca7c0a08": 1796557144.1674354,
-  "e1f26c342e23a97b": 1796557145.053128,
-  "ed24d2e2c6da4a27": 1796557145.8173244,
-  "105ed51cc05342f6": 1796557146.814671,
-  "7ce5b7c14b3d4992": 1796557148.0304193,
   "8b03bba243b75c24": 1796560923.3572133,
   "cfbe13e82b6b02e4": 1796560923.6197386,
   "3dffae710ff22225": 1796560923.8475618,
@@ -671,7 +665,13 @@
   "343222b2e8cfc189": 1797159272.3390443,
   "f2d1f43bcdf49072": 1797159273.0985477,
   "52bcea629edecd6b": 1797159273.936267,
-  "c721fc24fc1bee0e": 1797159274.6657953
+  "c721fc24fc1bee0e": 1797159274.6657953,
+  "bef8ec4ae9272098": 1797163024.3947961,
+  "812bb12c5e48f9cf": 1797163024.7771082,
+  "0d29f897eec1d23f": 1797163026.565851,
+  "653b4902530aeade": 1797163026.9154406,
+  "e294595c2c71a50f": 1797163027.921103,
+  "03bb4adfaef0c4d0": 1797163028.9711597
  },
  "posts": [
   {
@@ -1750,6 +1750,13 @@
    "title": "OYO earns 83.99% of FY26 operating revenue outside India",
    "headline": "OYO generates bulk of operating revenue outside India in FY26",
    "file": "20261213-150015-c32cd1.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797163030.3640776,
+   "title": "Goldman Sachs weighs 10% cut in junior banker hiring as AI boosts productivity: What lies ahead for freshers?",
+   "headline": "Goldman Sachs considers cutting junior banker hiring as AI adoption grows",
+   "file": "20261213-172710-03bb4a.jpg",
    "status": "dry-run"
   }
  ]
