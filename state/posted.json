@@ -1,7 +1,5 @@
 {
  "seen": {
-  "4272a64c41a3be5b": 1796578360.604103,
-  "71d5a1d8154265c6": 1796578362.661226,
   "e3de8622e5f29db9": 1796581859.645765,
   "41c6eff429f6a6a8": 1796581859.964096,
   "653e106d0bd3f83e": 1796581861.8383987,
@@ -672,7 +670,12 @@
   "54c4b14dc758bf8f": 1797180822.53883,
   "f147cb84edc7976d": 1797180823.840558,
   "30db96adc10a8ba5": 1797180824.347422,
-  "38e62d89e4da32ff": 1797180824.527115
+  "38e62d89e4da32ff": 1797180824.527115,
+  "0c5cdfeef1b15538": 1797184347.8916342,
+  "be1d8e0d27e4ac38": 1797184348.092213,
+  "d3d19d46cfef478c": 1797184351.3901775,
+  "fe91fe0e5baa7b44": 1797184352.1930242,
+  "86ada7d0c8ab73cd": 1797184353.1578686
  },
  "posts": [
   {
@@ -1786,6 +1789,13 @@
    "title": "IPO rush next week: Carlsberg India, Svatantra Microfin among 8 companies launching public issues",
    "headline": "Eight companies including Carlsberg India and Svatantra Microfin to launch IPOs",
    "file": "20261213-222345-38e62d.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797184354.4348233,
+   "title": "India-Canada CEPA may open new revenue streams for export-oriented IT firms",
+   "headline": "India Canada trade agreement could unlock growth for export IT firms",
+   "file": "20261213-232234-86ada7.jpg",
    "status": "dry-run"
   }
  ]
