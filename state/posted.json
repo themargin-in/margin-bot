@@ -1,10 +1,5 @@
 {
  "seen": {
-  "8b03bba243b75c24": 1796560923.3572133,
-  "cfbe13e82b6b02e4": 1796560923.6197386,
-  "3dffae710ff22225": 1796560923.8475618,
-  "e5d37922c4e3ac46": 1796560924.5266707,
-  "2f08bb106c31fbdb": 1796560926.6094348,
   "54a80ce743915da5": 1796565217.746433,
   "6158711817d1dd40": 1796565218.043567,
   "0aad6ec5aaab31e0": 1796565220.6009262,
@@ -671,7 +666,12 @@
   "0d29f897eec1d23f": 1797163026.565851,
   "653b4902530aeade": 1797163026.9154406,
   "e294595c2c71a50f": 1797163027.921103,
-  "03bb4adfaef0c4d0": 1797163028.9711597
+  "03bb4adfaef0c4d0": 1797163028.9711597,
+  "8d9a7f5ea7638efa": 1797166612.1094258,
+  "6c3e4127f3506c91": 1797166612.3017173,
+  "e37205635df2527e": 1797166612.3383508,
+  "708ef80a504d55d7": 1797166614.0697057,
+  "b32dcc936401febf": 1797166614.6943185
  },
  "posts": [
   {
@@ -1757,6 +1757,13 @@
    "title": "Goldman Sachs weighs 10% cut in junior banker hiring as AI boosts productivity: What lies ahead for freshers?",
    "headline": "Goldman Sachs considers cutting junior banker hiring as AI adoption grows",
    "file": "20261213-172710-03bb4a.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797166616.038353,
+   "title": "India-Canada massive US $50 bn trade deal: Jewellery, pharma among 6 sectors to benefit most | List, top stocks to watch",
+   "headline": "India and Canada sign trade pact aiming for $50 billion bilateral trade",
+   "file": "20261213-182655-b32dcc.jpg",
    "status": "dry-run"
   }
  ]
