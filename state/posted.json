@@ -1,10 +1,5 @@
 {
  "seen": {
-  "f1f8ab5c9cb83933": 1796665964.3051472,
-  "3a1ef23918daa41f": 1796665964.7796628,
-  "7a4c6123d6866146": 1796665966.4795568,
-  "f6329e9d5db3a92c": 1796665968.7007322,
-  "6c146c848ad31e9e": 1796665969.09158,
   "dd4fd8652f5ccce6": 1796669505.2841434,
   "df91c87a75d6b8e9": 1796669507.1635609,
   "96382f1a4d1b0fc1": 1796669510.5951762,
@@ -721,7 +716,22 @@
   "79c84234d35a9577": 1797261832.4934523,
   "7a22ef8ab9d340fb": 1797261833.1856701,
   "00ffbd4655d6730a": 1797267742.898248,
-  "acc5661cf545819e": 1797267746.9288917
+  "acc5661cf545819e": 1797267746.9288917,
+  "d5aee647821152a1": 1797274177.0992715,
+  "149be19d7e364a9b": 1797274177.1488228,
+  "77984133aecba6e4": 1797274177.4601336,
+  "d720d58b906aa071": 1797274179.311956,
+  "add778dab8453ae3": 1797274179.4780836,
+  "56dd3a9d79f27121": 1797274179.8308468,
+  "b3134070847c37d1": 1797274180.0928993,
+  "31131c995095238d": 1797274180.6410463,
+  "3d143f15564ff7a3": 1797274180.8310134,
+  "a595d351389eedbc": 1797274181.171023,
+  "dba3f5ac475ec95f": 1797274181.5987356,
+  "0539b4869ea69199": 1797274182.9309325,
+  "fd6a05cf0ce91b3e": 1797274184.0051198,
+  "a22d8db62f699b4d": 1797274186.8579307,
+  "06b86cfec7e19cba": 1797274187.5963628
  },
  "posts": [
   {
@@ -1898,6 +1908,13 @@
    "title": "MCX gold prices in India fall for third day, down  ₹2,000 per 10 grams. Is  ₹1.23 lakh the next crucial support?",
    "headline": "MCX gold prices fall for third consecutive session",
    "file": "20261214-223231-acc566.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797274190.4931304,
+   "title": "Retail inflation breaches RBI's upper limit for second month, rate hike bets rise",
+   "headline": "Retail inflation breaches RBI upper limit for second consecutive month",
+   "file": "20261215-001950-06b86c.jpg",
    "status": "dry-run"
   }
  ]
