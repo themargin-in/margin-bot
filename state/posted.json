@@ -1,20 +1,5 @@
 {
  "seen": {
-  "f307a94801f1adef": 1796701792.8899622,
-  "cfc93af4094803ac": 1796701794.1564248,
-  "a8234e9d8e0f97df": 1796701794.2131808,
-  "16806dc55121b544": 1796705643.6173005,
-  "9c36a12e1fdfb03a": 1796705644.232807,
-  "ddd280b3eae8b257": 1796705644.3376653,
-  "978914f13538cae1": 1796705644.9052734,
-  "ad8659545c3b2165": 1796705645.4547184,
-  "0d431cf4c1185eff": 1796705645.545041,
-  "07323264a28766c2": 1796705645.956481,
-  "4d47b30584f20c9e": 1796705647.0617547,
-  "bfffb192dba410ac": 1796705647.4604082,
-  "127f1825da8de818": 1796705647.7356057,
-  "eb37a48c703515ba": 1796705647.8145487,
-  "268f82c8acaba371": 1796705658.6660187,
   "294c4608b7fc662c": 1796708966.6201928,
   "b25db1caf72b74d5": 1796708966.729284,
   "428e863119184d29": 1796708966.7376962,
@@ -725,7 +710,12 @@
   "c988f8ba1b7e09bc": 1797303980.4666696,
   "69529fe318c8c86a": 1797303981.2436528,
   "4362471c7e8ea6b1": 1797303981.5958617,
-  "cbf17daf1af48bf8": 1797303983.133095
+  "cbf17daf1af48bf8": 1797303983.133095,
+  "b0eadb13f626373d": 1797311248.8148808,
+  "001fab4c0501804b": 1797311248.9470356,
+  "092202c3e86fb66c": 1797311249.2259028,
+  "06a4f9d7be50045c": 1797311250.0364847,
+  "11e6d178b96cf4ed": 1797311251.7890947
  },
  "posts": [
   {
@@ -1916,6 +1906,13 @@
    "title": "Adan’s airline ambitions, SpiceJet’s survival battle: Indian aviation braces for a turbulent 2027",
    "headline": "Adani explores airline entry as SpiceJet struggles with grounded fleet",
    "file": "20261215-083624-cbf17d.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797311255.4169989,
+   "title": "India-US trade deal may remove uncertainty, lift FPI sentiment",
+   "headline": "India and US announce interim bilateral trade agreement aiming to boost commerce",
+   "file": "20261215-103735-11e6d1.jpg",
    "status": "dry-run"
   }
  ]
