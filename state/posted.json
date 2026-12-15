@@ -1,8 +1,5 @@
 {
  "seen": {
-  "5610d85429a1f552": 1796755388.1557522,
-  "a49b7a74bc747d58": 1796755391.2362092,
-  "a81707f8f9af6c23": 1796755392.167555,
   "28ddd0e9e0059713": 1796782404.0752444,
   "377ef05f9ca27a08": 1796782404.9182923,
   "8ade523341b86782": 1796782405.0642524,
@@ -705,7 +702,16 @@
   "abb8945194737867": 1797357123.5090766,
   "9cb3b5a044376a89": 1797357126.2596188,
   "4fa382c9ce27e55c": 1797357126.5901186,
-  "070e59919f787b42": 1797357127.0721407
+  "070e59919f787b42": 1797357127.0721407,
+  "e4e21b4bbc674592": 1797361206.432217,
+  "8df034107fcf9209": 1797361207.8731422,
+  "3495c0fe804a5e34": 1797361208.8492863,
+  "c9d25cefa6450f5f": 1797361209.1247225,
+  "ad22b43dbae11f12": 1797361210.8507814,
+  "7e035c2614db149d": 1797361212.7903845,
+  "3460d9c683afbef4": 1797361222.3499997,
+  "7a5efed2767255d8": 1797361223.3982716,
+  "199eabdb18f607c8": 1797361224.4100204
  },
  "posts": [
   {
@@ -1952,6 +1958,13 @@
    "title": "RBI mandates two operating models for Business Correspondents, asks banks to realign networks",
    "headline": "RBI mandates two operating models for Business Correspondents",
    "file": "20261215-232208-070e59.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797361225.9002986,
+   "title": "India's GDP growth seen moderating to 7% in 2027: Fitch",
+   "headline": "Fitch projects India GDP growth to moderate to 7% in 2027",
+   "file": "20261216-003025-199eab.jpg",
    "status": "dry-run"
   }
  ]
