@@ -1,12 +1,5 @@
 {
  "seen": {
-  "6e5760575ca00bf0": 1796747672.6227863,
-  "b8aa4503da000c13": 1796747673.5501404,
-  "70e441159d04872b": 1796747674.0156841,
-  "8eb91d0bb1d57e5e": 1796747679.5212393,
-  "98930d9d295e148c": 1796747681.0741637,
-  "42e95f8abdfa6b52": 1796747682.0646107,
-  "a5aacb21bfd66fe2": 1796751987.9816146,
   "5610d85429a1f552": 1796755388.1557522,
   "a49b7a74bc747d58": 1796755391.2362092,
   "a81707f8f9af6c23": 1796755392.167555,
@@ -708,7 +701,11 @@
   "99c3d1d9746f0669": 1797351845.3051097,
   "70cd13eebef3b9a1": 1797351846.03164,
   "0e643e2afa579321": 1797351847.7260275,
-  "dbb6764503a4551b": 1797351850.348526
+  "dbb6764503a4551b": 1797351850.348526,
+  "abb8945194737867": 1797357123.5090766,
+  "9cb3b5a044376a89": 1797357126.2596188,
+  "4fa382c9ce27e55c": 1797357126.5901186,
+  "070e59919f787b42": 1797357127.0721407
  },
  "posts": [
   {
@@ -1948,6 +1945,13 @@
    "title": "Atomberg IPO subscribed 133 times, draws nearly Rs 98K cr in demand",
    "headline": "Atomberg IPO sees massive demand with 133 times subscription",
    "file": "20261215-215419-dbb676.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797357128.4527395,
+   "title": "RBI mandates two operating models for Business Correspondents, asks banks to realign networks",
+   "headline": "RBI mandates two operating models for Business Correspondents",
+   "file": "20261215-232208-070e59.jpg",
    "status": "dry-run"
   }
  ]
