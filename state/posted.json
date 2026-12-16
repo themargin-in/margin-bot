@@ -711,7 +711,19 @@
   "7e035c2614db149d": 1797361212.7903845,
   "3460d9c683afbef4": 1797361222.3499997,
   "7a5efed2767255d8": 1797361223.3982716,
-  "199eabdb18f607c8": 1797361224.4100204
+  "199eabdb18f607c8": 1797361224.4100204,
+  "636af123ff2b7d9f": 1797384994.6840522,
+  "1fac18718912434a": 1797385001.5167892,
+  "8726d7c132fc5d24": 1797384994.7283123,
+  "00ba584963dc8440": 1797384994.7780206,
+  "793b44b7e4a9c097": 1797384995.2006798,
+  "39196f650fa644c1": 1797384995.2821126,
+  "4050efa9f60b796a": 1797384995.6823874,
+  "95a317470cc89c8d": 1797384995.982965,
+  "19336d79473d328d": 1797384996.1764915,
+  "4909dd843905157f": 1797384996.5642114,
+  "b96985e8e8750812": 1797384997.6399775,
+  "b02c8e8c169b326b": 1797385001.058426
  },
  "posts": [
   {
@@ -1965,6 +1977,13 @@
    "title": "India's GDP growth seen moderating to 7% in 2027: Fitch",
    "headline": "Fitch projects India GDP growth to moderate to 7% in 2027",
    "file": "20261216-003025-199eab.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797385005.5922208,
+   "title": "Why Did Sensex Fall Today? Inflation Fears Wipe Out India-US Trade Deal Rally As Nifty Slips Below 26,000",
+   "headline": "Inflation fears wipe out India-US trade deal rally as Sensex falls",
+   "file": "20261216-070645-1fac18.jpg",
    "status": "dry-run"
   }
  ]
