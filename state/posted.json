@@ -721,7 +721,12 @@
   "b1cfc9e57e04dbee": 1797391729.3346934,
   "d621d13d27d61a0e": 1797394180.9417005,
   "afbc32f9273f7678": 1797394183.393759,
-  "64c18511c217e77c": 1797394184.508693
+  "64c18511c217e77c": 1797394184.508693,
+  "e8c597a6592c094a": 1797397573.3428884,
+  "49e2efeebc81d075": 1797397573.5807073,
+  "8bcf9e65e6f7857c": 1797397573.9001453,
+  "24375fa44c38ec35": 1797397574.80598,
+  "7dd7e50f71fe849a": 1797397577.336237
  },
  "posts": [
   {
@@ -2003,6 +2008,13 @@
    "title": "India’s trade deficit hits record $49.6 bn in Nov; CAD may cross 3% of GDP in Q3: ICRA",
    "headline": "India trade deficit touches record high in November",
    "file": "20261216-093946-64c185.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797397580.0688694,
+   "title": "Mettle Capital launches with a $335 million inaugural fund to back India's most ambitious founders",
+   "headline": "Mettle Capital launches fund to back Indian startups",
+   "file": "20261216-103619-7dd7e5.jpg",
    "status": "dry-run"
   }
  ]
