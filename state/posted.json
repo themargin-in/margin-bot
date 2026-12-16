@@ -1,12 +1,5 @@
 {
  "seen": {
-  "9ed51b45ed4aa891": 1796793292.4501913,
-  "2006a472691aa059": 1796793293.0636814,
-  "d7f3c10c026b769e": 1796793293.179529,
-  "014f3c833934547e": 1796793293.6763275,
-  "b635b2317a157c7e": 1796793293.9542036,
-  "bf1682519a041cd6": 1796793295.9662015,
-  "ed363bfc2bf4f8e0": 1796793296.2504947,
   "411738ddf293a504": 1796799875.4527233,
   "b7416b3e4a16fdf5": 1796799875.7216396,
   "9599bdf1c9746d2b": 1796799876.164154,
@@ -726,7 +719,14 @@
   "49e2efeebc81d075": 1797397573.5807073,
   "8bcf9e65e6f7857c": 1797397573.9001453,
   "24375fa44c38ec35": 1797397574.80598,
-  "7dd7e50f71fe849a": 1797397577.336237
+  "7dd7e50f71fe849a": 1797397577.336237,
+  "010b20192d3263bd": 1797400838.6418967,
+  "8c722bd3067f9df7": 1797400838.7052002,
+  "7d2501d9763552b5": 1797400838.8067396,
+  "f7701f1664589573": 1797400839.3764818,
+  "800da65b9f20f1e1": 1797400839.4155376,
+  "00edd93e09198603": 1797400839.8499284,
+  "8a19a91dc01f262d": 1797400842.5669897
  },
  "posts": [
   {
@@ -2015,6 +2015,13 @@
    "title": "Mettle Capital launches with a $335 million inaugural fund to back India's most ambitious founders",
    "headline": "Mettle Capital launches fund to back Indian startups",
    "file": "20261216-103619-7dd7e5.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797400846.2945337,
+   "title": "How PC Jeweller shares jumped 5% after falling 15% in 5 sessions | Technical experts decode what lies ahead | Targets",
+   "headline": "PC Jeweller shares rebound 5% following recent correction after QIP",
+   "file": "20261216-113045-8a19a9.jpg",
    "status": "dry-run"
   }
  ]
