@@ -704,7 +704,9 @@
   "1844feb80e2b32bb": 1797440805.5710657,
   "bfc1d253d70adae4": 1797440808.4665122,
   "0c71d9760ac7638f": 1797440812.2760093,
-  "e58cd796b12ac523": 1797443772.2663426
+  "e58cd796b12ac523": 1797443772.2663426,
+  "10e75ffe59000212": 1797445616.7321897,
+  "4fa33d32663c2c49": 1797445617.425726
  },
  "posts": [
   {
@@ -2077,6 +2079,13 @@
    "title": "Trade Setup For Dec 17: Short-Term Support Slips To 25,500; Will Nifty Bulls Bounce Back?",
    "headline": "Nifty short-term support slips to 25,500 ahead of trading session",
    "file": "20261216-232618-e58cd7.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797445618.9298644,
+   "title": "India's big trade push: EU, Canada and US deals open markets worth nearly half of global GDP - India Today",
+   "headline": "Trade deals with EU, Canada and US target global market access",
+   "file": "20261216-235658-4fa33d.jpg",
    "status": "dry-run"
   }
  ]
