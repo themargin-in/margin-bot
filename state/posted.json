@@ -738,7 +738,9 @@
   "56380d55febf5711": 1797508786.1008914,
   "ff7d12d3f0be3020": 1797508788.498677,
   "0cc3d76fda9506d6": 1797508790.2372782,
-  "c61c1640154d409f": 1797508790.9855247
+  "c61c1640154d409f": 1797508790.9855247,
+  "b0b6dd6c91ce997e": 1797511164.8341732,
+  "65427f61841bd334": 1797511169.0271997
  },
  "posts": [
   {
@@ -2195,6 +2197,13 @@
    "title": "Private banks may outperform PSBs, says Motilal Oswal; ICICI Bank, HDFC Bank, Kotak among top picks | What lies ahead?",
    "headline": "Motilal Oswal expects private banks to outperform public sector peers",
    "file": "20261217-172954-c61c16.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797511172.19807,
+   "title": "Accenture Q1 results impact on shares: 7% jump in pre-market as IT giant delivers better-than-expected Q1FY27 results",
+   "headline": "Accenture shares jump 7 percent in pre-market after beating revenue estimates",
+   "file": "20261217-180931-65427f.jpg",
    "status": "dry-run"
   }
  ]
