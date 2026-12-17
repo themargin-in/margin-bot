@@ -707,7 +707,8 @@
   "26df79e432137971": 1797476792.9131806,
   "7fafa2d4259b3f1b": 1797480303.0593688,
   "bfe4f9c151669149": 1797480303.1225262,
-  "730eed818dc223ca": 1797480305.2193422
+  "730eed818dc223ca": 1797480305.2193422,
+  "cb322f15012b4243": 1797484190.6938248
  },
  "posts": [
   {
@@ -2115,6 +2116,13 @@
    "title": "Nifty Outlook: Recovery Hopes at 25,600 Amid Key Resistance at 25,700 - Geojit Investments Ltd",
    "headline": "Nifty faces key resistance at 25,700 with recovery hopes pinned near 25,600",
    "file": "20261217-093506-730eed.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797484191.8924806,
+   "title": "Cycle Pure's Satvik launches Rudrakart, a premium Rudraksha platform with offerings priced up to  ₹5 crore",
+   "headline": "Cycle Pure launches premium Rudraksha platform Rudrakart",
+   "file": "20261217-103951-cb322f.jpg",
    "status": "dry-run"
   }
  ]
