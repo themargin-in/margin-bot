@@ -1,13 +1,5 @@
 {
  "seen": {
-  "0e0b6e527b750049": 1796929925.8343422,
-  "5e7d50b5ccbdea21": 1796929926.183665,
-  "8e30868db7b8bcd3": 1796929926.8576362,
-  "e0d618f4a3ebf80a": 1796929926.8781548,
-  "73d737f1cbbfd7de": 1796929927.0869975,
-  "cfbdc88fa79d74cf": 1796929932.9226067,
-  "3fb4b2c092c0a050": 1796929935.3932846,
-  "ef2d2e5c660e1c93": 1796929937.6529276,
   "3a8be5250b33217f": 1796956751.415659,
   "86e882939d5843a4": 1796956751.8026164,
   "592f6bdec1fd6060": 1796956751.9473338,
@@ -736,7 +728,11 @@
   "7582b29cd163e506": 1797530221.378912,
   "a64eccf5c5dfdcb2": 1797530221.674797,
   "c9db0b885359314b": 1797530227.5279398,
-  "5b657ddfd51ab654": 1797532035.2525263
+  "5b657ddfd51ab654": 1797532035.2525263,
+  "94fb30c5417f9338": 1797534848.9336655,
+  "f193e4316631fc55": 1797534849.1556542,
+  "93b539fa9a86bdfa": 1797534849.6049314,
+  "9d535045ad93edf1": 1797534856.3302865
  },
  "posts": [
   {
@@ -2249,6 +2245,13 @@
    "title": "Sensex snaps three-day slide on buying in healthcare, bank stocks",
    "headline": "Sensex snaps three-day slide on buying in healthcare and bank stocks",
    "file": "20261217-235721-5b657d.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797534861.8521607,
+   "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains",
+   "headline": "Gold exports from Switzerland to India hit highest level in 13 months",
+   "file": "20261218-004421-9d5350.jpg",
    "status": "dry-run"
   }
  ]
