@@ -1,17 +1,5 @@
 {
  "seen": {
-  "d04d25d62f38f86c": 1796879531.4061089,
-  "03b8f64824f09141": 1796879531.8300786,
-  "992a3a677ccb5b0f": 1796879531.9982781,
-  "a1381978080e6b4f": 1796879532.2792418,
-  "c095e2f2c7796e3f": 1796879532.3885925,
-  "2a635ab043942ce1": 1796879532.619202,
-  "fcfc8cc05af5c2be": 1796879532.6404908,
-  "b9e367613debd4d2": 1796879532.7410243,
-  "92ca63c254727481": 1796879532.9043887,
-  "4e64b9a734e82b39": 1796879533.4226942,
-  "1102398d6a077786": 1796879534.111471,
-  "ab3347cb823d8348": 1796879534.257852,
   "35c5dfc01c792bba": 1796886568.962682,
   "5832945ad8c11f0f": 1796886569.0989952,
   "5492a2dd78ae4ff0": 1796886569.3302093,
@@ -708,7 +696,13 @@
   "7fafa2d4259b3f1b": 1797480303.0593688,
   "bfe4f9c151669149": 1797480303.1225262,
   "730eed818dc223ca": 1797480305.2193422,
-  "cb322f15012b4243": 1797484190.6938248
+  "cb322f15012b4243": 1797484190.6938248,
+  "865079b9388891fc": 1797487332.6261635,
+  "9f2ee2da3ff08020": 1797487332.7944994,
+  "1a764b265fbed4be": 1797487333.0371172,
+  "376b48371f9efe6d": 1797487333.1804838,
+  "85cf768c1f287dd2": 1797487333.265904,
+  "237f2308f6ec02ac": 1797487334.3095474
  },
  "posts": [
   {
@@ -2123,6 +2117,13 @@
    "title": "Cycle Pure's Satvik launches Rudrakart, a premium Rudraksha platform with offerings priced up to  ₹5 crore",
    "headline": "Cycle Pure launches premium Rudraksha platform Rudrakart",
    "file": "20261217-103951-cb322f.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797487336.085847,
+   "title": "Karnataka records the highest inflation among major Indian states",
+   "headline": "Karnataka records highest inflation rate among major Indian states",
+   "file": "20261217-113215-237f23.jpg",
    "status": "dry-run"
   }
  ]
