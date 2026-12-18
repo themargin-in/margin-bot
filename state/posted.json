@@ -753,7 +753,11 @@
   "6f61d9f47e0f9050": 1797595222.3870423,
   "e2d73892de9bd1f1": 1797595225.075684,
   "1106d5a245a33fd0": 1797595226.0383022,
-  "80aff6f637cd2c9f": 1797595229.964208
+  "80aff6f637cd2c9f": 1797595229.964208,
+  "39c7efbd03b9465a": 1797597701.7840714,
+  "b2af9a37d6a4ccf0": 1797597702.3246639,
+  "e3d1d1a1eee39344": 1797597702.7018094,
+  "02129484733a94b9": 1797597707.5936952
  },
  "posts": [
   {
@@ -2350,6 +2354,13 @@
    "title": "Sugar.fit Raises $17 Million in Series B Round Led by Bertelsmann India Investments",
    "headline": "Sugar.fit secures Series B funding led by Bertelsmann India Investments",
    "file": "20261218-173033-80aff6.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797597709.0348032,
+   "title": "Nifty Recovers From Intraday Low; 26,150 Resistance Remains Crucial - GEPL Capital Ltd",
+   "headline": "Nifty recovers from intraday low with 26,150 resistance remaining crucial",
+   "file": "20261218-181148-021294.jpg",
    "status": "dry-run"
   }
  ]
