@@ -1,12 +1,5 @@
 {
  "seen": {
-  "558d937fde3b978e": 1797008214.4586012,
-  "7f9d048908cb1510": 1797008216.5534053,
-  "63c338d78e5cc5eb": 1797008222.5788603,
-  "c5dae35163d1a1b6": 1797008223.5478709,
-  "d255ae0be7b7f913": 1797008227.0348582,
-  "4b1f59094a497cae": 1797008228.2665,
-  "f35564aceb1bcb84": 1797008229.0563636,
   "903b10bd026c4900": 1797012963.929146,
   "8879190abce6173c": 1797012965.1136625,
   "2cdf41edb1cf07a3": 1797043534.0411997,
@@ -764,7 +757,12 @@
   "41336e88fb8beddb": 1797609743.5654635,
   "2bd9fa61d129a365": 1797609744.0169272,
   "0649f75c2ca3687a": 1797609754.223757,
-  "d8dd98b2ef45e9f3": 1797609755.2895942
+  "d8dd98b2ef45e9f3": 1797609755.2895942,
+  "ba6e6e0e9c42336d": 1797613120.9881058,
+  "51959d955e39b482": 1797613121.0660324,
+  "56b299b95ec82335": 1797613127.1555858,
+  "1baa81aa475b42b3": 1797613128.1017144,
+  "28a6a4085f5b4410": 1797613129.1667745
  },
  "posts": [
   {
@@ -2396,6 +2394,13 @@
    "title": "RBI to conduct ₹1 lakh crore 28-day VRR auction on Dec 21 amid liquidity deficit",
    "headline": "RBI schedules one lakh crore rupee VRR auction to ease liquidity deficit",
    "file": "20261218-213241-d8dd98.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797613133.6132689,
+   "title": "Kotak Mahindra Bank gets RBI nod to buy up to 9.99% in IndusInd Bank",
+   "headline": "Kotak Mahindra Bank receives RBI approval to acquire IndusInd Bank stake",
+   "file": "20261218-222853-28a6a4.jpg",
    "status": "dry-run"
   }
  ]
