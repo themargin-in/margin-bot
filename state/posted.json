@@ -747,7 +747,11 @@
   "0cf7e418f7ebc5d8": 1797582968.24689,
   "83fe484e657317ac": 1797582970.7505968,
   "3a097048017c8a50": 1797582975.1787856,
-  "1daa7665560310de": 1797582975.4490442
+  "1daa7665560310de": 1797582975.4490442,
+  "10f198a705deae1c": 1797586327.2631967,
+  "95b6b914a5523486": 1797586327.542929,
+  "2f1cf4f1542e2857": 1797586328.540252,
+  "9c220552eabaca51": 1797586331.6416345
  },
  "posts": [
   {
@@ -2316,6 +2320,13 @@
    "title": "Brickwork Ratings raises India’s FY27 GDP growth forecast to 7.5 pc",
    "headline": "Brickwork Ratings raises India FY27 GDP growth forecast to 7.5 percent",
    "file": "20261218-140616-1daa76.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797586337.1343253,
+   "title": "Radhakishan Damani portfolio stock VST Industries share price lost 1/4th investor wealth in 2026 | How others performed?",
+   "headline": "VST Industries Shares Drop 26% in 2026 as Higher Taxes Weigh on Sales",
+   "file": "20261218-150216-9c2205.jpg",
    "status": "dry-run"
   }
  ]
