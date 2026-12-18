@@ -1,18 +1,5 @@
 {
  "seen": {
-  "612af7571efea68f": 1797001493.179007,
-  "d54cd982afcfea8a": 1797001493.2371395,
-  "2ae18dffbc2e9abf": 1797001493.296849,
-  "0cd569b12db0c402": 1797001493.4061599,
-  "6e91c77151e33131": 1797001493.4203331,
-  "c5930ee09ed6a74d": 1797001493.6507425,
-  "6cb6fdf102095edf": 1797001493.7235558,
-  "f56b3a43ad08ec8c": 1797001494.3958795,
-  "4b4dadf74fd4db2f": 1797001494.731174,
-  "3aa2691a1697ac89": 1797001495.2099135,
-  "044ae16d95bb6b1b": 1797001497.0562801,
-  "4bfbde6ec1d87236": 1797001502.2409499,
-  "d85e8034f22522b3": 1797001503.4929438,
   "558d937fde3b978e": 1797008214.4586012,
   "7f9d048908cb1510": 1797008216.5534053,
   "63c338d78e5cc5eb": 1797008222.5788603,
@@ -766,7 +753,13 @@
   "a6fc9c1e7d3722d4": 1797604499.673485,
   "8c9c9b31e807e65f": 1797604500.930772,
   "d9be641f52858305": 1797604501.7009628,
-  "5303676f39a83c03": 1797604507.2070591
+  "5303676f39a83c03": 1797604507.2070591,
+  "3481574d19913879": 1797607706.488822,
+  "7063ec3ec6a6fa8e": 1797607706.6477604,
+  "3cc941e0c79bf76b": 1797607706.6999457,
+  "b115201900bf30db": 1797607707.13449,
+  "c20f7c3a28189322": 1797607709.3942688,
+  "199c6d2db534758d": 1797607713.305946
  },
  "posts": [
   {
@@ -2384,6 +2377,13 @@
    "title": "RBI Governor favours continued tightening as inflation risks persist: MPC minutes",
    "headline": "RBI Governor Favours Continued Monetary Tightening Amid Inflation Risks",
    "file": "20261218-200508-530367.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797607715.219212,
+   "title": "RBI MPC minutes explain why members backed a decisive 50 bps rate hike amid broadening inflation pressures",
+   "headline": "RBI rate hike backed by MPC members to counter inflation pressures",
+   "file": "20261218-205834-199c6d.jpg",
    "status": "dry-run"
   }
  ]
