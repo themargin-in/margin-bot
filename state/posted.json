@@ -1,9 +1,5 @@
 {
  "seen": {
-  "12405e848d121f86": 1796969133.8029277,
-  "56102d31650b02d6": 1796969134.0069084,
-  "debd19090062ef3b": 1796969136.3064692,
-  "dfac0719c5563e1e": 1796969137.1928005,
   "dcf7e6e3623ba740": 1796977380.154473,
   "4391e80512a852c7": 1796977380.244861,
   "b4b103d2ea3ee1fc": 1796977381.523166,
@@ -745,7 +741,16 @@
   "d7549192e32596f0": 1797570571.1372957,
   "0f58e97e46059d30": 1797570572.9470263,
   "77fd988b1a010d4e": 1797573766.2320929,
-  "10987e8cca0d7270": 1797573767.3713217
+  "10987e8cca0d7270": 1797573767.3713217,
+  "bfe1eea2746c6a88": 1797579257.784223,
+  "bc225010b2d6756b": 1797579257.9759822,
+  "d5214086ca17ffbd": 1797579258.5318723,
+  "4e3fc2d9c1a16e23": 1797579258.7768056,
+  "b9f617c5794924eb": 1797579259.1251721,
+  "557928ca36a348cd": 1797579260.052765,
+  "18c35d9831233bb6": 1797579260.423743,
+  "d8ee3fcf50942bb1": 1797579263.3657305,
+  "daee377ba05367e2": 1797579263.502506
  },
  "posts": [
   {
@@ -2300,6 +2305,13 @@
    "title": "Micron Q1 results impact on US chip stocks: Nvidia, AMD, Intel fall up to 3% ; what should investors watch ahead?",
    "headline": "Micron shares fall 7 percent in extended trading despite record quarterly earnings",
    "file": "20261218-113249-10987e.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797579264.850149,
+   "title": "Oracle layoffs: Mike Sicilia explains which jobs the company will cut and add amid AI push",
+   "headline": "Oracle cuts jobs and hires customer-facing engineers amid AI shift",
+   "file": "20261218-130424-daee37.jpg",
    "status": "dry-run"
   }
  ]
