@@ -736,7 +736,8 @@
   "14215e59e6bd8d66": 1797563362.9616904,
   "8a7949e64d4dbc76": 1797563364.4568977,
   "0b9461ddc7248af7": 1797563364.946555,
-  "a973743e0713dd1a": 1797563365.5129414
+  "a973743e0713dd1a": 1797563365.5129414,
+  "88d010543e8e804c": 1797567120.4257967
  },
  "posts": [
   {
@@ -2270,6 +2271,13 @@
    "title": "Gold vs Silver prices: Which metal will outperform in 2027 as UBS expects two more Fed rate hikes in Q1?",
    "headline": "UBS expects silver to outperform gold as precious metals face pressure",
    "file": "20261218-083927-a97374.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797567125.2958403,
+   "title": "Opening Bell: Sensex Falls 287 Points, Nifty 50 Declines 83 Points as Auto and FMCG Stocks Weigh",
+   "headline": "Sensex and Nifty open lower as auto and FMCG stocks decline",
+   "file": "20261218-094205-88d010.jpg",
    "status": "dry-run"
   }
  ]
