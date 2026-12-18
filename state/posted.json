@@ -759,7 +759,12 @@
   "3cc941e0c79bf76b": 1797607706.6999457,
   "b115201900bf30db": 1797607707.13449,
   "c20f7c3a28189322": 1797607709.3942688,
-  "199c6d2db534758d": 1797607713.305946
+  "199c6d2db534758d": 1797607713.305946,
+  "68e5983825e70e4f": 1797609743.4085286,
+  "41336e88fb8beddb": 1797609743.5654635,
+  "2bd9fa61d129a365": 1797609744.0169272,
+  "0649f75c2ca3687a": 1797609754.223757,
+  "d8dd98b2ef45e9f3": 1797609755.2895942
  },
  "posts": [
   {
@@ -2384,6 +2389,13 @@
    "title": "RBI MPC minutes explain why members backed a decisive 50 bps rate hike amid broadening inflation pressures",
    "headline": "RBI rate hike backed by MPC members to counter inflation pressures",
    "file": "20261218-205834-199c6d.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797609761.8857543,
+   "title": "RBI to conduct ₹1 lakh crore 28-day VRR auction on Dec 21 amid liquidity deficit",
+   "headline": "RBI schedules one lakh crore rupee VRR auction to ease liquidity deficit",
+   "file": "20261218-213241-d8dd98.jpg",
    "status": "dry-run"
   }
  ]
