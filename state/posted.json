@@ -759,7 +759,14 @@
   "a9c73dd7d7af921c": 1797601311.52158,
   "3b7531bf759dd7bb": 1797601312.7638972,
   "ec7bda37ec02cf5c": 1797601313.6773221,
-  "8ffd25a186e4d694": 1797601314.706288
+  "8ffd25a186e4d694": 1797601314.706288,
+  "103e670901657ecb": 1797604499.1645436,
+  "6407b13657ad6b7e": 1797604499.1772482,
+  "513bfdefeff5302d": 1797604499.3462348,
+  "a6fc9c1e7d3722d4": 1797604499.673485,
+  "8c9c9b31e807e65f": 1797604500.930772,
+  "d9be641f52858305": 1797604501.7009628,
+  "5303676f39a83c03": 1797604507.2070591
  },
  "posts": [
   {
@@ -2370,6 +2377,13 @@
    "title": "Atomberg vs Havells vs Orient Electric: Can new-age fan maker beat legacy players on D-Street after stellar IPO listing?",
    "headline": "Atomberg makes strong stock market debut after successful IPO listing",
    "file": "20261218-191155-8ffd25.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797604508.6534324,
+   "title": "RBI Governor favours continued tightening as inflation risks persist: MPC minutes",
+   "headline": "RBI Governor Favours Continued Monetary Tightening Amid Inflation Risks",
+   "file": "20261218-200508-530367.jpg",
    "status": "dry-run"
   }
  ]
