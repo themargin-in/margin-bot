@@ -732,7 +732,15 @@
   "94fb30c5417f9338": 1797534848.9336655,
   "f193e4316631fc55": 1797534849.1556542,
   "93b539fa9a86bdfa": 1797534849.6049314,
-  "9d535045ad93edf1": 1797534856.3302865
+  "9d535045ad93edf1": 1797534856.3302865,
+  "12f380725be5c5fb": 1797559867.868086,
+  "24d8da5177590ba4": 1797559867.9899347,
+  "08ecce7b33d8f849": 1797559868.6804552,
+  "62241b9774aff7c6": 1797559869.0490382,
+  "e5edce006325f0e9": 1797559870.7361376,
+  "5630013372ec3598": 1797559871.6014452,
+  "f3d569c078676e9c": 1797559873.9675698,
+  "1c2106dec6e49ea4": 1797559879.3444471
  },
  "posts": [
   {
@@ -2252,6 +2260,13 @@
    "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains",
    "headline": "Gold exports from Switzerland to India hit highest level in 13 months",
    "file": "20261218-004421-9d5350.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797559881.0332637,
+   "title": "No slots, no response: foreign airlines cry foul over Adani's Mumbai airport silence",
+   "headline": "Foreign airlines question Adani-owned Mumbai airport over slot cancellations",
+   "file": "20261218-074120-1c2106.jpg",
    "status": "dry-run"
   }
  ]
