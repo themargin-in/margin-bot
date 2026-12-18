@@ -1,10 +1,5 @@
 {
  "seen": {
-  "0d443a000d0b84d1": 1796994420.4655545,
-  "e903722814793ae7": 1796994423.7400656,
-  "8fede469ce5423b8": 1796994424.0907078,
-  "e84ddda24034fda2": 1796994426.9018002,
-  "521dd99539b287c5": 1796994428.3620963,
   "612af7571efea68f": 1797001493.179007,
   "d54cd982afcfea8a": 1797001493.2371395,
   "2ae18dffbc2e9abf": 1797001493.296849,
@@ -757,7 +752,14 @@
   "39c7efbd03b9465a": 1797597701.7840714,
   "b2af9a37d6a4ccf0": 1797597702.3246639,
   "e3d1d1a1eee39344": 1797597702.7018094,
-  "02129484733a94b9": 1797597707.5936952
+  "02129484733a94b9": 1797597707.5936952,
+  "e9317012ae27d150": 1797601308.7215078,
+  "ee1d63b77efbaeca": 1797601309.0629892,
+  "71ab6574b1e87230": 1797601310.8021111,
+  "a9c73dd7d7af921c": 1797601311.52158,
+  "3b7531bf759dd7bb": 1797601312.7638972,
+  "ec7bda37ec02cf5c": 1797601313.6773221,
+  "8ffd25a186e4d694": 1797601314.706288
  },
  "posts": [
   {
@@ -2361,6 +2363,13 @@
    "title": "Nifty Recovers From Intraday Low; 26,150 Resistance Remains Crucial - GEPL Capital Ltd",
    "headline": "Nifty recovers from intraday low with 26,150 resistance remaining crucial",
    "file": "20261218-181148-021294.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797601316.255644,
+   "title": "Atomberg vs Havells vs Orient Electric: Can new-age fan maker beat legacy players on D-Street after stellar IPO listing?",
+   "headline": "Atomberg makes strong stock market debut after successful IPO listing",
+   "file": "20261218-191155-8ffd25.jpg",
    "status": "dry-run"
   }
  ]
