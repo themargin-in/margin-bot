@@ -1,14 +1,5 @@
 {
  "seen": {
-  "dcf7e6e3623ba740": 1796977380.154473,
-  "4391e80512a852c7": 1796977380.244861,
-  "b4b103d2ea3ee1fc": 1796977381.523166,
-  "73a1769c442a3d1c": 1796977382.3092031,
-  "23a8b2825e892ebf": 1796977382.4554014,
-  "2ab1b31b4900ed0d": 1796977382.5880778,
-  "8e130ad508278cd0": 1796977385.7187614,
-  "007cad7cc2147d50": 1796977386.1724017,
-  "909cd9fd21928bf0": 1796977386.7837398,
   "48f0c2bf687b83c7": 1796983718.4589863,
   "09ef048699dd1752": 1796983718.9622202,
   "2cbc77ef17f13a52": 1796983719.4381676,
@@ -750,7 +741,13 @@
   "557928ca36a348cd": 1797579260.052765,
   "18c35d9831233bb6": 1797579260.423743,
   "d8ee3fcf50942bb1": 1797579263.3657305,
-  "daee377ba05367e2": 1797579263.502506
+  "daee377ba05367e2": 1797579263.502506,
+  "fad742dfa9067775": 1797582968.0836678,
+  "75bfa0ca13f7ad7f": 1797582968.2351434,
+  "0cf7e418f7ebc5d8": 1797582968.24689,
+  "83fe484e657317ac": 1797582970.7505968,
+  "3a097048017c8a50": 1797582975.1787856,
+  "1daa7665560310de": 1797582975.4490442
  },
  "posts": [
   {
@@ -2312,6 +2309,13 @@
    "title": "Oracle layoffs: Mike Sicilia explains which jobs the company will cut and add amid AI push",
    "headline": "Oracle cuts jobs and hires customer-facing engineers amid AI shift",
    "file": "20261218-130424-daee37.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797582977.0543432,
+   "title": "Brickwork Ratings raises India’s FY27 GDP growth forecast to 7.5 pc",
+   "headline": "Brickwork Ratings raises India FY27 GDP growth forecast to 7.5 percent",
+   "file": "20261218-140616-1daa76.jpg",
    "status": "dry-run"
   }
  ]
