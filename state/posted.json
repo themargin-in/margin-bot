@@ -1,7 +1,5 @@
 {
  "seen": {
-  "33d3626458762a11": 1796963187.627974,
-  "2e134c286c0cf5fe": 1796963189.340326,
   "12405e848d121f86": 1796969133.8029277,
   "56102d31650b02d6": 1796969134.0069084,
   "debd19090062ef3b": 1796969136.3064692,
@@ -737,7 +735,15 @@
   "8a7949e64d4dbc76": 1797563364.4568977,
   "0b9461ddc7248af7": 1797563364.946555,
   "a973743e0713dd1a": 1797563365.5129414,
-  "88d010543e8e804c": 1797567120.4257967
+  "88d010543e8e804c": 1797567120.4257967,
+  "7f0177fd79522cfa": 1797570565.310021,
+  "4992496e3d15216c": 1797570565.8539584,
+  "29b8c954a860d39e": 1797570566.901676,
+  "f9b9f43bb8e48576": 1797570567.6547556,
+  "4c7a39708c80afcd": 1797570568.5000463,
+  "c4c34b9329d1b4ff": 1797570570.2007282,
+  "d7549192e32596f0": 1797570571.1372957,
+  "0f58e97e46059d30": 1797570572.9470263
  },
  "posts": [
   {
@@ -2278,6 +2284,13 @@
    "title": "Opening Bell: Sensex Falls 287 Points, Nifty 50 Declines 83 Points as Auto and FMCG Stocks Weigh",
    "headline": "Sensex and Nifty open lower as auto and FMCG stocks decline",
    "file": "20261218-094205-88d010.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797570574.536376,
+   "title": "Should You Read The RHP First? Carlsberg India's ₹3,673 Crore Offer For Sale, Explained",
+   "headline": "Carlsberg India prepares for a public share offering",
+   "file": "20261218-103934-0f58e9.jpg",
    "status": "dry-run"
   }
  ]
