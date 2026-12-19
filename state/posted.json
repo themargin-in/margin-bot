@@ -1,9 +1,5 @@
 {
  "seen": {
-  "2cdf41edb1cf07a3": 1797043534.0411997,
-  "aab0fa9bbee8d9d4": 1797043534.3351698,
-  "2d38c8cdce8319d0": 1797043534.813281,
-  "7c8126d4b0045a1b": 1797043534.8513234,
   "9f8541e43122080a": 1797049358.9222622,
   "35e503dcd404e973": 1797049359.052392,
   "6abe3acae52ef28f": 1797049360.3949683,
@@ -778,7 +774,9 @@
   "79aea07e3fb22c7d": 1797621410.7814846,
   "951c7812492d02e5": 1797621412.7959423,
   "acbca364e668b5ad": 1797646147.167328,
-  "0d71f24bc67d0e37": 1797646147.623924
+  "0d71f24bc67d0e37": 1797646147.623924,
+  "bee5d75f7058755a": 1797649416.4427514,
+  "c24c5538f5ca35fc": 1797649417.1518376
  },
  "posts": [
   {
@@ -2452,6 +2450,13 @@
    "title": "Second Google engineer resigns publicly amid AI concerns",
    "headline": "Second Google engineer resigns over artificial intelligence safety concerns",
    "file": "20261219-073908-0d71f2.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797649419.0249918,
+   "title": "Rate panel flags widening inflation pressure beyond food",
+   "headline": "RBI rate panel warns of inflation spreading beyond food items",
+   "file": "20261219-083338-c24c55.jpg",
    "status": "dry-run"
   }
  ]
