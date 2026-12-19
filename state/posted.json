@@ -1,8 +1,5 @@
 {
  "seen": {
-  "084014d94c78410a": 1797065914.9563875,
-  "81bb43b07b25c641": 1797065915.9787812,
-  "dc3609a5097f2870": 1797065917.3626812,
   "60fe7281e46c2572": 1797070263.625458,
   "04d31e64619a12fd": 1797070263.7016559,
   "ed50172f64b7f3c9": 1797075037.9582682,
@@ -793,7 +790,13 @@
   "66cfa873ad8c1184": 1797665828.2049973,
   "ef62cdc391fd1075": 1797668799.9375918,
   "77fef69e54eb2c21": 1797668800.0745533,
-  "aef57f0f950dd48a": 1797668801.5921137
+  "aef57f0f950dd48a": 1797668801.5921137,
+  "bced1d1d438b4cd2": 1797670801.182387,
+  "49bfd263fdbe2d81": 1797670802.6809752,
+  "0e0adf764127d97b": 1797670809.734629,
+  "2193d7e7072435ef": 1797670811.7928212,
+  "8fa72f8a6954f604": 1797670814.5076535,
+  "508de57f58802268": 1797670820.1040323
  },
  "posts": [
   {
@@ -2523,6 +2526,13 @@
    "title": "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research",
    "headline": "SBI Research expects RBI to keep key interest rates unchanged",
    "file": "20261219-135642-aef57f.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797670827.939591,
+   "title": "Hylan Power One raises Rs 10 crore to build India's own reversible solid oxide cell technology",
+   "headline": "Hylan Power One secures funding for clean energy technology",
+   "file": "20261219-143027-508de5.jpg",
    "status": "dry-run"
   }
  ]
