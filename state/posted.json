@@ -786,7 +786,9 @@
   "23f4d47eec7fa2b8": 1797659986.3028977,
   "739d0c671434edf1": 1797659987.0254517,
   "6a2ac68259637d76": 1797659987.8739295,
-  "fbb54ffcd1349d82": 1797659988.6876686
+  "fbb54ffcd1349d82": 1797659988.6876686,
+  "c9ada1a2493767cf": 1797662268.0620546,
+  "d92698a24e7b4073": 1797662269.9083712
  },
  "posts": [
   {
@@ -2495,6 +2497,13 @@
    "title": "Pernod Ricard, Diageo & other giants resist Indian demands to reveal Scotch secrets on labels",
    "headline": "Pernod Ricard and Diageo resist Indian demands to reveal Scotch secrets",
    "file": "20261219-112949-fbb54f.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797662271.4376197,
+   "title": "Indian Oil refuels Air India’s London-bound flight using sustainable aviation fuel: Here’s how it's different from ATF",
+   "headline": "Air India operates first international flight on domestic sustainable aviation fuel",
+   "file": "20261219-120751-d92698.jpg",
    "status": "dry-run"
   }
  ]
