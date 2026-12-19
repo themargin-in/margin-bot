@@ -776,7 +776,14 @@
   "acbca364e668b5ad": 1797646147.167328,
   "0d71f24bc67d0e37": 1797646147.623924,
   "bee5d75f7058755a": 1797649416.4427514,
-  "c24c5538f5ca35fc": 1797649417.1518376
+  "c24c5538f5ca35fc": 1797649417.1518376,
+  "6b48777d77bab975": 1797653010.5806098,
+  "9079a88cdd38352d": 1797653011.901588,
+  "57f623946104e9d6": 1797653012.8696961,
+  "36cc4e17aef535fa": 1797653013.708538,
+  "4b7ef93c40330243": 1797653014.4780505,
+  "ec6a340342f95601": 1797653015.449405,
+  "374e0b356bce7521": 1797653017.3994987
  },
  "posts": [
   {
@@ -2457,6 +2464,13 @@
    "title": "Rate panel flags widening inflation pressure beyond food",
    "headline": "RBI rate panel warns of inflation spreading beyond food items",
    "file": "20261219-083338-c24c55.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797653018.5544262,
+   "title": "BCFI welcomes RBI's revised biz correspondent framework, says changes to boost financial inclusion",
+   "headline": "BCFI welcomes Reserve Bank of India revised business correspondent framework",
+   "file": "20261219-093338-374e0b.jpg",
    "status": "dry-run"
   }
  ]
