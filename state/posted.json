@@ -1,7 +1,5 @@
 {
  "seen": {
-  "0bf0c3e24aae20cc": 1797101340.8397212,
-  "1ad28c29469d5a91": 1797101341.7819064,
   "6ce8d397794cce3b": 1797131494.1395059,
   "0803b7392fe3aeba": 1797131494.3621826,
   "2cfeef820310e5bd": 1797131494.4722598,
@@ -825,7 +823,10 @@
   "a9ec9b175b24c227": 1797702646.9897208,
   "1df84ca32e055e87": 1797702651.0084503,
   "d613497c8d072151": 1797704250.7781994,
-  "bca10e8dad29a75f": 1797704253.825834
+  "bca10e8dad29a75f": 1797704253.825834,
+  "9ddf84ba81908677": 1797707011.6325972,
+  "2f4c13bd50242f9b": 1797707014.4789834,
+  "926f0b535478d918": 1797707015.195699
  },
  "posts": [
   {
@@ -2681,6 +2682,13 @@
    "title": "RBI removes investment caps for NRIs and OCIs in Indian corporate bonds: Tax rules and how to invest",
    "headline": "RBI removes investment caps for NRIs and OCIs in corporate bonds",
    "file": "20261219-234734-bca10e.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797707016.7102013,
+   "title": "Anupam Rasayan CEO sees India-EU FTA as a catalyst for European growth, eyes ₹2,000–3,000 crore peak rev..",
+   "headline": "Anupam Rasayan CEO eyes high revenue from European market growth",
+   "file": "20261220-003336-926f0b.jpg",
    "status": "dry-run"
   }
  ]
