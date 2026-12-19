@@ -790,7 +790,10 @@
   "26b1f19e9c36c32c": 1797665826.204093,
   "3e5a2ff68f229ab6": 1797665826.3662615,
   "4bbfa11b8c909b78": 1797665826.5263755,
-  "66cfa873ad8c1184": 1797665828.2049973
+  "66cfa873ad8c1184": 1797665828.2049973,
+  "ef62cdc391fd1075": 1797668799.9375918,
+  "77fef69e54eb2c21": 1797668800.0745533,
+  "aef57f0f950dd48a": 1797668801.5921137
  },
  "posts": [
   {
@@ -2513,6 +2516,13 @@
    "title": "Blume Ventures closes fifth fund at $260M, backed by India's RDI Fund",
    "headline": "Blume Ventures closes its fifth fund at $260 million",
    "file": "20261219-130709-66cfa8.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797668802.89359,
+   "title": "RBI likely to hold rates steady until Union Budget, shift stance to neutral: SBI Research",
+   "headline": "SBI Research expects RBI to keep key interest rates unchanged",
+   "file": "20261219-135642-aef57f.jpg",
    "status": "dry-run"
   }
  ]
