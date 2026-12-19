@@ -799,7 +799,8 @@
   "508de57f58802268": 1797670820.1040323,
   "c664e7d5aa82446e": 1797672609.5616024,
   "9b8ede891a05af5f": 1797672609.879746,
-  "aeaf3b1f8b8a5462": 1797672611.3462436
+  "aeaf3b1f8b8a5462": 1797672611.3462436,
+  "74f37b93aca1f0db": 1797674550.2883217
  },
  "posts": [
   {
@@ -2543,6 +2544,13 @@
    "title": "Aurobindo Pharma's US arm acquires 70% stake in supplements firm Lightning Intermediate for $115.5 million — All we know",
    "headline": "Aurobindo Pharma acquires US supplements firm Lightning Intermediate for $115 million",
    "file": "20261219-150012-aeaf3b.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797674551.6885033,
+   "title": "Indian Oil dividend announcement next week: Check PSU stock dividend yield, past payout-record date trends, stock return",
+   "headline": "Indian Oil board to consider interim dividend for FY27 next week",
+   "file": "20261219-153231-74f37b.jpg",
    "status": "dry-run"
   }
  ]
