@@ -1,6 +1,5 @@
 {
  "seen": {
-  "c039eb1bbd935ca1": 1797097886.9960704,
   "0bf0c3e24aae20cc": 1797101340.8397212,
   "1ad28c29469d5a91": 1797101341.7819064,
   "6ce8d397794cce3b": 1797131494.1395059,
@@ -824,7 +823,9 @@
   "23802488604d5e0a": 1797699489.3219914,
   "2e7db383244ba43e": 1797700809.5855072,
   "a9ec9b175b24c227": 1797702646.9897208,
-  "1df84ca32e055e87": 1797702651.0084503
+  "1df84ca32e055e87": 1797702651.0084503,
+  "d613497c8d072151": 1797704250.7781994,
+  "bca10e8dad29a75f": 1797704253.825834
  },
  "posts": [
   {
@@ -2673,6 +2674,13 @@
    "title": "PC Jeweller plans  ₹750 crore investment to launch lightweight gold, lab-grown diamond products and expand its stores",
    "headline": "PC Jeweller deploys ₹400 crore for subsidiary expansion into lab-grown diamonds",
    "file": "20261219-232052-1df84c.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797704255.2738876,
+   "title": "RBI removes investment caps for NRIs and OCIs in Indian corporate bonds: Tax rules and how to invest",
+   "headline": "RBI removes investment caps for NRIs and OCIs in corporate bonds",
+   "file": "20261219-234734-bca10e.jpg",
    "status": "dry-run"
   }
  ]
