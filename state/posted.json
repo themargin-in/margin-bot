@@ -806,7 +806,12 @@
   "8c57e48eb85a9fe7": 1797677687.058464,
   "a0cf58122a7a4968": 1797677687.4669492,
   "e169562ce3f86e3f": 1797677688.1487777,
-  "08a752376e448fdd": 1797677688.4351614
+  "08a752376e448fdd": 1797677688.4351614,
+  "21a061a5f5ea73c7": 1797679065.1828222,
+  "b50dac5395e8e31a": 1797679065.3128576,
+  "0c3f68b1aa001a21": 1797679065.6123772,
+  "896b898b6d84c599": 1797679066.6138282,
+  "730b9c6651b4f2cb": 1797679067.9468272
  },
  "posts": [
   {
@@ -2564,6 +2569,13 @@
    "title": "Greed and Fear: Don't fight the Fed! Jefferies' Chris Wood flags a big Wall Street trap that could hit stocks in 2027",
    "headline": "Jefferies warns investors against expecting Fed rescue amid persistent inflation",
    "file": "20261219-162449-08a752.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797679069.5014946,
+   "title": "Patanjali Foods buyback shock:  ₹965-crore share repurchase put on hold - What went wrong? Stock down 42% in 2026 YTD",
+   "headline": "Patanjali Foods halts ₹965-crore share buyback plan amid stock slump",
+   "file": "20261219-164749-730b9c.jpg",
    "status": "dry-run"
   }
  ]
