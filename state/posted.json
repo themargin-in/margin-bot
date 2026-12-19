@@ -781,7 +781,9 @@
   "ec6a340342f95601": 1797653015.449405,
   "374e0b356bce7521": 1797653017.3994987,
   "c4d9a83803cfff2b": 1797656391.7461634,
-  "a69c6f268176e9a4": 1797656392.8232725
+  "a69c6f268176e9a4": 1797656392.8232725,
+  "0f19264b5c9af3f4": 1797658140.390666,
+  "3a6ea388aa80013a": 1797658141.6651368
  },
  "posts": [
   {
@@ -2476,6 +2478,13 @@
    "title": "Blume Ventures To Close Fifth Fund At Rs 2,400 Cr, Targets Early-Stage Startups",
    "headline": "Blume Ventures to close fifth fund at Rs 2,400 crore",
    "file": "20261219-102953-a69c6f.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797658143.3516035,
+   "title": "IFC sells over 4 pc stake in Parag Milk Foods for Rs 199 crore",
+   "headline": "International Finance Corporation offloads over four percent stake in Parag Milk Foods",
+   "file": "20261219-105902-3a6ea3.jpg",
    "status": "dry-run"
   }
  ]
