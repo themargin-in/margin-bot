@@ -1,7 +1,5 @@
 {
  "seen": {
-  "60fe7281e46c2572": 1797070263.625458,
-  "04d31e64619a12fd": 1797070263.7016559,
   "ed50172f64b7f3c9": 1797075037.9582682,
   "9c597e77e1ec54df": 1797075038.3256063,
   "915150544f9dfb72": 1797075038.6641495,
@@ -800,7 +798,15 @@
   "c664e7d5aa82446e": 1797672609.5616024,
   "9b8ede891a05af5f": 1797672609.879746,
   "aeaf3b1f8b8a5462": 1797672611.3462436,
-  "74f37b93aca1f0db": 1797674550.2883217
+  "74f37b93aca1f0db": 1797674550.2883217,
+  "26579bff7677f8d3": 1797677686.3590076,
+  "f1b05fea2fe2dbd4": 1797677686.556324,
+  "99d7e84be8557e7f": 1797677686.9620044,
+  "d7bdb233fe283a66": 1797677686.970588,
+  "8c57e48eb85a9fe7": 1797677687.058464,
+  "a0cf58122a7a4968": 1797677687.4669492,
+  "e169562ce3f86e3f": 1797677688.1487777,
+  "08a752376e448fdd": 1797677688.4351614
  },
  "posts": [
   {
@@ -2551,6 +2557,13 @@
    "title": "Indian Oil dividend announcement next week: Check PSU stock dividend yield, past payout-record date trends, stock return",
    "headline": "Indian Oil board to consider interim dividend for FY27 next week",
    "file": "20261219-153231-74f37b.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797677689.5808802,
+   "title": "Greed and Fear: Don't fight the Fed! Jefferies' Chris Wood flags a big Wall Street trap that could hit stocks in 2027",
+   "headline": "Jefferies warns investors against expecting Fed rescue amid persistent inflation",
+   "file": "20261219-162449-08a752.jpg",
    "status": "dry-run"
   }
  ]
