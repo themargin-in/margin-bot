@@ -811,7 +811,13 @@
   "5b6d83f462fc5415": 1797681226.0656395,
   "0b88284cbab88d6a": 1797681227.999129,
   "529ddf9c3c56349f": 1797681229.2447035,
-  "9c0e71c3bfdb3eb6": 1797681230.0877478
+  "9c0e71c3bfdb3eb6": 1797681230.0877478,
+  "e971779ddcd151a2": 1797682894.6865134,
+  "6d5327ac3aa2d088": 1797682894.6995032,
+  "2ce8e26ca859d33c": 1797682895.3626823,
+  "1a52ed3eaee6e5f5": 1797682895.7869937,
+  "5307b6a9833810a9": 1797682895.8909557,
+  "fb9454e39932f0aa": 1797682897.0869665
  },
  "posts": [
   {
@@ -2583,6 +2589,13 @@
    "title": "Indian hotel chains may see 6-10% annual growth in revenue per room over next two fiscal years: Report",
    "headline": "Indian hotel chains expect steady revenue growth over next two years",
    "file": "20261219-172351-9c0e71.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797682898.3139381,
+   "title": "Gold's biggest plot twist of 2026: Sharp rally, brutal crash and 3 lessons on momentum, volatility, geopolitics",
+   "headline": "Gold prices drop six percent in 2026 after sharp correction",
+   "file": "20261219-175138-fb9454.jpg",
    "status": "dry-run"
   }
  ]
