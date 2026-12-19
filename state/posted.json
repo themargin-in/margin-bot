@@ -821,7 +821,8 @@
   "376436d1a45556ed": 1797697232.0373497,
   "6f72c87690aa9cce": 1797697233.411036,
   "bc22fbdb08f1ba62": 1797699488.301471,
-  "23802488604d5e0a": 1797699489.3219914
+  "23802488604d5e0a": 1797699489.3219914,
+  "2e7db383244ba43e": 1797700809.5855072
  },
  "posts": [
   {
@@ -2656,6 +2657,13 @@
    "title": "Bank of Maharashtra reports cyber incident as RBI Governor flags need for stronger banking security",
    "headline": "Bank of Maharashtra reports cyber incident amid Reserve Bank warnings",
    "file": "20261219-222810-238024.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797700811.1124682,
+   "title": "DPIIT revises startup credit guarantee scheme, retains ₹20 crore cap per borrower",
+   "headline": "DPIIT revises credit guarantee scheme for startups",
+   "file": "20261219-225010-2e7db3.jpg",
    "status": "dry-run"
   }
  ]
