@@ -1,15 +1,5 @@
 {
  "seen": {
-  "2f375b7fd32334d5": 1797079797.8621624,
-  "0ed4bd9d567dcad6": 1797079798.0635636,
-  "d55c416a606caf03": 1797079799.1878438,
-  "1037ae2decc22963": 1797079800.220924,
-  "abef021dd72d80e4": 1797079801.7205243,
-  "8b689388cd849b33": 1797079803.1416688,
-  "34a0eca569a65d24": 1797079803.1743338,
-  "5265cfa326909c08": 1797079804.2897813,
-  "955ea175b73c3503": 1797079805.50696,
-  "d0a234326cacefe3": 1797079806.6288254,
   "57f8f2a3b24b5845": 1797084894.497248,
   "e2d478c582bfa8a2": 1797084894.601549,
   "0e87c9628fc7da7a": 1797084894.662337,
@@ -817,7 +807,12 @@
   "2ce8e26ca859d33c": 1797682895.3626823,
   "1a52ed3eaee6e5f5": 1797682895.7869937,
   "5307b6a9833810a9": 1797682895.8909557,
-  "fb9454e39932f0aa": 1797682897.0869665
+  "fb9454e39932f0aa": 1797682897.0869665,
+  "438ad434e55e7445": 1797686038.19349,
+  "9b711901bf4e5a6a": 1797686039.7011013,
+  "31c3d24d5f9113b6": 1797686041.9930642,
+  "a85296cb26bf3ed0": 1797686042.4296927,
+  "974c3fee54205395": 1797686043.573617
  },
  "posts": [
   {
@@ -2596,6 +2591,13 @@
    "title": "Gold's biggest plot twist of 2026: Sharp rally, brutal crash and 3 lessons on momentum, volatility, geopolitics",
    "headline": "Gold prices drop six percent in 2026 after sharp correction",
    "file": "20261219-175138-fb9454.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797686045.3855715,
+   "title": "SpaceRelays raises Rs 8.58 crore from Campus Fund, Skyroot founders to build laser links for satellites",
+   "headline": "SpaceRelays secures pre-series funding to build satellite laser links",
+   "file": "20261219-184405-974c3f.jpg",
    "status": "dry-run"
   }
  ]
