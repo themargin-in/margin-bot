@@ -796,7 +796,10 @@
   "0e0adf764127d97b": 1797670809.734629,
   "2193d7e7072435ef": 1797670811.7928212,
   "8fa72f8a6954f604": 1797670814.5076535,
-  "508de57f58802268": 1797670820.1040323
+  "508de57f58802268": 1797670820.1040323,
+  "c664e7d5aa82446e": 1797672609.5616024,
+  "9b8ede891a05af5f": 1797672609.879746,
+  "aeaf3b1f8b8a5462": 1797672611.3462436
  },
  "posts": [
   {
@@ -2533,6 +2536,13 @@
    "title": "Hylan Power One raises Rs 10 crore to build India's own reversible solid oxide cell technology",
    "headline": "Hylan Power One secures funding for clean energy technology",
    "file": "20261219-143027-508de5.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797672612.8667412,
+   "title": "Aurobindo Pharma's US arm acquires 70% stake in supplements firm Lightning Intermediate for $115.5 million — All we know",
+   "headline": "Aurobindo Pharma acquires US supplements firm Lightning Intermediate for $115 million",
+   "file": "20261219-150012-aeaf3b.jpg",
    "status": "dry-run"
   }
  ]
