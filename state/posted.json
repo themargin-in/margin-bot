@@ -1,8 +1,5 @@
 {
  "seen": {
-  "76aab6b7ca4e82a0": 1797089458.4272435,
-  "1c1bbc8e003c19f4": 1797089459.5508404,
-  "e5ecae329fca6bf1": 1797089460.638265,
   "f7b6faca9dccce05": 1797094350.3403707,
   "cb3e087a82283171": 1797094354.6527522,
   "c039eb1bbd935ca1": 1797097886.9960704,
@@ -817,7 +814,9 @@
   "f6e65601ba2186e0": 1797692123.019161,
   "f8a590c32ff7cf7c": 1797693551.6147113,
   "d4a77beb97d4ce63": 1797693552.0397158,
-  "4edee20927f38d5f": 1797693555.8176522
+  "4edee20927f38d5f": 1797693555.8176522,
+  "d925bfc0eef4278a": 1797695708.4917166,
+  "ae1ad2867fe16a77": 1797695710.1579967
  },
  "posts": [
   {
@@ -2631,6 +2630,13 @@
    "title": "Inside Swiggy’s Year Of Fighting On Two Fronts",
    "headline": "Swiggy food delivery turns profitable as Instamart losses widen",
    "file": "20261219-204918-4edee2.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797695711.6372614,
+   "title": "RBI unlikely to change interest rates before Budget 2027-28: SBI Research",
+   "headline": "RBI likely to keep interest rates steady before Budget",
+   "file": "20261219-212511-ae1ad2.jpg",
    "status": "dry-run"
   }
  ]
