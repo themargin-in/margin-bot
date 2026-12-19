@@ -812,7 +812,13 @@
   "9b711901bf4e5a6a": 1797686039.7011013,
   "31c3d24d5f9113b6": 1797686041.9930642,
   "a85296cb26bf3ed0": 1797686042.4296927,
-  "974c3fee54205395": 1797686043.573617
+  "974c3fee54205395": 1797686043.573617,
+  "db001cd66f8e3af3": 1797688623.4239295,
+  "dbdf025854356dae": 1797688625.0825872,
+  "ff6eb10aed177116": 1797688627.3130307,
+  "1df0f6535a2c06cf": 1797688628.270603,
+  "b113c08540b9662f": 1797688628.2905428,
+  "c8535cbb4c7e2017": 1797688628.3815868
  },
  "posts": [
   {
@@ -2598,6 +2604,13 @@
    "title": "SpaceRelays raises Rs 8.58 crore from Campus Fund, Skyroot founders to build laser links for satellites",
    "headline": "SpaceRelays secures pre-series funding to build satellite laser links",
    "file": "20261219-184405-974c3f.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797688629.778286,
+   "title": "Another ₹5,000 crore coming from India’s R&D fund soon",
+   "headline": "India R&D fund to deploy another ₹5,000 crore soon",
+   "file": "20261219-192709-c8535c.jpg",
    "status": "dry-run"
   }
  ]
