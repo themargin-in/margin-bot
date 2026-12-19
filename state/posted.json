@@ -1,9 +1,5 @@
 {
  "seen": {
-  "9f8541e43122080a": 1797049358.9222622,
-  "35e503dcd404e973": 1797049359.052392,
-  "6abe3acae52ef28f": 1797049360.3949683,
-  "4746310eff37026f": 1797049360.7111745,
   "032e04c2caec2757": 1797055120.142418,
   "db26a558a28fede7": 1797055120.5123503,
   "7a90ce41793de873": 1797055121.4642682,
@@ -783,7 +779,9 @@
   "36cc4e17aef535fa": 1797653013.708538,
   "4b7ef93c40330243": 1797653014.4780505,
   "ec6a340342f95601": 1797653015.449405,
-  "374e0b356bce7521": 1797653017.3994987
+  "374e0b356bce7521": 1797653017.3994987,
+  "c4d9a83803cfff2b": 1797656391.7461634,
+  "a69c6f268176e9a4": 1797656392.8232725
  },
  "posts": [
   {
@@ -2471,6 +2469,13 @@
    "title": "BCFI welcomes RBI's revised biz correspondent framework, says changes to boost financial inclusion",
    "headline": "BCFI welcomes Reserve Bank of India revised business correspondent framework",
    "file": "20261219-093338-374e0b.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797656394.3083377,
+   "title": "Blume Ventures To Close Fifth Fund At Rs 2,400 Cr, Targets Early-Stage Startups",
+   "headline": "Blume Ventures to close fifth fund at Rs 2,400 crore",
+   "file": "20261219-102953-a69c6f.jpg",
    "status": "dry-run"
   }
  ]
