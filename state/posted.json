@@ -1,10 +1,5 @@
 {
  "seen": {
-  "ed50172f64b7f3c9": 1797075037.9582682,
-  "9c597e77e1ec54df": 1797075038.3256063,
-  "915150544f9dfb72": 1797075038.6641495,
-  "10fe7abdca86bc80": 1797075039.0979981,
-  "45c03dc223f5b999": 1797075042.3711846,
   "2f375b7fd32334d5": 1797079797.8621624,
   "0ed4bd9d567dcad6": 1797079798.0635636,
   "d55c416a606caf03": 1797079799.1878438,
@@ -811,7 +806,12 @@
   "b50dac5395e8e31a": 1797679065.3128576,
   "0c3f68b1aa001a21": 1797679065.6123772,
   "896b898b6d84c599": 1797679066.6138282,
-  "730b9c6651b4f2cb": 1797679067.9468272
+  "730b9c6651b4f2cb": 1797679067.9468272,
+  "eb7c8180196ae429": 1797681225.9656944,
+  "5b6d83f462fc5415": 1797681226.0656395,
+  "0b88284cbab88d6a": 1797681227.999129,
+  "529ddf9c3c56349f": 1797681229.2447035,
+  "9c0e71c3bfdb3eb6": 1797681230.0877478
  },
  "posts": [
   {
@@ -2576,6 +2576,13 @@
    "title": "Patanjali Foods buyback shock:  ₹965-crore share repurchase put on hold - What went wrong? Stock down 42% in 2026 YTD",
    "headline": "Patanjali Foods halts ₹965-crore share buyback plan amid stock slump",
    "file": "20261219-164749-730b9c.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797681231.7392275,
+   "title": "Indian hotel chains may see 6-10% annual growth in revenue per room over next two fiscal years: Report",
+   "headline": "Indian hotel chains expect steady revenue growth over next two years",
+   "file": "20261219-172351-9c0e71.jpg",
    "status": "dry-run"
   }
  ]
