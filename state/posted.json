@@ -1,8 +1,5 @@
 {
  "seen": {
-  "032e04c2caec2757": 1797055120.142418,
-  "db26a558a28fede7": 1797055120.5123503,
-  "7a90ce41793de873": 1797055121.4642682,
   "77fef69e54eb2c21": 1797059721.9862337,
   "900766f27d669f37": 1797059722.0471885,
   "72d3a5bfe1b75fcd": 1797059723.6827464,
@@ -783,7 +780,13 @@
   "c4d9a83803cfff2b": 1797656391.7461634,
   "a69c6f268176e9a4": 1797656392.8232725,
   "0f19264b5c9af3f4": 1797658140.390666,
-  "3a6ea388aa80013a": 1797658141.6651368
+  "3a6ea388aa80013a": 1797658141.6651368,
+  "3f1df7eb440fb445": 1797659984.4481657,
+  "a4e7142664fa12ab": 1797659985.3337362,
+  "23f4d47eec7fa2b8": 1797659986.3028977,
+  "739d0c671434edf1": 1797659987.0254517,
+  "6a2ac68259637d76": 1797659987.8739295,
+  "fbb54ffcd1349d82": 1797659988.6876686
  },
  "posts": [
   {
@@ -2485,6 +2488,13 @@
    "title": "IFC sells over 4 pc stake in Parag Milk Foods for Rs 199 crore",
    "headline": "International Finance Corporation offloads over four percent stake in Parag Milk Foods",
    "file": "20261219-105902-3a6ea3.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797659990.0600386,
+   "title": "Pernod Ricard, Diageo & other giants resist Indian demands to reveal Scotch secrets on labels",
+   "headline": "Pernod Ricard and Diageo resist Indian demands to reveal Scotch secrets",
+   "file": "20261219-112949-fbb54f.jpg",
    "status": "dry-run"
   }
  ]
