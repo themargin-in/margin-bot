@@ -812,7 +812,9 @@
   "c8535cbb4c7e2017": 1797688628.3815868,
   "8e04c4ee3d10eef8": 1797690007.6951885,
   "052dc0840216ded8": 1797690008.0956767,
-  "1a0d434e192269d5": 1797690008.7164085
+  "1a0d434e192269d5": 1797690008.7164085,
+  "3a7b8bc307dc7687": 1797692118.1872573,
+  "f6e65601ba2186e0": 1797692123.019161
  },
  "posts": [
   {
@@ -2612,6 +2614,13 @@
    "title": "Dynolt Funding: $5M After 1 Lakh EV Chargers",
    "headline": "EV charging startup Dynolt raises five million dollars in funding",
    "file": "20261219-195009-1a0d43.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797692124.6913924,
+   "title": "Sensex Stocks to Watch in 2027: SBI, ICICI Bank and L&T Lead Broker Picks as Morgan Stanley Targets 95,000",
+   "headline": "Morgan Stanley sets Sensex target at 95,000 with focus on top stocks",
+   "file": "20261219-202524-f6e656.jpg",
    "status": "dry-run"
   }
  ]
