@@ -853,7 +853,8 @@
   "2b9a4bc60ba3fa17": 1797764119.0811355,
   "300245ba80a9116d": 1797764119.1764815,
   "3bdddf032734bad4": 1797764121.9963694,
-  "263fca2741f9169f": 1797764123.3528545
+  "263fca2741f9169f": 1797764123.3528545,
+  "6dd13c18e60fcb7b": 1797765393.3915975
  },
  "posts": [
   {
@@ -2814,6 +2815,13 @@
    "title": "Why Nike is freezing hiring and cutting travel as sales slump deepens: What comes next for the sportswear firm",
    "headline": "Nike Freezes Hiring and Cuts Travel Amid Falling Sales",
    "file": "20261220-162524-263fca.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797765395.2944124,
+   "title": "Not India! These countries are the world's biggest gold buyers per person: Singapore, Iran, Switzerland top the list",
+   "headline": "Switzerland ranks first in per capita physical gold investment for 2025",
+   "file": "20261220-164634-6dd13c.jpg",
    "status": "dry-run"
   }
  ]
