@@ -1,10 +1,5 @@
 {
  "seen": {
-  "0c5cdfeef1b15538": 1797184347.8916342,
-  "be1d8e0d27e4ac38": 1797184348.092213,
-  "d3d19d46cfef478c": 1797184351.3901775,
-  "fe91fe0e5baa7b44": 1797184352.1930242,
-  "86ada7d0c8ab73cd": 1797184353.1578686,
   "543d8c4cb5a29a99": 1797187908.8255582,
   "a6558d6145dcb592": 1797187909.6782708,
   "647c398b7554c6c2": 1797216669.7182915,
@@ -849,7 +844,10 @@
   "d6d3c9796b7fb67b": 1797785114.2879355,
   "70c47a18444aa408": 1797785119.152062,
   "5ff7601a87920eba": 1797785120.787731,
-  "503e17cb0b001ee4": 1797788358.434602
+  "503e17cb0b001ee4": 1797788358.434602,
+  "bd300eea4af034f4": 1797791598.6099923,
+  "7826fd76e6c00c32": 1797791598.616288,
+  "679e521d3c52ae59": 1797791600.2937539
  },
  "posts": [
   {
@@ -2873,6 +2871,13 @@
    "title": "Startup loan guarantee fees cut to as low as 0.37%",
    "headline": "Government reduces startup loan guarantee fees to 0.37 percent",
    "file": "20261220-230920-503e17.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797791601.9929574,
+   "title": "Sebi to discuss  ₹1 lakh SME IPO limit, easier FPI rules and 2 other market reforms at Dec 22 board meet",
+   "headline": "Sebi considers SME IPO application limit revision and easier FPI rules",
+   "file": "20261221-000321-679e52.jpg",
    "status": "dry-run"
   }
  ]
