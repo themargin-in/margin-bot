@@ -842,7 +842,8 @@
   "aca879d065ea72e0": 1797746405.7607281,
   "cc79b96722a9156e": 1797746406.7143636,
   "ade3d63dd266637a": 1797746408.2355206,
-  "77f53ab83c8d2422": 1797746409.3287725
+  "77f53ab83c8d2422": 1797746409.3287725,
+  "9a248081ed69bc6d": 1797748861.5061765
  },
  "posts": [
   {
@@ -2754,6 +2755,13 @@
    "title": "Air India flags theft of aircraft components from Delhi stores; FIR registered against 15 people",
    "headline": "Air India files FIR over alleged theft of aircraft components",
    "file": "20261220-113010-77f53a.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797748863.155088,
+   "title": "Former Infosys CEO Vishal Sikka warns AI could hurt IT, BPO sectors, reduce demand for software developers: Here's why",
+   "headline": "Former Infosys CEO warns AI will reduce demand for software developers",
+   "file": "20261220-121102-9a2480.jpg",
    "status": "dry-run"
   }
  ]
