@@ -1,9 +1,5 @@
 {
  "seen": {
-  "6ce8d397794cce3b": 1797131494.1395059,
-  "0803b7392fe3aeba": 1797131494.3621826,
-  "2cfeef820310e5bd": 1797131494.4722598,
-  "3d8a58aeff5df56c": 1797131495.3216712,
   "a02beeca6ccba079": 1797139937.548977,
   "e7463ac2a730a0fe": 1797139937.738374,
   "8c70bda80fd2bc8a": 1797139938.893358,
@@ -831,7 +827,8 @@
   "1585d3ab3efe4463": 1797731962.1437063,
   "43571b0d0c602df2": 1797731963.2022989,
   "b3170667fd373467": 1797731964.0044346,
-  "67e1bc755f02cdfc": 1797733840.8305874
+  "67e1bc755f02cdfc": 1797733840.8305874,
+  "a0f069c4ab1b901d": 1797737127.0486655
  },
  "posts": [
   {
@@ -2708,6 +2705,13 @@
    "title": "PVR INOX partners with M3M India to open 11 screens in Noida’s The Cullinan, Gurugram’s 65th Avenue | What we know",
    "headline": "PVR Inox partners with M3M India to open eleven new screens",
    "file": "20261220-080042-67e1bc.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797737129.0748284,
+   "title": "Nvidia, Microsoft, Alphabet stocks stumble in 2026 as AI spending outpaces returns: What lies ahead in 2027?",
+   "headline": "Global AI stocks stumble in 2026 as infrastructure spending concerns mount",
+   "file": "20261220-085528-a0f069.jpg",
    "status": "dry-run"
   }
  ]
