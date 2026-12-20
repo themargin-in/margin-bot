@@ -1,11 +1,5 @@
 {
  "seen": {
-  "8b63a91f0a126930": 1797180821.0079834,
-  "153e8f5f1243fdbc": 1797180821.2590725,
-  "54c4b14dc758bf8f": 1797180822.53883,
-  "f147cb84edc7976d": 1797180823.840558,
-  "30db96adc10a8ba5": 1797180824.347422,
-  "38e62d89e4da32ff": 1797180824.527115,
   "0c5cdfeef1b15538": 1797184347.8916342,
   "be1d8e0d27e4ac38": 1797184348.092213,
   "d3d19d46cfef478c": 1797184351.3901775,
@@ -854,7 +848,8 @@
   "941e463e02eede83": 1797785113.2483299,
   "d6d3c9796b7fb67b": 1797785114.2879355,
   "70c47a18444aa408": 1797785119.152062,
-  "5ff7601a87920eba": 1797785120.787731
+  "5ff7601a87920eba": 1797785120.787731,
+  "503e17cb0b001ee4": 1797788358.434602
  },
  "posts": [
   {
@@ -2871,6 +2866,13 @@
    "title": "Ownly to pass delivery costs to customers while keeping restaurant commissions at zero: Rapido co-founder",
    "headline": "Rapido food delivery platform Ownly to charge distance-based delivery fees",
    "file": "20261220-221521-5ff760.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797788360.5621579,
+   "title": "Startup loan guarantee fees cut to as low as 0.37%",
+   "headline": "Government reduces startup loan guarantee fees to 0.37 percent",
+   "file": "20261220-230920-503e17.jpg",
    "status": "dry-run"
   }
  ]
