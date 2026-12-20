@@ -832,7 +832,11 @@
   "d032d81866d17667": 1797739418.139746,
   "7ac14e9eccc752e4": 1797739418.187258,
   "28b0930d4919e808": 1797739418.630197,
-  "425c6c8c1d200391": 1797739419.5666645
+  "425c6c8c1d200391": 1797739419.5666645,
+  "5dfeab0c3a0f161f": 1797742816.3190408,
+  "59e865078ad650e4": 1797742816.32858,
+  "c1f0e243ac5ac5a4": 1797742816.4145958,
+  "974df262ee3979a4": 1797742816.954053
  },
  "posts": [
   {
@@ -2723,6 +2727,13 @@
    "title": "FPI inflows into India to continue amid strong fundamentals, weakening AI trade",
    "headline": "Foreign portfolio investments in India expected to stay strong",
    "file": "20261220-093340-425c6c.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797742818.6873586,
+   "title": "Battery Smart Files DRHP with SEBI for ₹1,650 Crore IPO",
+   "headline": "Battery Smart files draft papers for initial public offering",
+   "file": "20261220-103018-974df2.jpg",
    "status": "dry-run"
   }
  ]
