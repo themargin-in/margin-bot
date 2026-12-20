@@ -830,7 +830,8 @@
   "dff887e3148ce1a3": 1797731961.7112079,
   "1585d3ab3efe4463": 1797731962.1437063,
   "43571b0d0c602df2": 1797731963.2022989,
-  "b3170667fd373467": 1797731964.0044346
+  "b3170667fd373467": 1797731964.0044346,
+  "67e1bc755f02cdfc": 1797733840.8305874
  },
  "posts": [
   {
@@ -2700,6 +2701,13 @@
    "title": "Ashok Leyland sets up Indonesia subsidiary to expand commercial vehicle business in Southeast Asia",
    "headline": "Ashok Leyland forms Indonesian subsidiary to expand commercial vehicle footprint",
    "file": "20261220-072924-b31706.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797733842.7527409,
+   "title": "PVR INOX partners with M3M India to open 11 screens in Noida’s The Cullinan, Gurugram’s 65th Avenue | What we know",
+   "headline": "PVR Inox partners with M3M India to open eleven new screens",
+   "file": "20261220-080042-67e1bc.jpg",
    "status": "dry-run"
   }
  ]
