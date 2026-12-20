@@ -1,10 +1,5 @@
 {
  "seen": {
-  "9b51e54cd7bd6cab": 1797147376.7300587,
-  "35468bc3f1d02fb4": 1797147377.0408616,
-  "f37f36801f1389cf": 1797147377.2040803,
-  "6a1089c87828b0e4": 1797147378.1303792,
-  "924921df567bd357": 1797147378.3158836,
   "22bfe3394141b8ff": 1797154209.7972841,
   "482ca9a9f9c8d555": 1797154210.2860188,
   "05ff6aaebffdf7d5": 1797154210.5025883,
@@ -843,7 +838,10 @@
   "cc79b96722a9156e": 1797746406.7143636,
   "ade3d63dd266637a": 1797746408.2355206,
   "77f53ab83c8d2422": 1797746409.3287725,
-  "9a248081ed69bc6d": 1797748861.5061765
+  "9a248081ed69bc6d": 1797748861.5061765,
+  "60c1edb45622f575": 1797752355.046366,
+  "2ee6fb4c1b1e3ebe": 1797752356.0912757,
+  "cfd79a0fd9863062": 1797752356.1551135
  },
  "posts": [
   {
@@ -2762,6 +2760,13 @@
    "title": "Former Infosys CEO Vishal Sikka warns AI could hurt IT, BPO sectors, reduce demand for software developers: Here's why",
    "headline": "Former Infosys CEO warns AI will reduce demand for software developers",
    "file": "20261220-121102-9a2480.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797752357.8776119,
+   "title": "Nifty Outlook for December 21: Index likely to remain range-bound; 26,100 breakout key for next leg of rally",
+   "headline": "Nifty expected to remain range bound ahead of potential breakout",
+   "file": "20261220-130917-cfd79a.jpg",
    "status": "dry-run"
   }
  ]
