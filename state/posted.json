@@ -1,7 +1,5 @@
 {
  "seen": {
-  "fff02e5661220cb1": 1797176210.5895422,
-  "d504ed54985edf97": 1797176211.7336903,
   "8b63a91f0a126930": 1797180821.0079834,
   "153e8f5f1243fdbc": 1797180821.2590725,
   "54c4b14dc758bf8f": 1797180822.53883,
@@ -850,7 +848,9 @@
   "a1f9809994cb8ad6": 1797776352.0238252,
   "b8b7c76a63aa44c4": 1797779120.985755,
   "c11bc978f313470a": 1797779121.3232825,
-  "dacb1bc0d794cd62": 1797779123.054028
+  "dacb1bc0d794cd62": 1797779123.054028,
+  "5c54f0f6af6ff357": 1797782290.7436826,
+  "f0b4fb0cb8d11111": 1797782291.346563
  },
  "posts": [
   {
@@ -2853,6 +2853,13 @@
    "title": "PepsiCo's $4 billion investor Elliott scouts board candidates as Lay's and Cheetos sales remain flat",
    "headline": "Elliott Investment Management explores board candidates for PepsiCo",
    "file": "20261220-203524-dacb1b.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797782295.1177351,
+   "title": "JK Tyre's big  ₹6,000 crore bet: Production capacity to rise 25% as EV and export plans take shape",
+   "headline": "JK Tyre plans six thousand crore rupee investment to boost capacity",
+   "file": "20261220-212814-f0b4fb.jpg",
    "status": "dry-run"
   }
  ]
