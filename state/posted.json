@@ -1,11 +1,5 @@
 {
  "seen": {
-  "bef8ec4ae9272098": 1797163024.3947961,
-  "812bb12c5e48f9cf": 1797163024.7771082,
-  "0d29f897eec1d23f": 1797163026.565851,
-  "653b4902530aeade": 1797163026.9154406,
-  "e294595c2c71a50f": 1797163027.921103,
-  "03bb4adfaef0c4d0": 1797163028.9711597,
   "8d9a7f5ea7638efa": 1797166612.1094258,
   "6c3e4127f3506c91": 1797166612.3017173,
   "e37205635df2527e": 1797166612.3383508,
@@ -858,7 +852,9 @@
   "b5d4a1fc327aea0d": 1797767598.3645754,
   "b9036accd6cc8a60": 1797767600.083353,
   "bed6492c5a01b50b": 1797767601.7676582,
-  "4bed23407b65f557": 1797767602.6398525
+  "4bed23407b65f557": 1797767602.6398525,
+  "2daa5106d4e49321": 1797769353.2203157,
+  "da010238badf1a12": 1797769355.0813217
  },
  "posts": [
   {
@@ -2833,6 +2829,13 @@
    "title": "Microsoft moves up its data-protection deadline to 2027, second time this year, citing 'existential' risk",
    "headline": "Microsoft moves data protection deadline to 2027 amid quantum risks",
    "file": "20261220-172323-4bed23.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797769357.360296,
+   "title": "Senior citizen FD rates up to 8.70% after RBI repo hike: Compare top 20 banks, including SBI, HDFC and Ujjivan",
+   "headline": "Senior citizen fixed deposit rates reach up to 8.70 percent following repo rate hike",
+   "file": "20261220-175237-da0102.jpg",
    "status": "dry-run"
   }
  ]
