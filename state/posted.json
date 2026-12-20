@@ -1,10 +1,5 @@
 {
  "seen": {
-  "8d9a7f5ea7638efa": 1797166612.1094258,
-  "6c3e4127f3506c91": 1797166612.3017173,
-  "e37205635df2527e": 1797166612.3383508,
-  "708ef80a504d55d7": 1797166614.0697057,
-  "b32dcc936401febf": 1797166614.6943185,
   "285cd04d7481a0ec": 1797171563.239571,
   "af726dadeccd4516": 1797171559.3933177,
   "fd8998b936b50596": 1797171559.4191568,
@@ -854,7 +849,11 @@
   "bed6492c5a01b50b": 1797767601.7676582,
   "4bed23407b65f557": 1797767602.6398525,
   "2daa5106d4e49321": 1797769353.2203157,
-  "da010238badf1a12": 1797769355.0813217
+  "da010238badf1a12": 1797769355.0813217,
+  "6645c0ea5217c120": 1797772687.6777573,
+  "f5975bdde743fcd4": 1797772690.4094942,
+  "6a0b28c608c6a81b": 1797772690.5101476,
+  "b3a7b3466ce37a16": 1797772691.1431928
  },
  "posts": [
   {
@@ -2836,6 +2835,13 @@
    "title": "Senior citizen FD rates up to 8.70% after RBI repo hike: Compare top 20 banks, including SBI, HDFC and Ujjivan",
    "headline": "Senior citizen fixed deposit rates reach up to 8.70 percent following repo rate hike",
    "file": "20261220-175237-da0102.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797772694.2137883,
+   "title": "Year-ender: Sensex, Nifty stage record recovery as FIIs return to Indian markets in 2026",
+   "headline": "Sensex and Nifty stage record recovery as FIIs return",
+   "file": "20261220-184813-b3a7b3.jpg",
    "status": "dry-run"
   }
  ]
