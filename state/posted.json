@@ -828,7 +828,11 @@
   "43571b0d0c602df2": 1797731963.2022989,
   "b3170667fd373467": 1797731964.0044346,
   "67e1bc755f02cdfc": 1797733840.8305874,
-  "a0f069c4ab1b901d": 1797737127.0486655
+  "a0f069c4ab1b901d": 1797737127.0486655,
+  "d032d81866d17667": 1797739418.139746,
+  "7ac14e9eccc752e4": 1797739418.187258,
+  "28b0930d4919e808": 1797739418.630197,
+  "425c6c8c1d200391": 1797739419.5666645
  },
  "posts": [
   {
@@ -2712,6 +2716,13 @@
    "title": "Nvidia, Microsoft, Alphabet stocks stumble in 2026 as AI spending outpaces returns: What lies ahead in 2027?",
    "headline": "Global AI stocks stumble in 2026 as infrastructure spending concerns mount",
    "file": "20261220-085528-a0f069.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797739420.7227364,
+   "title": "FPI inflows into India to continue amid strong fundamentals, weakening AI trade",
+   "headline": "Foreign portfolio investments in India expected to stay strong",
+   "file": "20261220-093340-425c6c.jpg",
    "status": "dry-run"
   }
  ]
