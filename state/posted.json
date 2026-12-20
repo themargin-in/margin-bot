@@ -1,7 +1,5 @@
 {
  "seen": {
-  "543d8c4cb5a29a99": 1797187908.8255582,
-  "a6558d6145dcb592": 1797187909.6782708,
   "647c398b7554c6c2": 1797216669.7182915,
   "681644f1371c776c": 1797216669.7586677,
   "a35340acbb64abf6": 1797216669.9319715,
@@ -847,7 +845,10 @@
   "503e17cb0b001ee4": 1797788358.434602,
   "bd300eea4af034f4": 1797791598.6099923,
   "7826fd76e6c00c32": 1797791598.616288,
-  "679e521d3c52ae59": 1797791600.2937539
+  "679e521d3c52ae59": 1797791600.2937539,
+  "a8e0fd8744196f28": 1797794954.913751,
+  "72743a684dadfb1d": 1797794956.2050276,
+  "3d5da3d4247223b9": 1797794957.086625
  },
  "posts": [
   {
@@ -2878,6 +2879,13 @@
    "title": "Sebi to discuss  ₹1 lakh SME IPO limit, easier FPI rules and 2 other market reforms at Dec 22 board meet",
    "headline": "Sebi considers SME IPO application limit revision and easier FPI rules",
    "file": "20261221-000321-679e52.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797794958.3866184,
+   "title": "Maharashtra discom’s offer to reduce debt by Rs 9,500 crore",
+   "headline": "Maharashtra power distribution company proposes debt reduction plan",
+   "file": "20261221-005918-3d5da3.jpg",
    "status": "dry-run"
   }
  ]
