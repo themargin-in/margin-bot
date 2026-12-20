@@ -853,7 +853,10 @@
   "6645c0ea5217c120": 1797772687.6777573,
   "f5975bdde743fcd4": 1797772690.4094942,
   "6a0b28c608c6a81b": 1797772690.5101476,
-  "b3a7b3466ce37a16": 1797772691.1431928
+  "b3a7b3466ce37a16": 1797772691.1431928,
+  "8eb29a44c554d181": 1797776349.4432998,
+  "dac55d23cbaa6df6": 1797776349.546325,
+  "a1f9809994cb8ad6": 1797776352.0238252
  },
  "posts": [
   {
@@ -2842,6 +2845,13 @@
    "title": "Year-ender: Sensex, Nifty stage record recovery as FIIs return to Indian markets in 2026",
    "headline": "Sensex and Nifty stage record recovery as FIIs return",
    "file": "20261220-184813-b3a7b3.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797776353.4449692,
+   "title": "Nayara Energy commits ₹27.5 cr to IIM Mumbai to support innovation",
+   "headline": "Nayara Energy commits funds to IIM Mumbai for innovation",
+   "file": "20261220-194913-a1f980.jpg",
    "status": "dry-run"
   }
  ]
