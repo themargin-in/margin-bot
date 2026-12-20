@@ -1,14 +1,5 @@
 {
  "seen": {
-  "285cd04d7481a0ec": 1797171563.239571,
-  "af726dadeccd4516": 1797171559.3933177,
-  "fd8998b936b50596": 1797171559.4191568,
-  "acc2260739d057ee": 1797171560.6443014,
-  "dae11cec6078fcca": 1797171560.7996473,
-  "7a8fbabcbefb60f3": 1797171560.9069731,
-  "6fb8f1b637f692b8": 1797171561.1170278,
-  "9ee6d0b6d5f0c645": 1797171561.385397,
-  "199a63f57beffde0": 1797171561.82477,
   "fff02e5661220cb1": 1797176210.5895422,
   "d504ed54985edf97": 1797176211.7336903,
   "8b63a91f0a126930": 1797180821.0079834,
@@ -856,7 +847,10 @@
   "b3a7b3466ce37a16": 1797772691.1431928,
   "8eb29a44c554d181": 1797776349.4432998,
   "dac55d23cbaa6df6": 1797776349.546325,
-  "a1f9809994cb8ad6": 1797776352.0238252
+  "a1f9809994cb8ad6": 1797776352.0238252,
+  "b8b7c76a63aa44c4": 1797779120.985755,
+  "c11bc978f313470a": 1797779121.3232825,
+  "dacb1bc0d794cd62": 1797779123.054028
  },
  "posts": [
   {
@@ -2852,6 +2846,13 @@
    "title": "Nayara Energy commits ₹27.5 cr to IIM Mumbai to support innovation",
    "headline": "Nayara Energy commits funds to IIM Mumbai for innovation",
    "file": "20261220-194913-a1f980.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797779124.7307665,
+   "title": "PepsiCo's $4 billion investor Elliott scouts board candidates as Lay's and Cheetos sales remain flat",
+   "headline": "Elliott Investment Management explores board candidates for PepsiCo",
+   "file": "20261220-203524-dacb1b.jpg",
    "status": "dry-run"
   }
  ]
