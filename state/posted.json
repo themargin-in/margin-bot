@@ -849,7 +849,11 @@
   "4b61a81396710342": 1797839453.5509965,
   "0758612290634690": 1797839453.796846,
   "d1ba893379217e38": 1797839459.3302095,
-  "38b9e342f0090612": 1797839459.9698958
+  "38b9e342f0090612": 1797839459.9698958,
+  "603911206f3b1784": 1797842766.3235984,
+  "c5d1f650c3a5fc88": 1797842756.696348,
+  "3923284422160a05": 1797842759.1074796,
+  "513281a270380705": 1797842765.1517725
  },
  "posts": [
   {
@@ -2929,6 +2933,13 @@
    "title": "Five top Indian Oil Corporation executives retire after serving the PUS for more than three decades",
    "headline": "Five senior Indian Oil Corporation executives retire after decades of service",
    "file": "20261221-132101-38b9e3.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797842767.7883358,
+   "title": "Kharesiya Brands Raises Rs 20 Crore in Maiden Funding Round",
+   "headline": "Kharesiya Brands secures Rs 20 crore in maiden funding round",
+   "file": "20261221-141607-603911.jpg",
    "status": "dry-run"
   }
  ]
