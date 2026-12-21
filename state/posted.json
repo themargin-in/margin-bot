@@ -848,7 +848,15 @@
   "679e521d3c52ae59": 1797791600.2937539,
   "a8e0fd8744196f28": 1797794954.913751,
   "72743a684dadfb1d": 1797794956.2050276,
-  "3d5da3d4247223b9": 1797794957.086625
+  "3d5da3d4247223b9": 1797794957.086625,
+  "3c34e4839c935e5b": 1797819842.502558,
+  "9cf6f356c410f67f": 1797819842.5548778,
+  "f133d07593e660f9": 1797819842.6871552,
+  "5de5abbe3f5061a3": 1797819842.7854102,
+  "659f9699f958b872": 1797819843.2355323,
+  "8c624aba1231a70d": 1797819844.0435996,
+  "f3ab11c6abc6ac7b": 1797819844.188762,
+  "99b45d71f517097e": 1797819844.6389835
  },
  "posts": [
   {
@@ -2886,6 +2894,13 @@
    "title": "Maharashtra discom’s offer to reduce debt by Rs 9,500 crore",
    "headline": "Maharashtra power distribution company proposes debt reduction plan",
    "file": "20261221-005918-3d5da3.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797819846.0930088,
+   "title": "GIFT Nifty rises 38.50 points ahead of Monday open",
+   "headline": "GIFT Nifty edges higher ahead of market opening",
+   "file": "20261221-075405-99b45d.jpg",
    "status": "dry-run"
   }
  ]
