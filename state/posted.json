@@ -800,7 +800,9 @@
   "fb0f075f330f430f": 1797860960.087407,
   "26ecc1a4afcfea2c": 1797860960.1729681,
   "0145022e7928db72": 1797860961.321435,
-  "57f285caedd10c75": 1797860967.9918501
+  "57f285caedd10c75": 1797860967.9918501,
+  "98d376480c35ebba": 1797863931.3539166,
+  "2bca23eceabe957d": 1797863937.9025164
  },
  "posts": [
   {
@@ -2922,6 +2924,13 @@
    "title": "Nabard raises ₹7,524 crore at 8.49%; Sidbi to tap bond market on Tuesday",
    "headline": "Nabard raises ₹7,524 crore through bond issue",
    "file": "20261221-191929-57f285.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797863948.47851,
+   "title": "RBI mandates its approval for short sales in G-secs by select entities",
+   "headline": "RBI requires prior approval for short sales in government securities",
+   "file": "20261221-200908-2bca23.jpg",
    "status": "dry-run"
   }
  ]
