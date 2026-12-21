@@ -782,7 +782,15 @@
   "52cd392ba5c2fddc": 1797867265.6384432,
   "38ac2f0a573ff4c6": 1797867268.594129,
   "34c7d49104d5704b": 1797867269.2546933,
-  "b77de3cc6dac4486": 1797867273.4168026
+  "b77de3cc6dac4486": 1797867273.4168026,
+  "34043496d5416cb0": 1797870697.755645,
+  "7620ff49ff5176bd": 1797870697.773877,
+  "71dec7dbb36d62b8": 1797870697.8643978,
+  "cc471693374a315d": 1797870698.4667501,
+  "aa4b30c3bd4e52a5": 1797870698.9570396,
+  "bbe88d8e91927531": 1797870705.2804515,
+  "35cc915b76a1c1e0": 1797870706.6774967,
+  "cf9d96716e120ace": 1797870708.051084
  },
  "posts": [
   {
@@ -2918,6 +2926,13 @@
    "title": "Two big foreign funds sell Adani Enterprises shares worth  ₹6,703 crore",
    "headline": "Goldman Sachs and GQG funds offload Adani Enterprises stake",
    "file": "20261221-210434-b77de3.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797870709.8397465,
+   "title": "Carlsberg India's ₹3,672-crore IPO has its allotment on 22 Dec — listing date, FY26 revenue, profit and key details",
+   "headline": "Carlsberg India finalises share allotment for public offering",
+   "file": "20261221-220149-cf9d96.jpg",
    "status": "dry-run"
   }
  ]
