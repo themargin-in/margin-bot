@@ -812,7 +812,18 @@
   "38c953b0c406ac63": 1797852897.443578,
   "3bf30ccd92b1a368": 1797852898.2865608,
   "b704da8232058c59": 1797852900.6386073,
-  "acb9e4143495485d": 1797852908.3634813
+  "acb9e4143495485d": 1797852908.3634813,
+  "c44e9c938b17090b": 1797856705.7014954,
+  "e7d0fc65e6c49e13": 1797856705.7982204,
+  "9c953be2b507a9f1": 1797856706.8534055,
+  "da67efb0459c1ad6": 1797856708.4707139,
+  "c869409e3df7ecda": 1797856708.5327225,
+  "c7f959960e34cd59": 1797856709.002923,
+  "eab50c63af69b201": 1797856709.2214353,
+  "5447ba2f43cbb6ae": 1797856711.0938725,
+  "c84b68ad8637459e": 1797856711.4477124,
+  "153152303492eb6a": 1797856716.3501983,
+  "143c6fec8c5ae91e": 1797856719.9603512
  },
  "posts": [
   {
@@ -2920,6 +2931,13 @@
    "title": "Indian Stock Market ends lower: Sensex falls 377 points, Nifty slips below 25,600",
    "headline": "Indian stock market closes lower as Sensex drops",
    "file": "20261221-170509-acb9e4.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797856723.585723,
+   "title": "Sensex, Nifty Hit One-Month Closing Lows as PSU Banks Lead Market Sell-Off",
+   "headline": "Sensex and Nifty hit one-month closing lows driven by PSU banks",
+   "file": "20261221-180843-143c6f.jpg",
    "status": "dry-run"
   }
  ]
