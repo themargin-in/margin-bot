@@ -833,7 +833,15 @@
   "f17a11ef034e672f": 1797846223.7196667,
   "30e94f8e8a59de59": 1797846227.957823,
   "d775e6bf7c823247": 1797846228.874401,
-  "77762d6814c525d9": 1797846232.9475076
+  "77762d6814c525d9": 1797846232.9475076,
+  "c52570b1a9dd9146": 1797849586.0118,
+  "aed2c2bba70b97e8": 1797849586.102477,
+  "6fdcf7d26687f5f4": 1797849586.5303576,
+  "1626c314ee5c8cd3": 1797849587.5222292,
+  "43f65a3db3fcff1b": 1797849588.2487185,
+  "181b9a09f128f2c9": 1797849590.0411181,
+  "d6b4b8e41cb7673c": 1797849590.5374732,
+  "2ff4db1acd155242": 1797849592.4590147
  },
  "posts": [
   {
@@ -2927,6 +2935,13 @@
    "title": "BharatPe Clinches Dual Payment Aggregator Approval, Unlocks New Growth Opportunities Across India",
    "headline": "BharatPe secures dual payment aggregator approval from RBI",
    "file": "20261221-151354-77762d.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797849596.9889884,
+   "title": "Jungle Ventures Earmarks Up to $100 Million to Back India's Deeptech and Advanced Manufacturing Startups.",
+   "headline": "Jungle Ventures reserves up to $100 million for Indian startups",
+   "file": "20261221-160956-2ff4db.jpg",
    "status": "dry-run"
   }
  ]
