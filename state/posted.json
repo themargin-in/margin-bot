@@ -1,7 +1,5 @@
 {
  "seen": {
-  "00ffbd4655d6730a": 1797267742.898248,
-  "acc5661cf545819e": 1797267746.9288917,
   "d5aee647821152a1": 1797274177.0992715,
   "149be19d7e364a9b": 1797274177.1488228,
   "77984133aecba6e4": 1797274177.4601336,
@@ -790,7 +788,11 @@
   "aa4b30c3bd4e52a5": 1797870698.9570396,
   "bbe88d8e91927531": 1797870705.2804515,
   "35cc915b76a1c1e0": 1797870706.6774967,
-  "cf9d96716e120ace": 1797870708.051084
+  "cf9d96716e120ace": 1797870708.051084,
+  "2ea1b797828e143b": 1797874043.7915282,
+  "23b6af4047cf4d94": 1797874043.828429,
+  "a0278577c786f666": 1797874045.0296326,
+  "bf3293795e32ee3e": 1797874051.1475606
  },
  "posts": [
   {
@@ -2933,6 +2935,13 @@
    "title": "Carlsberg India's ₹3,672-crore IPO has its allotment on 22 Dec — listing date, FY26 revenue, profit and key details",
    "headline": "Carlsberg India finalises share allotment for public offering",
    "file": "20261221-220149-cf9d96.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797874057.4356337,
+   "title": "India concludes three major trade deals with Canada, US and EU in six days, covering nearly half of global GDP: Goyal",
+   "headline": "India finalizes major trade agreements with Canada US and EU",
+   "file": "20261221-225737-bf3293.jpg",
    "status": "dry-run"
   }
  ]
