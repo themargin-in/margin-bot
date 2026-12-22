@@ -1,13 +1,5 @@
 {
  "seen": {
-  "8b8823904f6c9f5f": 1797327088.1845336,
-  "e8b0b34fd43aa4fc": 1797327088.271999,
-  "658d2fa4f95edf57": 1797327088.5342274,
-  "05283174ccb562ab": 1797327088.8154626,
-  "f8375f2c3463c5a3": 1797327089.028211,
-  "20670be50e8aa615": 1797327090.4819598,
-  "ca610a45ed870935": 1797327090.839226,
-  "972e26c5f7cd47ee": 1797327096.6991644,
   "355291d08b89e234": 1797333900.0505462,
   "794b632aabdff8a2": 1797333900.189039,
   "e1aa78b439a7116c": 1797333900.3723547,
@@ -803,7 +795,14 @@
   "708ecc11514e90a7": 1797928874.534972,
   "1dad0144b7bc76f7": 1797928881.0356386,
   "ecbfa9f9f85d332e": 1797928882.9659135,
-  "bd08f5ea725dab47": 1797928883.6738508
+  "bd08f5ea725dab47": 1797928883.6738508,
+  "660ee6dab704a7fc": 1797932222.3785348,
+  "bfee0f1588983558": 1797932222.4279237,
+  "dd55b4c9c0dfe9d8": 1797932223.040957,
+  "70eaea081adfd1eb": 1797932224.0170708,
+  "3a337e53598452ad": 1797932224.826356,
+  "31dd565d9152a200": 1797932225.052429,
+  "e0f5d219cbf28e36": 1797932226.4316995
  },
  "posts": [
   {
@@ -3016,6 +3015,13 @@
    "title": "Tax Relief For Consumers May Weigh On Government Coffers, EY Sees Revenue Growth Lagging GDP In FY27",
    "headline": "EY expects revenue growth to lag GDP in FY27",
    "file": "20261222-141124-bd08f5.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797932227.7474077,
+   "title": "UPI Overtakes Cash on Delivery on India's D2C Websites for the First Time, as per The State of D2C in India 2026 by GoKwik",
+   "headline": "UPI overtakes cash on delivery on Indian D2C websites",
+   "file": "20261222-150707-e0f5d2.jpg",
    "status": "dry-run"
   }
  ]
