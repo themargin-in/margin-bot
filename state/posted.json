@@ -1,9 +1,5 @@
 {
  "seen": {
-  "abb8945194737867": 1797357123.5090766,
-  "9cb3b5a044376a89": 1797357126.2596188,
-  "4fa382c9ce27e55c": 1797357126.5901186,
-  "070e59919f787b42": 1797357127.0721407,
   "e4e21b4bbc674592": 1797361206.432217,
   "8df034107fcf9209": 1797361207.8731422,
   "3495c0fe804a5e34": 1797361208.8492863,
@@ -808,7 +804,10 @@
   "cbd4df76271fe461": 1797959551.8090014,
   "31b5302790cbf5d2": 1797959556.761082,
   "75bf101235b96f87": 1797959558.1473477,
-  "1eef9ca3a8228a97": 1797959559.6416068
+  "1eef9ca3a8228a97": 1797959559.6416068,
+  "a2b362b68e834c0a": 1797962542.562927,
+  "9699987b2ced4653": 1797962544.1528883,
+  "8ac380d6afc3dbf7": 1797962544.8240116
  },
  "posts": [
   {
@@ -3084,6 +3083,13 @@
    "title": "Wow! Momo enters India's burger market with Drip Burger; mulls  ₹50 crore investment to take on McDonald's, Burger King",
    "headline": "Wow! Momo enters burger market with Drip Burger launch",
    "file": "20261222-224241-1eef9c.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797962556.7177,
+   "title": "Shoppers Stop opens fifth Noida store at Central Ikon, expands department store network across 75 cities",
+   "headline": "Shoppers Stop opens fifth outlet in Noida, expands network to 75 cities",
+   "file": "20261222-233236-8ac380.jpg",
    "status": "dry-run"
   }
  ]
