@@ -1,13 +1,5 @@
 {
  "seen": {
-  "21ae3b1b7de4a750": 1797303979.9894693,
-  "ae3eaad6fe4603fa": 1797303980.1864874,
-  "6e4f900e2d5f6282": 1797303980.2952256,
-  "f2cf1c2915acba26": 1797303980.3893507,
-  "c988f8ba1b7e09bc": 1797303980.4666696,
-  "69529fe318c8c86a": 1797303981.2436528,
-  "4362471c7e8ea6b1": 1797303981.5958617,
-  "cbf17daf1af48bf8": 1797303983.133095,
   "b0eadb13f626373d": 1797311248.8148808,
   "001fab4c0501804b": 1797311248.9470356,
   "092202c3e86fb66c": 1797311249.2259028,
@@ -801,7 +793,9 @@
   "6e66c49f64720b12": 1797907096.1668637,
   "de199240181e7888": 1797907102.5327573,
   "f90750b3dc2bbd69": 1797907110.2584367,
-  "0b24aa4db3673426": 1797907117.1027606
+  "0b24aa4db3673426": 1797907117.1027606,
+  "e60060e615f0109c": 1797910593.5258498,
+  "68405109f14f1eca": 1797910595.1987276
  },
  "posts": [
   {
@@ -2972,6 +2966,13 @@
    "title": "Indian shares eye positive start, but caution persists with crude at $90",
    "headline": "Indian shares eye positive opening despite lingering crude oil concerns",
    "file": "20261222-080838-0b24aa.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797910600.9115562,
+   "title": "India orders 10.68 crore biryanis on Swiggy in 2026; gulab jamun tops dessert charts",
+   "headline": "Swiggy records 10.68 crore biryani orders across India in 2026",
+   "file": "20261222-090640-684051.jpg",
    "status": "dry-run"
   }
  ]
