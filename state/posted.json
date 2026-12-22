@@ -807,7 +807,11 @@
   "8d5d9dff508978d9": 1797946172.863398,
   "cbc6b5526bd3da01": 1797946173.8380299,
   "09133113b1857b2c": 1797946185.8946872,
-  "10852681f131ae56": 1797946186.1256166
+  "10852681f131ae56": 1797946186.1256166,
+  "1db74b20605a395a": 1797949201.8691943,
+  "185f422a7857c2d5": 1797949202.2142415,
+  "141afdfad8b95f60": 1797949202.8659184,
+  "cfef13d0b735d2b3": 1797949210.5107977
  },
  "posts": [
   {
@@ -3055,6 +3059,13 @@
    "title": "Quick Heal shares hit lower circuit after bulk deal, cybersecurity stock up 88% in month- Buy the dip? Technical target",
    "headline": "Quick Heal shares hit lower circuit following recent bulk deals",
    "file": "20261222-185949-108526.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797949211.5979042,
+   "title": "SEBI resets SME IPO rules:  ₹1 lakh minimum application, single-share trading, eligibility - What changes for investors?",
+   "headline": "SEBI revamps SME IPO rules to lower investment entry barriers",
+   "file": "20261222-195011-cfef13.jpg",
    "status": "dry-run"
   }
  ]
