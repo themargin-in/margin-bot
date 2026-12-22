@@ -1,19 +1,5 @@
 {
  "seen": {
-  "50ad1b313b40145c": 1797339428.0613694,
-  "2786a23e5b8b7a6c": 1797339428.3748112,
-  "dc82195f5c4625e9": 1797339429.4016898,
-  "d9fa2f2e1704e997": 1797339429.7488503,
-  "feb576578b16f6bf": 1797339430.1569753,
-  "480b89523ce4269a": 1797339430.198731,
-  "08e88feee6bb5124": 1797339430.5176897,
-  "e7a489f39e9caaad": 1797339431.2810516,
-  "9763e31d1f4fdb53": 1797339431.2943616,
-  "c818a5b4eab1cfa3": 1797339433.8532565,
-  "be2d44bb8acc14c3": 1797339434.1270697,
-  "5f38433a04a19e4c": 1797339435.682085,
-  "459c5ebe7430eaed": 1797339437.1873968,
-  "a4d2701e0757c2f2": 1797339437.7802541,
   "5508179b019a3634": 1797345769.0647511,
   "9bf9dfac228190a0": 1797345769.232409,
   "1f285aa0ed5c4d94": 1797345769.2823348,
@@ -816,7 +802,12 @@
   "c7f2ef8120f479fb": 1797941237.5977497,
   "653d75e10d88ed5c": 1797941238.086655,
   "91bfd398c5850b49": 1797941238.6546693,
-  "c7c8126d4b24a354": 1797941245.386713
+  "c7c8126d4b24a354": 1797941245.386713,
+  "8a73c951a4ab516e": 1797946172.6743417,
+  "8d5d9dff508978d9": 1797946172.863398,
+  "cbc6b5526bd3da01": 1797946173.8380299,
+  "09133113b1857b2c": 1797946185.8946872,
+  "10852681f131ae56": 1797946186.1256166
  },
  "posts": [
   {
@@ -3057,6 +3048,13 @@
    "title": "RBI consults large banks on replenishing FX reserves without unsettling rupee recovery",
    "headline": "Reserve Bank of India consults major lenders on foreign exchange reserves",
    "file": "20261222-173732-c7c812.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797946189.495448,
+   "title": "Quick Heal shares hit lower circuit after bulk deal, cybersecurity stock up 88% in month- Buy the dip? Technical target",
+   "headline": "Quick Heal shares hit lower circuit following recent bulk deals",
+   "file": "20261222-185949-108526.jpg",
    "status": "dry-run"
   }
  ]
