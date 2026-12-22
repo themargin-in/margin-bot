@@ -1,10 +1,5 @@
 {
  "seen": {
-  "b0eadb13f626373d": 1797311248.8148808,
-  "001fab4c0501804b": 1797311248.9470356,
-  "092202c3e86fb66c": 1797311249.2259028,
-  "06a4f9d7be50045c": 1797311250.0364847,
-  "11e6d178b96cf4ed": 1797311251.7890947,
   "78f10579b07b7307": 1797318442.349119,
   "7245491512368001": 1797318442.601167,
   "ed71df5113abe119": 1797318442.6676757,
@@ -802,7 +797,14 @@
   "f6350fc554f775ee": 1797914271.1652985,
   "e8e1c5ba6461716a": 1797914271.3592153,
   "89d9495ff257a02e": 1797914271.8073766,
-  "300476e76baf4bbd": 1797914272.5690084
+  "300476e76baf4bbd": 1797914272.5690084,
+  "ab9ab8a6028f8910": 1797917780.8265526,
+  "fef69dbff608a286": 1797917780.8710554,
+  "3d926f7017c4b1ea": 1797917784.3356664,
+  "13fa59fb4051fa50": 1797917784.5179002,
+  "bbc28bfd6a0775e2": 1797917785.0857344,
+  "21e77da6a0672d2e": 1797917786.5487454,
+  "215450811c5e0513": 1797917787.3441305
  },
  "posts": [
   {
@@ -2987,6 +2989,13 @@
    "title": "Laurus Labs shares jump 5% as Jefferies upgrades pharma stock to Buy, calls it ‘The Capex King’; check target price",
    "headline": "Laurus Labs shares jump 5% following an upgrade by Jefferies",
    "file": "20261222-100758-300476.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797917788.7006323,
+   "title": "Cement stocks ACC, Ambuja, HeidelbergCement, India Cements hit 52-week lows",
+   "headline": "ACC, Ambuja and other cement stocks hit 52-week lows",
+   "file": "20261222-110628-215450.jpg",
    "status": "dry-run"
   }
  ]
