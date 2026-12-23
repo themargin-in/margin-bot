@@ -1,6 +1,5 @@
 {
  "seen": {
-  "0724f7f818225d1f": 1797409262.3818254,
   "9315b1d5fbf15b4a": 1797412863.5737,
   "5700d26d2d11cf8f": 1797412865.6558278,
   "afad363ef67353e8": 1797412865.8811653,
@@ -783,7 +782,9 @@
   "ba66660b86788d29": 1798012396.9319808,
   "1a63ce67affe2165": 1798012397.3727677,
   "ca34d3021fcc15bf": 1798012398.4630492,
-  "76899fac6d54eb91": 1798012399.1514301
+  "76899fac6d54eb91": 1798012399.1514301,
+  "b2e23e4e46133acb": 1798015293.7162,
+  "411530622fd83c55": 1798015296.2060902
  },
  "posts": [
   {
@@ -3115,6 +3116,13 @@
    "title": "Akasa Air IPO news: Jhunjhunwala family-backed airline eyes fleet expansion before Dalal Street listing; check timeline",
    "headline": "Akasa Air in talks to buy over 200 Boeing jets",
    "file": "20261223-132324-76899f.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798015298.4405727,
+   "title": "Indian Oil dividend 2026: Good news for IOC shareholders! PSU stock declares  ₹3/share payout | Check record date",
+   "headline": "Indian Oil declares interim dividend of ₹3 per share",
+   "file": "20261223-141137-411530.jpg",
    "status": "dry-run"
   }
  ]
