@@ -1,11 +1,5 @@
 {
  "seen": {
-  "d3cfbfd42722a1eb": 1797416180.948945,
-  "3fb13e86dac8784e": 1797416180.9900334,
-  "0d58c3fed1ec7d01": 1797416181.1650414,
-  "4c6ed526335c5572": 1797416183.4261343,
-  "87264bbe77eec7e5": 1797416186.8691554,
-  "7878ef770b11970f": 1797416188.0687506,
   "f18ee1e962ca8fb2": 1797419540.2213688,
   "820d92f962c3d108": 1797419540.3866808,
   "1511f1a7a443130e": 1797419540.458907,
@@ -780,7 +774,13 @@
   "6a1c7fda275a031a": 1798018656.8184729,
   "154d072478717a8a": 1798018660.306733,
   "75e4007a9b776b4c": 1798018661.2662735,
-  "5b0bbc4752c47163": 1798018662.0012422
+  "5b0bbc4752c47163": 1798018662.0012422,
+  "fcccb6fa94fc9179": 1798022148.6176906,
+  "4d4ed1609441b41f": 1798022148.9161637,
+  "9f767221a72f37c2": 1798022149.1288693,
+  "4556a25340550d18": 1798022153.5132725,
+  "1d141ff95abafa50": 1798022155.5366983,
+  "c84fae287f6b5403": 1798022156.8414345
  },
  "posts": [
   {
@@ -3126,6 +3126,13 @@
    "title": "Small-cap stock AGI Infra hits 20% lower circuit today, crashes 40% in two days | What's behind the plunge? Explained",
    "headline": "AGI Infra shares crash 40 percent in two days following ED searches",
    "file": "20261223-150746-5b0bbc.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798022158.093861,
+   "title": "Bank of Maharashtra shares: Up 50% in 2026! Stock rises 5% after long-term consolidation; do you own?",
+   "headline": "Bank of Maharashtra shares jump 5% after recovering from recent correction",
+   "file": "20261223-160557-c84fae.jpg",
    "status": "dry-run"
   }
  ]
