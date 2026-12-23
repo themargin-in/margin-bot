@@ -1,10 +1,5 @@
 {
  "seen": {
-  "a0b9a0a7a360b723": 1797388225.866395,
-  "d782d880f1891229": 1797388225.991214,
-  "d5d6e18247d0746c": 1797388226.3381255,
-  "c9c8387da84e618c": 1797388227.5167234,
-  "fe30d97adebaad25": 1797388228.1193116,
   "2b2833a5a64baa76": 1797391718.9554975,
   "f1350037480a811b": 1797391719.3004112,
   "84c366e3af8baa32": 1797391719.6794217,
@@ -802,7 +797,12 @@
   "6f75dfe20b3c698e": 1797989910.2847793,
   "32c9f69c14d3faa9": 1797989911.39514,
   "229d22684d9259b3": 1797989912.7160969,
-  "99e965a7c2911f26": 1797989914.2497418
+  "99e965a7c2911f26": 1797989914.2497418,
+  "80eeb208f6a3e368": 1797993420.4629521,
+  "f92ea0ab49d9b360": 1797993420.658556,
+  "6e6f80b0ada093cc": 1797993420.7000568,
+  "09306ddb58ad816f": 1797993420.9540389,
+  "eeb672752ab94bb2": 1797993422.9370089
  },
  "posts": [
   {
@@ -3092,6 +3092,13 @@
    "title": "Markets fall for second day as crude oil tops USD 90",
    "headline": "Indian stock markets decline for consecutive sessions amid rising crude prices",
    "file": "20261223-070835-99e965.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1797993426.5313869,
+   "title": "Indian shares seen opening flat; oil surge dents sentiment",
+   "headline": "Indian markets face flat opening as crude oil surge dampens sentiment",
+   "file": "20261223-080706-eeb672.jpg",
    "status": "dry-run"
   }
  ]
