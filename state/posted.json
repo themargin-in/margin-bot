@@ -1,10 +1,5 @@
 {
  "seen": {
-  "e8c597a6592c094a": 1797397573.3428884,
-  "49e2efeebc81d075": 1797397573.5807073,
-  "8bcf9e65e6f7857c": 1797397573.9001453,
-  "24375fa44c38ec35": 1797397574.80598,
-  "7dd7e50f71fe849a": 1797397577.336237,
   "010b20192d3263bd": 1797400838.6418967,
   "8c722bd3067f9df7": 1797400838.7052002,
   "7d2501d9763552b5": 1797400838.8067396,
@@ -797,7 +792,8 @@
   "26f1ec5b5b62e279": 1797996993.3766422,
   "b7e728e10f99f698": 1797996994.3369122,
   "dd8726840c77e7d8": 1798000742.3771086,
-  "3a4e262c9abda78a": 1798000745.005113
+  "3a4e262c9abda78a": 1798000745.005113,
+  "0ff19c5bbb6c25f9": 1798004214.1356175
  },
  "posts": [
   {
@@ -3108,6 +3104,13 @@
    "title": "Vedanta Aluminium  ₹3,400 cr buyback: Anil Agarwal-led firm's shares fall 3% from day's high; offer price, record date",
    "headline": "Vedanta Aluminium announces ₹3,400 crore share buyback at ₹425 per share",
    "file": "20261223-100906-3a4e26.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798004215.5586238,
+   "title": "Multibagger stock Capri Global snaps two-day losing streak, jumps 9% despite tepid market | Buy, sell or hold?",
+   "headline": "Capri Global shares jump 9 percent after completing qualified institutional placement",
+   "file": "20261223-110655-0ff19c.jpg",
    "status": "dry-run"
   }
  ]
