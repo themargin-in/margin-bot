@@ -1,10 +1,5 @@
 {
  "seen": {
-  "f4e083db9cceaa8e": 1797433843.6401703,
-  "8a215395868bcfab": 1797433844.5966208,
-  "a59566c6d22758fe": 1797433846.4816935,
-  "c0c90bba78e37c12": 1797433847.5176227,
-  "e08f1b9505b93f46": 1797433853.6137488,
   "b8ac48f0e99a8159": 1797436892.4778347,
   "9637acb0c67d6ea5": 1797436895.3763874,
   "8b2a4f65867a0853": 1797436898.3238413,
@@ -780,7 +775,14 @@
   "e316d9e17a092e0b": 1798032572.3102217,
   "86760be8e0f10fce": 1798035718.133554,
   "643224269cc3bbec": 1798035721.7633767,
-  "68e669d95ab43bc0": 1798035722.9772646
+  "68e669d95ab43bc0": 1798035722.9772646,
+  "e1504b2047cc6fe9": 1798038867.0636454,
+  "19b5f1698e34a087": 1798038867.1174283,
+  "6adfe5abe84ec55a": 1798038870.3403409,
+  "d4060b1f48dea48d": 1798038873.5598462,
+  "b31f1b74592684a7": 1798038874.414676,
+  "b8892775ef47868c": 1798038875.392049,
+  "54894159f41cb7a0": 1798038876.1983092
  },
  "posts": [
   {
@@ -3161,6 +3163,13 @@
    "title": "Up 70%: AI stock frenzy puts Asia neck and neck with Americas for Wall Street’s hedge-fund riches",
    "headline": "Asian AI stock boom drives Wall Street hedge fund revenues higher",
    "file": "20261223-195209-68e669.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798038878.9627259,
+   "title": "Cabs seized, refunds stuck: EV startup Shoffr reportedly halts Bengaluru, Delhi rides amid fund crunch",
+   "headline": "Electric cab startup Shoffr halts operations amid funding crunch",
+   "file": "20261223-204438-548941.jpg",
    "status": "dry-run"
   }
  ]
