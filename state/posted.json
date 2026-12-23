@@ -1,8 +1,5 @@
 {
  "seen": {
-  "d621d13d27d61a0e": 1797394180.9417005,
-  "afbc32f9273f7678": 1797394183.393759,
-  "64c18511c217e77c": 1797394184.508693,
   "e8c597a6592c094a": 1797397573.3428884,
   "49e2efeebc81d075": 1797397573.5807073,
   "8bcf9e65e6f7857c": 1797397573.9001453,
@@ -798,7 +795,9 @@
   "e3b49f9982b82ff0": 1797996990.5398073,
   "f193035ac680b2e3": 1797996992.6538978,
   "26f1ec5b5b62e279": 1797996993.3766422,
-  "b7e728e10f99f698": 1797996994.3369122
+  "b7e728e10f99f698": 1797996994.3369122,
+  "dd8726840c77e7d8": 1798000742.3771086,
+  "3a4e262c9abda78a": 1798000745.005113
  },
  "posts": [
   {
@@ -3102,6 +3101,13 @@
    "title": "Banks see worst cash crunch since 2010; RBI steps in with Rs 5.5 lakh crore",
    "headline": "RBI injects liquidity as banking sector faces severe cash crunch",
    "file": "20261223-090635-b7e728.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798000746.5870783,
+   "title": "Vedanta Aluminium  ₹3,400 cr buyback: Anil Agarwal-led firm's shares fall 3% from day's high; offer price, record date",
+   "headline": "Vedanta Aluminium announces ₹3,400 crore share buyback at ₹425 per share",
+   "file": "20261223-100906-3a4e26.jpg",
    "status": "dry-run"
   }
  ]
