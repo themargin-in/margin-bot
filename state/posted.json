@@ -1,12 +1,5 @@
 {
  "seen": {
-  "010b20192d3263bd": 1797400838.6418967,
-  "8c722bd3067f9df7": 1797400838.7052002,
-  "7d2501d9763552b5": 1797400838.8067396,
-  "f7701f1664589573": 1797400839.3764818,
-  "800da65b9f20f1e1": 1797400839.4155376,
-  "00edd93e09198603": 1797400839.8499284,
-  "8a19a91dc01f262d": 1797400842.5669897,
   "f4e2f5672272dfdf": 1797406155.5078838,
   "fb8ed0aca52da8cc": 1797406155.9253814,
   "d676b10982ccd907": 1797406156.2310262,
@@ -793,7 +786,8 @@
   "b7e728e10f99f698": 1797996994.3369122,
   "dd8726840c77e7d8": 1798000742.3771086,
   "3a4e262c9abda78a": 1798000745.005113,
-  "0ff19c5bbb6c25f9": 1798004214.1356175
+  "0ff19c5bbb6c25f9": 1798004214.1356175,
+  "21b30aac0ee6a7a5": 1798007937.8298748
  },
  "posts": [
   {
@@ -3111,6 +3105,13 @@
    "title": "Multibagger stock Capri Global snaps two-day losing streak, jumps 9% despite tepid market | Buy, sell or hold?",
    "headline": "Capri Global shares jump 9 percent after completing qualified institutional placement",
    "file": "20261223-110655-0ff19c.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798007939.205138,
+   "title": "Penny stock under  ₹10: Why are Motisons Jewellers shares hitting back-to-back lower circuit? Stock down 46% in 6 days",
+   "headline": "Motisons Jewellers shares hit back-to-back lower circuits",
+   "file": "20261223-120858-21b30a.jpg",
    "status": "dry-run"
   }
  ]
