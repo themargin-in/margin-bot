@@ -1,6 +1,5 @@
 {
  "seen": {
-  "e58cd796b12ac523": 1797443772.2663426,
   "10e75ffe59000212": 1797445616.7321897,
   "4fa33d32663c2c49": 1797445617.425726,
   "487a194bc9afa9c3": 1797448241.730192,
@@ -775,7 +774,10 @@
   "79666a770879d6bb": 1798042331.7965124,
   "864d2b6e43002c03": 1798042334.3944273,
   "66fd974f598d1fe2": 1798046007.7619147,
-  "54368b740b9fd742": 1798046016.8149474
+  "54368b740b9fd742": 1798046016.8149474,
+  "b3cbf9b63f54605c": 1798048933.8352256,
+  "01b7b45760eb9123": 1798048938.9324899,
+  "a530a6e66cba1841": 1798048939.8830738
  },
  "posts": [
   {
@@ -3177,6 +3179,13 @@
    "title": "Delhi HC allows SpiceJet lessor to inspect leased aircraft assets",
    "headline": "Delhi High Court allows Sky High Leasing to inspect SpiceJet assets",
    "file": "20261223-224348-54368b.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798048945.726655,
+   "title": "Silver prices crash 37.6% in 2026: Should investors hold, exit or buy the dip?",
+   "headline": "Silver prices drop sharply by 37.6 percent following tariff-related corrections",
+   "file": "20261223-233225-a530a6.jpg",
    "status": "dry-run"
   }
  ]
