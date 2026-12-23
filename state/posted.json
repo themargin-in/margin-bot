@@ -1,8 +1,5 @@
 {
  "seen": {
-  "10e75ffe59000212": 1797445616.7321897,
-  "4fa33d32663c2c49": 1797445617.425726,
-  "487a194bc9afa9c3": 1797448241.730192,
   "ba988e9a53123067": 1797473484.7869363,
   "bbe6f8546ad41c7b": 1797473484.9298427,
   "30685853d34593bf": 1797473485.2021172,
@@ -777,7 +774,12 @@
   "54368b740b9fd742": 1798046016.8149474,
   "b3cbf9b63f54605c": 1798048933.8352256,
   "01b7b45760eb9123": 1798048938.9324899,
-  "a530a6e66cba1841": 1798048939.8830738
+  "a530a6e66cba1841": 1798048939.8830738,
+  "978dc3c41cc83bbf": 1798053719.6101918,
+  "ff15eac53ec92db2": 1798053721.711391,
+  "52d0f6248408b160": 1798053722.7488985,
+  "5d1313c98c24a866": 1798053729.1917846,
+  "538b836cc61ad88e": 1798053730.8172503
  },
  "posts": [
   {
@@ -3186,6 +3188,13 @@
    "title": "Silver prices crash 37.6% in 2026: Should investors hold, exit or buy the dip?",
    "headline": "Silver prices drop sharply by 37.6 percent following tariff-related corrections",
    "file": "20261223-233225-a530a6.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798053732.7341206,
+   "title": "Stock mkts rebound as crude prices ease",
+   "headline": "Indian stock markets rebound as global crude oil prices ease",
+   "file": "20261224-005212-538b83.jpg",
    "status": "dry-run"
   }
  ]
