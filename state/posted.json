@@ -1,10 +1,5 @@
 {
  "seen": {
-  "9f06127b9e36e2cf": 1797523550.8478503,
-  "ff317009ce751d97": 1797523558.4471622,
-  "f95413161ddcf359": 1797523559.761012,
-  "ecf32284d519dea1": 1797523566.19765,
-  "29b4fc7c3d84a28a": 1797523567.2273924,
   "e7a6b4b26c9a3bd5": 1797527126.6455257,
   "12311825be2f1e6e": 1797527127.5413687,
   "ae960eb3f7ae6678": 1797527134.4640334,
@@ -752,7 +747,10 @@
   "33ba1260c3d44c37": 1798126459.523665,
   "32ade44a34358930": 1798126460.3001108,
   "a480a09ab83af287": 1798126461.0512865,
-  "6892c6ed0027a518": 1798126465.8310518
+  "6892c6ed0027a518": 1798126465.8310518,
+  "e7f193b986698dda": 1798129942.6851563,
+  "5c541500dcd6e2ba": 1798129950.6926491,
+  "6e5d216c4b121e1e": 1798129951.9004347
  },
  "posts": [
   {
@@ -3273,6 +3271,13 @@
    "title": "Did BYD’s Ti7 copy the Land Rover Defender? Dutch court dismisses JLR lawsuit — what is the case?",
    "headline": "Dutch court dismisses Jaguar Land Rover lawsuit against BYD",
    "file": "20261224-210426-6892c6.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798129955.3096557,
+   "title": "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies",
+   "headline": "India physical AI market projected to reach $8.8 billion by 2030",
+   "file": "20261224-220234-6e5d21.jpg",
    "status": "dry-run"
   }
  ]
