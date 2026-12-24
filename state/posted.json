@@ -1,7 +1,5 @@
 {
  "seen": {
-  "509f47848135cea4": 1797476791.470242,
-  "26df79e432137971": 1797476792.9131806,
   "7fafa2d4259b3f1b": 1797480303.0593688,
   "bfe4f9c151669149": 1797480303.1225262,
   "730eed818dc223ca": 1797480305.2193422,
@@ -775,7 +773,12 @@
   "2877a1f991b3b875": 1798079846.3020158,
   "ecdb84b0d2183aba": 1798079847.383623,
   "96f69aba93cab323": 1798079848.3508632,
-  "47325a223a249093": 1798079849.3748872
+  "47325a223a249093": 1798079849.3748872,
+  "28a8f82521849abb": 1798083455.606559,
+  "3a66d5f25648203b": 1798083455.6499617,
+  "6386b40591dc2c41": 1798083455.790388,
+  "fc39a2b84e5758bd": 1798083458.6107516,
+  "2a8a2b602b3194bc": 1798083459.6621215
  },
  "posts": [
   {
@@ -3205,6 +3208,13 @@
    "title": "India Startup News: ElectricPe Expands, Hocco Raises ₹460 Crore, Karnataka Gets Robotics Lab",
    "headline": "Ice cream brand Hocco secures fresh capital",
    "file": "20261224-080731-47325a.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798083461.5584798,
+   "title": "Carlsberg India set for debut as liquor makers prepare to tap IPO market",
+   "headline": "Carlsberg India prepares for stock market debut",
+   "file": "20261224-090741-2a8a2b.jpg",
    "status": "dry-run"
   }
  ]
