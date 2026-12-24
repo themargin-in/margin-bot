@@ -1,11 +1,5 @@
 {
  "seen": {
-  "865079b9388891fc": 1797487332.6261635,
-  "9f2ee2da3ff08020": 1797487332.7944994,
-  "1a764b265fbed4be": 1797487333.0371172,
-  "376b48371f9efe6d": 1797487333.1804838,
-  "85cf768c1f287dd2": 1797487333.265904,
-  "237f2308f6ec02ac": 1797487334.3095474,
   "f83dd9f1f6057284": 1797492601.7954986,
   "d02c7aa25fa4fa2c": 1797492601.855175,
   "ea9c7870557776de": 1797492601.9412222,
@@ -786,7 +780,14 @@
   "0ca138b7be1a9ff7": 1798090708.8627431,
   "e2367478f4a2f3cd": 1798090710.2069263,
   "267c128db8c8d7f8": 1798090711.055866,
-  "b24bb922c3898b17": 1798090711.9428658
+  "b24bb922c3898b17": 1798090711.9428658,
+  "ff91e1e337c17bea": 1798094366.4135056,
+  "ae7d23692ea00418": 1798094366.667129,
+  "d2f7cde105b35cd4": 1798094367.1068006,
+  "2eb6703ebcf1043e": 1798094367.8608932,
+  "b2f30d57da9d67ce": 1798094368.6490192,
+  "25ba859bc3a701cd": 1798094371.1166115,
+  "641b36deb355d668": 1798094372.2297828
  },
  "posts": [
   {
@@ -3237,6 +3238,13 @@
    "title": "RBI rejects 182 and 364-day Treasury bill bids amid liquidity deficit",
    "headline": "RBI rejects Treasury bill bids amid ongoing banking liquidity deficit",
    "file": "20261224-110836-b24bb9.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798094376.216311,
+   "title": "Mid Day Bell: Nifty Slips 0.82% as IT, Telecom Drag; Metal Holds Firm",
+   "headline": "Nifty falls as IT and telecom sectors pull indices lower",
+   "file": "20261224-120935-641b36.jpg",
    "status": "dry-run"
   }
  ]
