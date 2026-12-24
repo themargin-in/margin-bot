@@ -1,8 +1,5 @@
 {
  "seen": {
-  "e7a6b4b26c9a3bd5": 1797527126.6455257,
-  "12311825be2f1e6e": 1797527127.5413687,
-  "ae960eb3f7ae6678": 1797527134.4640334,
   "7582b29cd163e506": 1797530221.378912,
   "a64eccf5c5dfdcb2": 1797530221.674797,
   "c9db0b885359314b": 1797530227.5279398,
@@ -750,7 +747,10 @@
   "6892c6ed0027a518": 1798126465.8310518,
   "e7f193b986698dda": 1798129942.6851563,
   "5c541500dcd6e2ba": 1798129950.6926491,
-  "6e5d216c4b121e1e": 1798129951.9004347
+  "6e5d216c4b121e1e": 1798129951.9004347,
+  "7e48fdfd4f5322a6": 1798133312.3436275,
+  "5bd909dba3c22907": 1798133315.9142199,
+  "126e7390c282ab37": 1798133322.385979
  },
  "posts": [
   {
@@ -3278,6 +3278,13 @@
    "title": "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies",
    "headline": "India physical AI market projected to reach $8.8 billion by 2030",
    "file": "20261224-220234-6e5d21.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798133327.3763406,
+   "title": "Oracle layoffs: What co-CEO Mike Sicilia said about AI, retraining and hiring as reports of 40,000+ job cuts go viral",
+   "headline": "Oracle cuts 21000 jobs as AI and restructuring reshape workforce",
+   "file": "20261224-225846-126e73.jpg",
    "status": "dry-run"
   }
  ]
