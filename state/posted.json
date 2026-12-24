@@ -1,13 +1,5 @@
 {
  "seen": {
-  "420b7e43465aa9b1": 1797508782.605816,
-  "70e441159d04872b": 1797508783.9874997,
-  "c98576ab1ff73fee": 1797508784.2360904,
-  "6c4aeb3d513dfebf": 1797508785.2322893,
-  "56380d55febf5711": 1797508786.1008914,
-  "ff7d12d3f0be3020": 1797508788.498677,
-  "0cc3d76fda9506d6": 1797508790.2372782,
-  "c61c1640154d409f": 1797508790.9855247,
   "b0b6dd6c91ce997e": 1797511164.8341732,
   "65427f61841bd334": 1797511169.0271997,
   "7691b5b54e8db7cb": 1797515136.1383677,
@@ -770,7 +762,11 @@
   "161d743ea97aa113": 1798111944.0868227,
   "6f3210758adbcbd5": 1798111946.25506,
   "d6304b523f33aa9a": 1798111947.0411406,
-  "c4afc47546592621": 1798111953.8099427
+  "c4afc47546592621": 1798111953.8099427,
+  "4ff97c158d1ba00f": 1798115600.3260252,
+  "bafe3bee733c723e": 1798115600.7931914,
+  "6ddec1772de54e49": 1798115601.2967107,
+  "dea270deb3919a38": 1798115608.9101758
  },
  "posts": [
   {
@@ -3263,6 +3259,13 @@
    "title": "Gold financier stocks under pressure: Muthoot Finance, Manappuram, IIFL fall up to 35% in 2026; buy or sell?",
    "headline": "Gold financier shares fall up to 35 percent amid drop in bullion prices",
    "file": "20261224-170234-c4afc4.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798115610.7719762,
+   "title": "Beating all odds! Nifty Pharma rallies over 38% in 2026, emerges as top sectoral performer: Will the gains hold in 2027?",
+   "headline": "Nifty Pharma emerges as top sectoral performer in 2026",
+   "file": "20261224-180330-dea270.jpg",
    "status": "dry-run"
   }
  ]
