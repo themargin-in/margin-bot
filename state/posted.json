@@ -1,17 +1,5 @@
 {
  "seen": {
-  "2e87bf1e79066466": 1797502226.6595929,
-  "04f6a9da1ddb8a44": 1797502227.4153771,
-  "683057577ea62ba2": 1797502229.134063,
-  "a6aab1201ad8bb2e": 1797502229.5894322,
-  "5a353a66718cac01": 1797502230.492615,
-  "6d55d9c93e16a0dd": 1797502233.0951703,
-  "d26e25852fdb2c71": 1797502234.8791943,
-  "153239aaf1e581f6": 1797502235.5486124,
-  "c428089e3720f1db": 1797502242.879147,
-  "e962643055f330dd": 1797502244.0873857,
-  "724746cd23f810f3": 1797502245.0861733,
-  "8f15b7fb26d166b7": 1797502245.9474764,
   "47c4a9e45031f044": 1797505432.1705518,
   "a5f27a7a6c5bafb0": 1797505432.3436778,
   "90c3ee810053699a": 1797505432.7702644,
@@ -778,7 +766,14 @@
   "7597c36f33ab62ee": 1798105135.5931497,
   "cbf7b445990145ff": 1798105136.3139327,
   "8626101f8ada8699": 1798105137.20246,
-  "ee5a599b086aacc9": 1798105138.2398424
+  "ee5a599b086aacc9": 1798105138.2398424,
+  "373c34864583c259": 1798108802.8489497,
+  "bda7cefeebea3637": 1798108803.180734,
+  "c5ea7fa7a4b3bf7a": 1798108804.7160454,
+  "ee441c4ca6726508": 1798108805.184999,
+  "dd9023d3cb8d8c2f": 1798108805.6115687,
+  "c2211b8c18a5ef0e": 1798108807.9453404,
+  "c99f5a1ce66c1ec5": 1798108809.7038968
  },
  "posts": [
   {
@@ -3257,6 +3252,13 @@
    "title": "Stock market holiday: BSE, NSE closed tomorrow for Christmas | Check official trade holiday calendar",
    "headline": "Indian stock exchanges shut for Christmas and final trading holiday",
    "file": "20261224-150859-ee5a59.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798108821.4931896,
+   "title": "No Santa rally on D-Street; Sensex, Nifty end nearly 1% lower ahead of Christmas",
+   "headline": "Sensex and Nifty decline nearly one percent before Christmas",
+   "file": "20261224-161021-c99f5a.jpg",
    "status": "dry-run"
   }
  ]
