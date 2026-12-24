@@ -1,15 +1,5 @@
 {
  "seen": {
-  "47c4a9e45031f044": 1797505432.1705518,
-  "a5f27a7a6c5bafb0": 1797505432.3436778,
-  "90c3ee810053699a": 1797505432.7702644,
-  "a39c64eb4d069e7d": 1797505433.586515,
-  "b52ff61a1b72ce35": 1797505434.1659803,
-  "e3fe9558e839db4b": 1797505436.4382145,
-  "877ff7126752aef3": 1797505436.6947901,
-  "9966224d8f0f72d2": 1797505440.6247728,
-  "ef60b2fe353ca679": 1797505443.5174217,
-  "d7f739dc6b92a906": 1797505444.43883,
   "420b7e43465aa9b1": 1797508782.605816,
   "70e441159d04872b": 1797508783.9874997,
   "c98576ab1ff73fee": 1797508784.2360904,
@@ -773,7 +763,14 @@
   "ee441c4ca6726508": 1798108805.184999,
   "dd9023d3cb8d8c2f": 1798108805.6115687,
   "c2211b8c18a5ef0e": 1798108807.9453404,
-  "c99f5a1ce66c1ec5": 1798108809.7038968
+  "c99f5a1ce66c1ec5": 1798108809.7038968,
+  "484f79f40e4ccba8": 1798111939.2561429,
+  "6f14c009a8db030e": 1798111939.4241736,
+  "8cd4f457d62b6f0a": 1798111939.4925911,
+  "161d743ea97aa113": 1798111944.0868227,
+  "6f3210758adbcbd5": 1798111946.25506,
+  "d6304b523f33aa9a": 1798111947.0411406,
+  "c4afc47546592621": 1798111953.8099427
  },
  "posts": [
   {
@@ -3259,6 +3256,13 @@
    "title": "No Santa rally on D-Street; Sensex, Nifty end nearly 1% lower ahead of Christmas",
    "headline": "Sensex and Nifty decline nearly one percent before Christmas",
    "file": "20261224-161021-c99f5a.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798111955.2842808,
+   "title": "Gold financier stocks under pressure: Muthoot Finance, Manappuram, IIFL fall up to 35% in 2026; buy or sell?",
+   "headline": "Gold financier shares fall up to 35 percent amid drop in bullion prices",
+   "file": "20261224-170234-c4afc4.jpg",
    "status": "dry-run"
   }
  ]
