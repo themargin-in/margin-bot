@@ -1,6 +1,5 @@
 {
  "seen": {
-  "cb322f15012b4243": 1797484190.6938248,
   "865079b9388891fc": 1797487332.6261635,
   "9f2ee2da3ff08020": 1797487332.7944994,
   "1a764b265fbed4be": 1797487333.0371172,
@@ -781,7 +780,13 @@
   "df1500f0d4d8a7c1": 1798087169.5332668,
   "5798690b18f5fb4e": 1798087170.64305,
   "b5c1e00362066e03": 1798087171.5045943,
-  "e7fcef49c6e0335f": 1798087172.6365921
+  "e7fcef49c6e0335f": 1798087172.6365921,
+  "cd4f022523403c16": 1798090708.3220396,
+  "25cac28510998cb4": 1798090708.551527,
+  "0ca138b7be1a9ff7": 1798090708.8627431,
+  "e2367478f4a2f3cd": 1798090710.2069263,
+  "267c128db8c8d7f8": 1798090711.055866,
+  "b24bb922c3898b17": 1798090711.9428658
  },
  "posts": [
   {
@@ -3225,6 +3230,13 @@
    "title": "GIFT Nifty today, 24 December: Nifty, Sensex set for lower open",
    "headline": "Indian stock markets poised for lower opening",
    "file": "20261224-100933-e7fcef.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798090716.383889,
+   "title": "RBI rejects 182 and 364-day Treasury bill bids amid liquidity deficit",
+   "headline": "RBI rejects Treasury bill bids amid ongoing banking liquidity deficit",
+   "file": "20261224-110836-b24bb9.jpg",
    "status": "dry-run"
   }
  ]
