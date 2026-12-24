@@ -1,8 +1,5 @@
 {
  "seen": {
-  "7582b29cd163e506": 1797530221.378912,
-  "a64eccf5c5dfdcb2": 1797530221.674797,
-  "c9db0b885359314b": 1797530227.5279398,
   "5b657ddfd51ab654": 1797532035.2525263,
   "94fb30c5417f9338": 1797534848.9336655,
   "f193e4316631fc55": 1797534849.1556542,
@@ -750,7 +747,14 @@
   "6e5d216c4b121e1e": 1798129951.9004347,
   "7e48fdfd4f5322a6": 1798133312.3436275,
   "5bd909dba3c22907": 1798133315.9142199,
-  "126e7390c282ab37": 1798133322.385979
+  "126e7390c282ab37": 1798133322.385979,
+  "e3cabe42455931b4": 1798135498.5319898,
+  "08359443ca6093a0": 1798135498.916116,
+  "f1f3a61e75464cd2": 1798135499.0849342,
+  "4024d1b9442eb58c": 1798135499.5345116,
+  "b2376489fa4b09af": 1798135505.6445796,
+  "201a3a060c581763": 1798135508.4278977,
+  "37e9f6bb106a0ffd": 1798135509.3298743
  },
  "posts": [
   {
@@ -3285,6 +3289,13 @@
    "title": "Oracle layoffs: What co-CEO Mike Sicilia said about AI, retraining and hiring as reports of 40,000+ job cuts go viral",
    "headline": "Oracle cuts 21000 jobs as AI and restructuring reshape workforce",
    "file": "20261224-225846-126e73.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798135510.72548,
+   "title": "IPO listings in 2026: India account for 25% of global market debut - What is fuelling the country’s public issue boom?",
+   "headline": "India accounts for 25% of global IPO market debut in 2026",
+   "file": "20261224-233510-37e9f6.jpg",
    "status": "dry-run"
   }
  ]
