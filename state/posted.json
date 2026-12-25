@@ -1,12 +1,5 @@
 {
  "seen": {
-  "665325fb65eaf05f": 1797592125.4039695,
-  "01dafa92077cb99a": 1797592117.1394022,
-  "c4b895de0f191507": 1797592117.2495496,
-  "8b5ab05e926f1985": 1797592117.2674496,
-  "eaaaf674f83140c7": 1797592118.0419292,
-  "06d3737b79c94d74": 1797592118.2897377,
-  "a144dc859a41ca34": 1797592118.4372237,
   "c2d4b1655acf60ae": 1797595219.000892,
   "f5826c863b9e4e47": 1797595219.106909,
   "53cf0327600b4ca1": 1797595219.2991257,
@@ -744,7 +737,10 @@
   "a38a4afce924a1f5": 1798194676.866876,
   "94cf6fa218ee7017": 1798194676.8960254,
   "a6b660af57ded519": 1798194678.1502264,
-  "fee37e3b4331d3bc": 1798194679.9131656
+  "fee37e3b4331d3bc": 1798194679.9131656,
+  "d4d2d2c131135b77": 1798198073.13745,
+  "05213514a0627b7b": 1798198073.5695376,
+  "24c25b29d3179c1c": 1798198075.2902381
  },
  "posts": [
   {
@@ -3363,6 +3359,13 @@
    "title": "RBI turns net seller of dollars in October, sells USD 23.84 billion",
    "headline": "RBI turns net seller of dollars with massive October sell-off",
    "file": "20261225-160121-fee37e.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798198076.7673283,
+   "title": "Aditya Birla Group completes Sprng Energy acquisition from Shell: Inside the  ₹17,200 cr deal; what did leadership say?",
+   "headline": "Aditya Birla Group completes acquisition of Sprng Energy from Shell",
+   "file": "20261225-165756-24c25b.jpg",
    "status": "dry-run"
   }
  ]
