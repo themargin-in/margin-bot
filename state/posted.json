@@ -1,9 +1,5 @@
 {
  "seen": {
-  "39c7efbd03b9465a": 1797597701.7840714,
-  "b2af9a37d6a4ccf0": 1797597702.3246639,
-  "e3d1d1a1eee39344": 1797597702.7018094,
-  "02129484733a94b9": 1797597707.5936952,
   "e9317012ae27d150": 1797601308.7215078,
   "ee1d63b77efbaeca": 1797601309.0629892,
   "71ab6574b1e87230": 1797601310.8021111,
@@ -730,7 +726,11 @@
   "be0d374a9914e674": 1798200033.6401808,
   "76a1d6ded0575cab": 1798200033.9818046,
   "9cc8cc428625386a": 1798200034.6304915,
-  "31dff9c62d4be02b": 1798200038.0486183
+  "31dff9c62d4be02b": 1798200038.0486183,
+  "489552bb799878a8": 1798204866.7781737,
+  "910590557f421efd": 1798204867.9046881,
+  "3ffe850157de5751": 1798204868.470544,
+  "edf9f731a921765c": 1798204870.2831244
  },
  "posts": [
   {
@@ -3363,6 +3363,13 @@
    "title": "AI disruption dents Shiv Nadar, Azim Premji, Narayana Murthy’s fortunes; Nandan Nilekani off Forbes India Rich List",
    "headline": "AI disruption and falling stocks hit fortunes of India tech billionaires",
    "file": "20261225-173038-31dff9.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798204871.9312406,
+   "title": "Why Nvidia’s $70 billion AI spending spree could slow in 2027 after S&P downgrade, chip probe",
+   "headline": "Nvidia faces potential slowdown in AI spending after heavy 2026 investments",
+   "file": "20261225-185111-edf9f7.jpg",
    "status": "dry-run"
   }
  ]
