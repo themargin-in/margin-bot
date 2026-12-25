@@ -1,11 +1,5 @@
 {
  "seen": {
-  "4f1ac089f82f906f": 1797563362.731512,
-  "2c7647eb9f5d676c": 1797563362.7632089,
-  "14215e59e6bd8d66": 1797563362.9616904,
-  "8a7949e64d4dbc76": 1797563364.4568977,
-  "0b9461ddc7248af7": 1797563364.946555,
-  "a973743e0713dd1a": 1797563365.5129414,
   "88d010543e8e804c": 1797567120.4257967,
   "7f0177fd79522cfa": 1797570565.310021,
   "4992496e3d15216c": 1797570565.8539584,
@@ -760,7 +754,10 @@
   "a1a98b4ad5129d33": 1798162700.712218,
   "6275c84965dda0b8": 1798166252.576652,
   "66da1dc99138aecc": 1798166253.7734635,
-  "051ff582a54fc983": 1798166254.5585334
+  "051ff582a54fc983": 1798166254.5585334,
+  "951fc579c754fc25": 1798169843.9086812,
+  "2be248a4b887c2cd": 1798169845.152252,
+  "71e1aeb06a59417b": 1798169845.4706955
  },
  "posts": [
   {
@@ -3323,6 +3320,13 @@
    "title": "Eighth pay panel is the next consumption trigger: Icra’s Aditi Nayar",
    "headline": "Eighth pay commission could boost consumption and strain government finances",
    "file": "20261225-080735-051ff5.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798169846.989883,
+   "title": "Indices decline for a second week amid profit-booking",
+   "headline": "Indian indices decline for second consecutive week",
+   "file": "20261225-090726-71e1ae.jpg",
    "status": "dry-run"
   }
  ]
