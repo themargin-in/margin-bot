@@ -1,9 +1,5 @@
 {
  "seen": {
-  "10f198a705deae1c": 1797586327.2631967,
-  "95b6b914a5523486": 1797586327.542929,
-  "2f1cf4f1542e2857": 1797586328.540252,
-  "9c220552eabaca51": 1797586331.6416345,
   "f3741dbbc98769b1": 1797589762.157646,
   "f9728e17bea4f360": 1797589762.385861,
   "ccc0a50ffc194b87": 1797589762.6490574,
@@ -753,7 +749,8 @@
   "f68a81a3b1ad7f69": 1798188095.3713822,
   "7d79a0d5987adee0": 1798188096.0032518,
   "bc0c2889d5bed96a": 1798188099.8289535,
-  "6f4eee95fccb9585": 1798188103.7327025
+  "6f4eee95fccb9585": 1798188103.7327025,
+  "c54a3c90ad7bf7c9": 1798191287.2170272
  },
  "posts": [
   {
@@ -3358,6 +3355,13 @@
    "title": "TCS, TPG step up data centre bet with fresh  ₹850 crore investment",
    "headline": "TCS and TPG inject ₹850 crore into data centre venture",
    "file": "20261225-141144-6f4eee.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798191293.6166391,
+   "title": "Indian tax agency summonses Samsung's Southwest Asia CEO and others, sources say",
+   "headline": "Indian tax agency summonses Samsung Southwest Asia CEO and executives",
+   "file": "20261225-150453-c54a3c.jpg",
    "status": "dry-run"
   }
  ]
