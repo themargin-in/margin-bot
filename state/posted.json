@@ -1,15 +1,5 @@
 {
  "seen": {
-  "68e5983825e70e4f": 1797609743.4085286,
-  "41336e88fb8beddb": 1797609743.5654635,
-  "2bd9fa61d129a365": 1797609744.0169272,
-  "0649f75c2ca3687a": 1797609754.223757,
-  "d8dd98b2ef45e9f3": 1797609755.2895942,
-  "ba6e6e0e9c42336d": 1797613120.9881058,
-  "51959d955e39b482": 1797613121.0660324,
-  "56b299b95ec82335": 1797613127.1555858,
-  "1baa81aa475b42b3": 1797613128.1017144,
-  "28a6a4085f5b4410": 1797613129.1667745,
   "d9a12d8392c36942": 1797614846.487859,
   "4699d8ce6a3d4263": 1797614849.8916538,
   "eeada3d472c8bf4b": 1797614853.3883731,
@@ -723,7 +713,9 @@
   "d73b16c38b0a31ac": 1798214431.4750092,
   "b3202788e1b95589": 1798214432.794087,
   "8715e5e6279f1d4a": 1798214432.820889,
-  "fbcd3abac97df90b": 1798214432.8220265
+  "fbcd3abac97df90b": 1798214432.8220265,
+  "4295b8923e7f5278": 1798218122.7011783,
+  "6219276c8fe4174e": 1798218126.7283545
  },
  "posts": [
   {
@@ -3384,6 +3376,13 @@
    "title": "New e-commerce rules from January 1, 2027: Online platforms face tighter checks on misleading ads and discounts",
    "headline": "India enforces stricter e-commerce rules targeting misleading discounts and dark patterns",
    "file": "20261225-213037-fbcd3a.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798218128.0274043,
+   "title": "Why is UAE's ‘Spy Sheikh’ giving up 49% stake in Trump's proposed crypto bank? Here's what changed",
+   "headline": "UAE-backed investors unwind 49% stake in Trump crypto venture",
+   "file": "20261225-223207-621927.jpg",
    "status": "dry-run"
   }
  ]
