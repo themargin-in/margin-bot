@@ -1,11 +1,5 @@
 {
  "seen": {
-  "3481574d19913879": 1797607706.488822,
-  "7063ec3ec6a6fa8e": 1797607706.6477604,
-  "3cc941e0c79bf76b": 1797607706.6999457,
-  "b115201900bf30db": 1797607707.13449,
-  "c20f7c3a28189322": 1797607709.3942688,
-  "199c6d2db534758d": 1797607713.305946,
   "68e5983825e70e4f": 1797609743.4085286,
   "41336e88fb8beddb": 1797609743.5654635,
   "2bd9fa61d129a365": 1797609744.0169272,
@@ -722,7 +716,14 @@
   "9551c1cf05ad105c": 1798207910.9631953,
   "1eac3997a9aefaa5": 1798207915.486626,
   "cc89461ea3a1c9e2": 1798207916.491319,
-  "bcb89832ea75bafb": 1798211065.38182
+  "bcb89832ea75bafb": 1798211065.38182,
+  "89357318407a78ae": 1798214429.4945147,
+  "bd9632750c947073": 1798214431.0097685,
+  "f5c6cd9d4b25e1e6": 1798214431.1114972,
+  "d73b16c38b0a31ac": 1798214431.4750092,
+  "b3202788e1b95589": 1798214432.794087,
+  "8715e5e6279f1d4a": 1798214432.820889,
+  "fbcd3abac97df90b": 1798214432.8220265
  },
  "posts": [
   {
@@ -3376,6 +3377,13 @@
    "title": "Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall on weekends | Check full list",
    "headline": "Indian stock exchanges to have 10 trading holidays in 2027",
    "file": "20261225-203426-bcb898.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798214437.493405,
+   "title": "New e-commerce rules from January 1, 2027: Online platforms face tighter checks on misleading ads and discounts",
+   "headline": "India enforces stricter e-commerce rules targeting misleading discounts and dark patterns",
+   "file": "20261225-213037-fbcd3a.jpg",
    "status": "dry-run"
   }
  ]
