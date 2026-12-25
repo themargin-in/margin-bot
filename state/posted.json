@@ -1,6 +1,5 @@
 {
  "seen": {
-  "88d010543e8e804c": 1797567120.4257967,
   "7f0177fd79522cfa": 1797570565.310021,
   "4992496e3d15216c": 1797570565.8539584,
   "29b8c954a860d39e": 1797570566.901676,
@@ -757,7 +756,9 @@
   "051ff582a54fc983": 1798166254.5585334,
   "951fc579c754fc25": 1798169843.9086812,
   "2be248a4b887c2cd": 1798169845.152252,
-  "71e1aeb06a59417b": 1798169845.4706955
+  "71e1aeb06a59417b": 1798169845.4706955,
+  "413849196219729d": 1798173665.497453,
+  "100c3e56c7e455e4": 1798173666.6360612
  },
  "posts": [
   {
@@ -3327,6 +3328,13 @@
    "title": "Indices decline for a second week amid profit-booking",
    "headline": "Indian indices decline for second consecutive week",
    "file": "20261225-090726-71e1ae.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798173668.6165955,
+   "title": "RBI Allows UPI And Cards For FASTags, Bans Exclusive Deals",
+   "headline": "RBI permits UPI and cards for FASTag top-ups",
+   "file": "20261225-101108-100c3e.jpg",
    "status": "dry-run"
   }
  ]
