@@ -1,14 +1,5 @@
 {
  "seen": {
-  "d9a12d8392c36942": 1797614846.487859,
-  "4699d8ce6a3d4263": 1797614849.8916538,
-  "eeada3d472c8bf4b": 1797614853.3883731,
-  "d31f3443d4479628": 1797614858.959252,
-  "7a35db5eb8d70ddd": 1797616575.6761074,
-  "9d6cb9ec586cd423": 1797616575.6870027,
-  "5bfb32a2bab51fd6": 1797616575.6978204,
-  "69f5628a80330e6e": 1797616577.1877453,
-  "d8bd9ab70b8d3e0d": 1797616582.0990722,
   "66e7cf6cb6b44bb6": 1797618467.0887363,
   "9b812eeace1e17fb": 1797618473.0058897,
   "dc6307d016f99c67": 1797618476.0638363,
@@ -715,7 +706,12 @@
   "8715e5e6279f1d4a": 1798214432.820889,
   "fbcd3abac97df90b": 1798214432.8220265,
   "4295b8923e7f5278": 1798218122.7011783,
-  "6219276c8fe4174e": 1798218126.7283545
+  "6219276c8fe4174e": 1798218126.7283545,
+  "11311f345a10187a": 1798221377.0448477,
+  "a3d7bfef55d231e9": 1798221377.649701,
+  "fb50ab4c0ca2b2a4": 1798221378.003702,
+  "bcecb07f43ae77d1": 1798221378.3306537,
+  "1b4a8262df124be3": 1798221379.260662
  },
  "posts": [
   {
@@ -3383,6 +3379,13 @@
    "title": "Why is UAE's ‘Spy Sheikh’ giving up 49% stake in Trump's proposed crypto bank? Here's what changed",
    "headline": "UAE-backed investors unwind 49% stake in Trump crypto venture",
    "file": "20261225-223207-621927.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798221381.9586446,
+   "title": "Fraud prevention: RBI brings 10 digital payment circulars under one regulatory framework; FASTag, UPI, QR codes covered",
+   "headline": "RBI consolidates digital payment rules for better fraud prevention",
+   "file": "20261225-232621-1b4a82.jpg",
    "status": "dry-run"
   }
  ]
