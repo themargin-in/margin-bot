@@ -1,12 +1,5 @@
 {
  "seen": {
-  "103e670901657ecb": 1797604499.1645436,
-  "6407b13657ad6b7e": 1797604499.1772482,
-  "513bfdefeff5302d": 1797604499.3462348,
-  "a6fc9c1e7d3722d4": 1797604499.673485,
-  "8c9c9b31e807e65f": 1797604500.930772,
-  "d9be641f52858305": 1797604501.7009628,
-  "5303676f39a83c03": 1797604507.2070591,
   "3481574d19913879": 1797607706.488822,
   "7063ec3ec6a6fa8e": 1797607706.6477604,
   "3cc941e0c79bf76b": 1797607706.6999457,
@@ -728,7 +721,8 @@
   "e7a00f57f175dcf8": 1798207910.8410735,
   "9551c1cf05ad105c": 1798207910.9631953,
   "1eac3997a9aefaa5": 1798207915.486626,
-  "cc89461ea3a1c9e2": 1798207916.491319
+  "cc89461ea3a1c9e2": 1798207916.491319,
+  "bcb89832ea75bafb": 1798211065.38182
  },
  "posts": [
   {
@@ -3375,6 +3369,13 @@
    "title": "India's forex reserves reach $700.87 billion for week ending Dec 18: RBI",
    "headline": "India forex reserves cross seven hundred billion dollars",
    "file": "20261225-194157-cc8946.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798211066.880322,
+   "title": "Stock market holidays in 2027: No extra day off for investors as 9 trading holidays fall on weekends | Check full list",
+   "headline": "Indian stock exchanges to have 10 trading holidays in 2027",
+   "file": "20261225-203426-bcb898.jpg",
    "status": "dry-run"
   }
  ]
