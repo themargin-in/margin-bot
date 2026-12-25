@@ -718,7 +718,8 @@
   "ad39654ae52b58a5": 1798223346.8294556,
   "7c8b1492d16e0c1b": 1798223348.0579476,
   "e3a87dd937a6352f": 1798223349.3692577,
-  "0a01945fd3bd8da7": 1798223350.4498446
+  "0a01945fd3bd8da7": 1798223350.4498446,
+  "55b673c6e03d2ba9": 1798226089.740159
  },
  "posts": [
   {
@@ -3400,6 +3401,13 @@
    "title": "10 Investors Account For 39% Of AI-Generated Mentions In India; 55 Get No Mentions: Report",
    "headline": "Ten investors drive 39 percent of artificial intelligence mentions in India",
    "file": "20261225-235911-0a0194.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798226091.2561357,
+   "title": "Shoffr Shuts Delhi, Bengaluru Cab Operations as Karnataka EV Tax and NCLT Fight Squeeze Funding",
+   "headline": "EV cab startup Shoffr shuts operations in Delhi and Bengaluru",
+   "file": "20261226-004450-55b673.jpg",
    "status": "dry-run"
   }
  ]
