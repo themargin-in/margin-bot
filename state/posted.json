@@ -1,13 +1,5 @@
 {
  "seen": {
-  "7f0177fd79522cfa": 1797570565.310021,
-  "4992496e3d15216c": 1797570565.8539584,
-  "29b8c954a860d39e": 1797570566.901676,
-  "f9b9f43bb8e48576": 1797570567.6547556,
-  "4c7a39708c80afcd": 1797570568.5000463,
-  "c4c34b9329d1b4ff": 1797570570.2007282,
-  "d7549192e32596f0": 1797570571.1372957,
-  "0f58e97e46059d30": 1797570572.9470263,
   "77fd988b1a010d4e": 1797573766.2320929,
   "10987e8cca0d7270": 1797573767.3713217,
   "bfe1eea2746c6a88": 1797579257.784223,
@@ -758,7 +750,15 @@
   "2be248a4b887c2cd": 1798169845.152252,
   "71e1aeb06a59417b": 1798169845.4706955,
   "413849196219729d": 1798173665.497453,
-  "100c3e56c7e455e4": 1798173666.6360612
+  "100c3e56c7e455e4": 1798173666.6360612,
+  "f662a8e87321ad80": 1798177234.8096018,
+  "8cc89e5893184563": 1798177235.6114419,
+  "6dd8af1f1051ecc8": 1798177235.7765954,
+  "4f2a7b652053b8f7": 1798177236.010123,
+  "06ce86d2415b82f0": 1798177237.173823,
+  "1bbb7dac32a2635b": 1798177238.078117,
+  "8b09bfbe9ab6a4f9": 1798177239.056091,
+  "e30a617adbe750fb": 1798177243.90516
  },
  "posts": [
   {
@@ -3335,6 +3335,13 @@
    "title": "RBI Allows UPI And Cards For FASTags, Bans Exclusive Deals",
    "headline": "RBI permits UPI and cards for FASTag top-ups",
    "file": "20261225-101108-100c3e.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798177245.4269364,
+   "title": "RVNL vs IRFC vs RailTel vs IRCTC: Which railway PSU delivered better dividend in 2026? Cash payout, yield, other details",
+   "headline": "IRCTC leads railway PSUs in 2026 dividend payouts per share",
+   "file": "20261225-111045-e30a61.jpg",
    "status": "dry-run"
   }
  ]
