@@ -1,8 +1,5 @@
 {
  "seen": {
-  "66e7cf6cb6b44bb6": 1797618467.0887363,
-  "9b812eeace1e17fb": 1797618473.0058897,
-  "dc6307d016f99c67": 1797618476.0638363,
   "262b81c7600fa4a9": 1797621409.2025244,
   "f311ff310fe1e4be": 1797621409.3084607,
   "79aea07e3fb22c7d": 1797621410.7814846,
@@ -711,7 +708,17 @@
   "a3d7bfef55d231e9": 1798221377.649701,
   "fb50ab4c0ca2b2a4": 1798221378.003702,
   "bcecb07f43ae77d1": 1798221378.3306537,
-  "1b4a8262df124be3": 1798221379.260662
+  "1b4a8262df124be3": 1798221379.260662,
+  "90f108358cdbdb08": 1798223341.6156163,
+  "9618e4f1a5d26f76": 1798223342.8085783,
+  "eaf1a645b4ed678f": 1798223344.1864724,
+  "7e01a2e7a2153c4b": 1798223344.3240461,
+  "03b5459a2b49ad57": 1798223344.6474965,
+  "e4ee8fa054b7b7e7": 1798223344.6487906,
+  "ad39654ae52b58a5": 1798223346.8294556,
+  "7c8b1492d16e0c1b": 1798223348.0579476,
+  "e3a87dd937a6352f": 1798223349.3692577,
+  "0a01945fd3bd8da7": 1798223350.4498446
  },
  "posts": [
   {
@@ -3386,6 +3393,13 @@
    "title": "Fraud prevention: RBI brings 10 digital payment circulars under one regulatory framework; FASTag, UPI, QR codes covered",
    "headline": "RBI consolidates digital payment rules for better fraud prevention",
    "file": "20261225-232621-1b4a82.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798223352.3323798,
+   "title": "10 Investors Account For 39% Of AI-Generated Mentions In India; 55 Get No Mentions: Report",
+   "headline": "Ten investors drive 39 percent of artificial intelligence mentions in India",
+   "file": "20261225-235911-0a0194.jpg",
    "status": "dry-run"
   }
  ]
