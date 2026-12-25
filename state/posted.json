@@ -1,19 +1,5 @@
 {
  "seen": {
-  "c2d4b1655acf60ae": 1797595219.000892,
-  "f5826c863b9e4e47": 1797595219.106909,
-  "53cf0327600b4ca1": 1797595219.2991257,
-  "4d124908ef6c9a1a": 1797595219.6559854,
-  "0fabd73f100bf683": 1797595220.0212224,
-  "692e5691ea452230": 1797595220.112519,
-  "663e6564945b3a25": 1797595220.3963566,
-  "642b1e64f3c38965": 1797595220.8061862,
-  "ff2a5c3bf9b7ae74": 1797595220.9113028,
-  "30548f744b89d899": 1797595221.9273038,
-  "6f61d9f47e0f9050": 1797595222.3870423,
-  "e2d73892de9bd1f1": 1797595225.075684,
-  "1106d5a245a33fd0": 1797595226.0383022,
-  "80aff6f637cd2c9f": 1797595229.964208,
   "39c7efbd03b9465a": 1797597701.7840714,
   "b2af9a37d6a4ccf0": 1797597702.3246639,
   "e3d1d1a1eee39344": 1797597702.7018094,
@@ -740,7 +726,11 @@
   "fee37e3b4331d3bc": 1798194679.9131656,
   "d4d2d2c131135b77": 1798198073.13745,
   "05213514a0627b7b": 1798198073.5695376,
-  "24c25b29d3179c1c": 1798198075.2902381
+  "24c25b29d3179c1c": 1798198075.2902381,
+  "be0d374a9914e674": 1798200033.6401808,
+  "76a1d6ded0575cab": 1798200033.9818046,
+  "9cc8cc428625386a": 1798200034.6304915,
+  "31dff9c62d4be02b": 1798200038.0486183
  },
  "posts": [
   {
@@ -3366,6 +3356,13 @@
    "title": "Aditya Birla Group completes Sprng Energy acquisition from Shell: Inside the  ₹17,200 cr deal; what did leadership say?",
    "headline": "Aditya Birla Group completes acquisition of Sprng Energy from Shell",
    "file": "20261225-165756-24c25b.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798200039.3657167,
+   "title": "AI disruption dents Shiv Nadar, Azim Premji, Narayana Murthy’s fortunes; Nandan Nilekani off Forbes India Rich List",
+   "headline": "AI disruption and falling stocks hit fortunes of India tech billionaires",
+   "file": "20261225-173038-31dff9.jpg",
    "status": "dry-run"
   }
  ]
