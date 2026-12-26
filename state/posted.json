@@ -1,8 +1,5 @@
 {
  "seen": {
-  "c664e7d5aa82446e": 1797672609.5616024,
-  "9b8ede891a05af5f": 1797672609.879746,
-  "aeaf3b1f8b8a5462": 1797672611.3462436,
   "74f37b93aca1f0db": 1797674550.2883217,
   "26579bff7677f8d3": 1797677686.3590076,
   "f1b05fea2fe2dbd4": 1797677686.556324,
@@ -716,7 +713,17 @@
   "f232d7cd337ca8d9": 1798275814.2155373,
   "1c593a67a650008d": 1798275815.0290687,
   "5f1cc070662186be": 1798275816.4236982,
-  "795251b4f147f582": 1798275817.4827774
+  "795251b4f147f582": 1798275817.4827774,
+  "992a06bacc6d699d": 1798279123.117658,
+  "77fef69e54eb2c21": 1798279123.253744,
+  "a273c47d8ebe8e2e": 1798279124.7770438,
+  "a4d33a1084e22ce4": 1798279125.0673013,
+  "f4b6631ccb218ffc": 1798279125.6680646,
+  "218696e68a93e22e": 1798279126.8855934,
+  "044525750977a937": 1798279128.2660425,
+  "5d89b932d91dcf82": 1798279129.1973073,
+  "8e4c0e904a9d0a87": 1798279130.1128845,
+  "6d59b16f7df6db76": 1798279131.2736976
  },
  "posts": [
   {
@@ -3468,6 +3475,13 @@
    "title": "Higher Tax Collections Could Help Governments Meet FY27 Fiscal Targets: RBI",
    "headline": "RBI says strong tax revenues can help governments meet fiscal goals",
    "file": "20261226-143343-795251.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798279133.555451,
+   "title": "CRED Gets RBI Nod To Acquire Remaining 74.78% Stake In Newtap Finance",
+   "headline": "CRED secures RBI approval to fully acquire NBFC Newtap Finance",
+   "file": "20261226-152853-6d59b1.jpg",
    "status": "dry-run"
   }
  ]
