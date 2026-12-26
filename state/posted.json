@@ -1,6 +1,5 @@
 {
  "seen": {
-  "74f37b93aca1f0db": 1797674550.2883217,
   "26579bff7677f8d3": 1797677686.3590076,
   "f1b05fea2fe2dbd4": 1797677686.556324,
   "99d7e84be8557e7f": 1797677686.9620044,
@@ -723,7 +722,10 @@
   "044525750977a937": 1798279128.2660425,
   "5d89b932d91dcf82": 1798279129.1973073,
   "8e4c0e904a9d0a87": 1798279130.1128845,
-  "6d59b16f7df6db76": 1798279131.2736976
+  "6d59b16f7df6db76": 1798279131.2736976,
+  "b24b20dd1059e0e4": 1798280688.86421,
+  "cb56fe8891a2b786": 1798280690.971388,
+  "e5ff9316c56e30e8": 1798280692.7799208
  },
  "posts": [
   {
@@ -3482,6 +3484,13 @@
    "title": "CRED Gets RBI Nod To Acquire Remaining 74.78% Stake In Newtap Finance",
    "headline": "CRED secures RBI approval to fully acquire NBFC Newtap Finance",
    "file": "20261226-152853-6d59b1.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798280694.0233717,
+   "title": "Sensex, Nifty post biggest weekly drop in two months on FII selloff, US yields",
+   "headline": "Sensex and Nifty post biggest weekly drop in two months",
+   "file": "20261226-155453-e5ff93.jpg",
    "status": "dry-run"
   }
  ]
