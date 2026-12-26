@@ -1,10 +1,5 @@
 {
  "seen": {
-  "c5e6511d7308d8f0": 1797697229.840128,
-  "4a64404c04432df1": 1797697230.7768114,
-  "4174969279fe31e0": 1797697231.7813323,
-  "376436d1a45556ed": 1797697232.0373497,
-  "6f72c87690aa9cce": 1797697233.411036,
   "bc22fbdb08f1ba62": 1797699488.301471,
   "23802488604d5e0a": 1797699489.3219914,
   "2e7db383244ba43e": 1797700809.5855072,
@@ -705,7 +700,10 @@
   "df5add76af479e2e": 1798298562.8899193,
   "d2cdf55440fed2b3": 1798300548.3120914,
   "0ea3db876fcfd765": 1798300550.061908,
-  "bbec7077e79536ae": 1798300551.1186116
+  "bbec7077e79536ae": 1798300551.1186116,
+  "034b3eb7ed9f2d0c": 1798302117.112388,
+  "5e0d2c9dd683c468": 1798302118.1009092,
+  "c0784b601bc72c7c": 1798302120.2877207
  },
  "posts": [
   {
@@ -3541,6 +3539,13 @@
    "title": "PG Electroplast begins trial production of AC, refrigerator compressors at two plants",
    "headline": "PG Electroplast starts trial production at new compressor plants",
    "file": "20261226-212555-bbec70.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798302122.543696,
+   "title": "Gold Loan Relief: RBI Seeks Ideas From Lenders as Gold Prices Fall",
+   "headline": "RBI seeks ideas from lenders for relief amid gold price drop",
+   "file": "20261226-215202-c0784b.jpg",
    "status": "dry-run"
   }
  ]
