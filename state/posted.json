@@ -1,7 +1,5 @@
 {
  "seen": {
-  "bee5d75f7058755a": 1797649416.4427514,
-  "c24c5538f5ca35fc": 1797649417.1518376,
   "6b48777d77bab975": 1797653010.5806098,
   "9079a88cdd38352d": 1797653011.901588,
   "57f623946104e9d6": 1797653012.8696961,
@@ -723,7 +721,10 @@
   "f4e629b027ab2d25": 1798248750.6615283,
   "809ccc1fb9d73c62": 1798248752.790184,
   "7cd6b2b6c14e424e": 1798252345.971213,
-  "ad537fb629163f56": 1798252346.7616844
+  "ad537fb629163f56": 1798252346.7616844,
+  "ec225a064d8a8ccf": 1798255783.7961493,
+  "0d4523a9311e0eed": 1798255784.9715636,
+  "9c38442b1d01fd1a": 1798255788.215012
  },
  "posts": [
   {
@@ -3426,6 +3427,13 @@
    "title": "Tech funding defies deal slump: $11.9 billion raised in 2026, rounds down 38%",
    "headline": "Indian tech startups raised $11.9 billion in 2026 despite deal slump",
    "file": "20261226-080227-ad537f.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798255790.3795786,
+   "title": "Toyota Sets 2027 Production Target at 10 Million Cars",
+   "headline": "Toyota targets global production of 10 million cars for next year",
+   "file": "20261226-085949-9c3844.jpg",
    "status": "dry-run"
   }
  ]
