@@ -1,7 +1,5 @@
 {
  "seen": {
-  "acbca364e668b5ad": 1797646147.167328,
-  "0d71f24bc67d0e37": 1797646147.623924,
   "bee5d75f7058755a": 1797649416.4427514,
   "c24c5538f5ca35fc": 1797649417.1518376,
   "6b48777d77bab975": 1797653010.5806098,
@@ -723,7 +721,9 @@
   "a84422d5503d139e": 1798248750.3717177,
   "96316b41cfca972f": 1798248750.660434,
   "f4e629b027ab2d25": 1798248750.6615283,
-  "809ccc1fb9d73c62": 1798248752.790184
+  "809ccc1fb9d73c62": 1798248752.790184,
+  "7cd6b2b6c14e424e": 1798252345.971213,
+  "ad537fb629163f56": 1798252346.7616844
  },
  "posts": [
   {
@@ -3419,6 +3419,13 @@
    "title": "The near 94,000-crore cushion to India's FPI sell-off",
    "headline": "Foreign investors pump ₹93,882 crore into primary market despite heavy exchange sell-offs",
    "file": "20261226-070233-809ccc.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798252348.2300549,
+   "title": "Tech funding defies deal slump: $11.9 billion raised in 2026, rounds down 38%",
+   "headline": "Indian tech startups raised $11.9 billion in 2026 despite deal slump",
+   "file": "20261226-080227-ad537f.jpg",
    "status": "dry-run"
   }
  ]
