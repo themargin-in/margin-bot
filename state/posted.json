@@ -1,7 +1,5 @@
 {
  "seen": {
-  "a9ec9b175b24c227": 1797702646.9897208,
-  "1df84ca32e055e87": 1797702651.0084503,
   "d613497c8d072151": 1797704250.7781994,
   "bca10e8dad29a75f": 1797704253.825834,
   "9ddf84ba81908677": 1797707011.6325972,
@@ -704,7 +702,8 @@
   "6216940cf2f7e4df": 1798304285.7250817,
   "5afa5b549b00b1d5": 1798304288.0233347,
   "a36827eb924d4440": 1798305777.7984474,
-  "92ab811921f7314c": 1798305780.2178466
+  "92ab811921f7314c": 1798305780.2178466,
+  "4bef5da0f2de0245": 1798307622.5005617
  },
  "posts": [
   {
@@ -3561,6 +3560,13 @@
    "title": "The Warren Buffett shield is ticking: Who guards Berkshire and its $400 billion cash pile after 2034?",
    "headline": "Buffett estate holds 29.6% voting power as 2034 donation deadline approaches",
    "file": "20261226-225301-92ab81.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798307627.128514,
+   "title": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030",
+   "headline": "India enterprise AI market projected to reach seventy one billion dollars by 2030",
+   "file": "20261226-232346-4bef5d.jpg",
    "status": "dry-run"
   }
  ]
