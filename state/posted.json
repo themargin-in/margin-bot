@@ -1,7 +1,5 @@
 {
  "seen": {
-  "3a7b8bc307dc7687": 1797692118.1872573,
-  "f6e65601ba2186e0": 1797692123.019161,
   "f8a590c32ff7cf7c": 1797693551.6147113,
   "d4a77beb97d4ce63": 1797693552.0397158,
   "4edee20927f38d5f": 1797693555.8176522,
@@ -705,7 +703,10 @@
   "73a80beb0629570b": 1798293595.6037643,
   "fefcc684afa8fca2": 1798293596.5412183,
   "ce6d7cd3be6b796c": 1798295180.2895126,
-  "6bd8556539ce7edf": 1798295184.250824
+  "6bd8556539ce7edf": 1798295184.250824,
+  "eadac47b3b6c53fc": 1798297031.3401663,
+  "f56700c1bea68005": 1798297031.682189,
+  "7de20b058190d4d6": 1798297036.6420484
  },
  "posts": [
   {
@@ -3520,6 +3521,13 @@
    "title": "Tight liquidity, inflation concerns likely to moderate banking credit growth in second half of FY27",
    "headline": "Banking credit growth likely to moderate in second half of FY27",
    "file": "20261226-195625-6bd855.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798297040.1977024,
+   "title": "India physical AI market projected to reach $8.8 bn by 2030",
+   "headline": "India physical AI market projected to reach $8.8 billion by 2030",
+   "file": "20261226-202719-7de20b.jpg",
    "status": "dry-run"
   }
  ]
