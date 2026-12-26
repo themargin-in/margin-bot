@@ -1,13 +1,5 @@
 {
  "seen": {
-  "0f19264b5c9af3f4": 1797658140.390666,
-  "3a6ea388aa80013a": 1797658141.6651368,
-  "3f1df7eb440fb445": 1797659984.4481657,
-  "a4e7142664fa12ab": 1797659985.3337362,
-  "23f4d47eec7fa2b8": 1797659986.3028977,
-  "739d0c671434edf1": 1797659987.0254517,
-  "6a2ac68259637d76": 1797659987.8739295,
-  "fbb54ffcd1349d82": 1797659988.6876686,
   "c9ada1a2493767cf": 1797662268.0620546,
   "d92698a24e7b4073": 1797662269.9083712,
   "408cd9cbc983a747": 1797665826.1839988,
@@ -724,7 +716,12 @@
   "b147bc987d2b5c7b": 1798261689.418793,
   "0b2ee22279b377f9": 1798261690.4949703,
   "b5173a210fa90c0a": 1798261690.5964944,
-  "3bbba96233cab07f": 1798261691.6580105
+  "3bbba96233cab07f": 1798261691.6580105,
+  "378d917db395dc47": 1798264835.573734,
+  "cb10dcf278259666": 1798264835.6132789,
+  "982d52a2a6365386": 1798264835.9665508,
+  "1b6626bef9dcf6bb": 1798264836.3239012,
+  "378480f631c9e109": 1798264837.0169268
  },
  "posts": [
   {
@@ -3448,6 +3445,13 @@
    "title": "Upcoming IPOs next week, Dec 28-Jan 1 : 5 new issues to open, 9 listing- Check price band, issue size, and other details",
    "headline": "Five new IPOs and nine listings scheduled for the coming week",
    "file": "20261226-103812-3bbba9.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798264841.9371839,
+   "title": "India's Fiscal Deficit Likely to Narrow to 4-4.1% in FY28, Government Debt Ratio May Fall",
+   "headline": "India fiscal deficit projected to narrow to 4 percent by FY28",
+   "file": "20261226-113041-378480.jpg",
    "status": "dry-run"
   }
  ]
