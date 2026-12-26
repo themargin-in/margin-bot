@@ -1,8 +1,5 @@
 {
  "seen": {
-  "9ddf84ba81908677": 1797707011.6325972,
-  "2f4c13bd50242f9b": 1797707014.4789834,
-  "926f0b535478d918": 1797707015.195699,
   "dff887e3148ce1a3": 1797731961.7112079,
   "1585d3ab3efe4463": 1797731962.1437063,
   "43571b0d0c602df2": 1797731963.2022989,
@@ -702,7 +699,9 @@
   "a36827eb924d4440": 1798305777.7984474,
   "92ab811921f7314c": 1798305780.2178466,
   "4bef5da0f2de0245": 1798307622.5005617,
-  "c4d62e64ec9c12b6": 1798309193.2943578
+  "c4d62e64ec9c12b6": 1798309193.2943578,
+  "781ae047c3473d42": 1798312177.851495,
+  "4e96e303cda5af2c": 1798312179.1166375
  },
  "posts": [
   {
@@ -3573,6 +3572,13 @@
    "title": "DRDO asks Bharat Forge-led consortium to form SPV for  ₹15,000 crore AMCA fighter prototype project",
    "headline": "Bharat Forge consortium tasked with building AMCA fighter prototypes",
    "file": "20261226-234957-c4d62e.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798312182.3714797,
+   "title": "New-Age Tech Stocks Slide This Week, PRISM & Fibe Buck The Trend",
+   "headline": "Most new-age tech stocks decline as broader markets drop",
+   "file": "20261227-003942-4e96e3.jpg",
    "status": "dry-run"
   }
  ]
