@@ -1,10 +1,5 @@
 {
  "seen": {
-  "21a061a5f5ea73c7": 1797679065.1828222,
-  "b50dac5395e8e31a": 1797679065.3128576,
-  "0c3f68b1aa001a21": 1797679065.6123772,
-  "896b898b6d84c599": 1797679066.6138282,
-  "730b9c6651b4f2cb": 1797679067.9468272,
   "eb7c8180196ae429": 1797681225.9656944,
   "5b6d83f462fc5415": 1797681226.0656395,
   "0b88284cbab88d6a": 1797681227.999129,
@@ -720,7 +715,9 @@
   "e5ff9316c56e30e8": 1798280692.7799208,
   "06d39dd67960aaca": 1798282557.265068,
   "9d5959c2d5582ca4": 1798282559.4044554,
-  "4970d306d307fe3b": 1798282560.2864408
+  "4970d306d307fe3b": 1798282560.2864408,
+  "23e6265f48a43812": 1798283975.5218709,
+  "090f2658486d8beb": 1798283976.43203
  },
  "posts": [
   {
@@ -3493,6 +3490,13 @@
    "title": "Tradomate Raises $2.5 Million For Broking Arm",
    "headline": "Tradomate raises $2.5 million for its broking arm Bharat Fast",
    "file": "20261226-162601-4970d3.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798283978.5807846,
+   "title": "MapmyIndia’s Rohan Verma Seeks Govt Action Over WhatsApp’s Mappls Exclusion",
+   "headline": "MapmyIndia seeks government intervention over WhatsApp location sharing exclusion",
+   "file": "20261226-164938-090f26.jpg",
    "status": "dry-run"
   }
  ]
