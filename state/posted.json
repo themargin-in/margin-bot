@@ -1,12 +1,5 @@
 {
  "seen": {
-  "6b48777d77bab975": 1797653010.5806098,
-  "9079a88cdd38352d": 1797653011.901588,
-  "57f623946104e9d6": 1797653012.8696961,
-  "36cc4e17aef535fa": 1797653013.708538,
-  "4b7ef93c40330243": 1797653014.4780505,
-  "ec6a340342f95601": 1797653015.449405,
-  "374e0b356bce7521": 1797653017.3994987,
   "c4d9a83803cfff2b": 1797656391.7461634,
   "a69c6f268176e9a4": 1797656392.8232725,
   "0f19264b5c9af3f4": 1797658140.390666,
@@ -724,7 +717,11 @@
   "ad537fb629163f56": 1798252346.7616844,
   "ec225a064d8a8ccf": 1798255783.7961493,
   "0d4523a9311e0eed": 1798255784.9715636,
-  "9c38442b1d01fd1a": 1798255788.215012
+  "9c38442b1d01fd1a": 1798255788.215012,
+  "c8264662c28c7db8": 1798258488.4275372,
+  "8daa38220ebef0c9": 1798258489.163307,
+  "6bd94773541051ab": 1798258489.9764886,
+  "d514cac64f8d598e": 1798258490.737623
  },
  "posts": [
   {
@@ -3434,6 +3431,13 @@
    "title": "Toyota Sets 2027 Production Target at 10 Million Cars",
    "headline": "Toyota targets global production of 10 million cars for next year",
    "file": "20261226-085949-9c3844.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798258491.9963136,
+   "title": "Coinbase ‘exploited’, ‘$86 million’ siphoned off, but chief says 'small amount' taken: Here's what happened",
+   "headline": "Coinbase hit by exploit as hackers siphon corporate funds",
+   "file": "20261226-094451-d514ca.jpg",
    "status": "dry-run"
   }
  ]
