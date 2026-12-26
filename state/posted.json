@@ -1,6 +1,5 @@
 {
  "seen": {
-  "2e7db383244ba43e": 1797700809.5855072,
   "a9ec9b175b24c227": 1797702646.9897208,
   "1df84ca32e055e87": 1797702651.0084503,
   "d613497c8d072151": 1797704250.7781994,
@@ -703,7 +702,9 @@
   "5e0d2c9dd683c468": 1798302118.1009092,
   "c0784b601bc72c7c": 1798302120.2877207,
   "6216940cf2f7e4df": 1798304285.7250817,
-  "5afa5b549b00b1d5": 1798304288.0233347
+  "5afa5b549b00b1d5": 1798304288.0233347,
+  "a36827eb924d4440": 1798305777.7984474,
+  "92ab811921f7314c": 1798305780.2178466
  },
  "posts": [
   {
@@ -3553,6 +3554,13 @@
    "title": "India’s IPO Mop-Up Hits Record Rs 2.2 Lakh Crore in 2026",
    "headline": "India initial public offerings total record collection in 2026",
    "file": "20261226-222810-5afa5b.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798305781.6541913,
+   "title": "The Warren Buffett shield is ticking: Who guards Berkshire and its $400 billion cash pile after 2034?",
+   "headline": "Buffett estate holds 29.6% voting power as 2034 donation deadline approaches",
+   "file": "20261226-225301-92ab81.jpg",
    "status": "dry-run"
   }
  ]
