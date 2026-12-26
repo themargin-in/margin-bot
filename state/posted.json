@@ -1,13 +1,5 @@
 {
  "seen": {
-  "26579bff7677f8d3": 1797677686.3590076,
-  "f1b05fea2fe2dbd4": 1797677686.556324,
-  "99d7e84be8557e7f": 1797677686.9620044,
-  "d7bdb233fe283a66": 1797677686.970588,
-  "8c57e48eb85a9fe7": 1797677687.058464,
-  "a0cf58122a7a4968": 1797677687.4669492,
-  "e169562ce3f86e3f": 1797677688.1487777,
-  "08a752376e448fdd": 1797677688.4351614,
   "21a061a5f5ea73c7": 1797679065.1828222,
   "b50dac5395e8e31a": 1797679065.3128576,
   "0c3f68b1aa001a21": 1797679065.6123772,
@@ -725,7 +717,10 @@
   "6d59b16f7df6db76": 1798279131.2736976,
   "b24b20dd1059e0e4": 1798280688.86421,
   "cb56fe8891a2b786": 1798280690.971388,
-  "e5ff9316c56e30e8": 1798280692.7799208
+  "e5ff9316c56e30e8": 1798280692.7799208,
+  "06d39dd67960aaca": 1798282557.265068,
+  "9d5959c2d5582ca4": 1798282559.4044554,
+  "4970d306d307fe3b": 1798282560.2864408
  },
  "posts": [
   {
@@ -3491,6 +3486,13 @@
    "title": "Sensex, Nifty post biggest weekly drop in two months on FII selloff, US yields",
    "headline": "Sensex and Nifty post biggest weekly drop in two months",
    "file": "20261226-155453-e5ff93.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798282561.5672655,
+   "title": "Tradomate Raises $2.5 Million For Broking Arm",
+   "headline": "Tradomate raises $2.5 million for its broking arm Bharat Fast",
+   "file": "20261226-162601-4970d3.jpg",
    "status": "dry-run"
   }
  ]
