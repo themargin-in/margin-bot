@@ -1,10 +1,5 @@
 {
  "seen": {
-  "eb7c8180196ae429": 1797681225.9656944,
-  "5b6d83f462fc5415": 1797681226.0656395,
-  "0b88284cbab88d6a": 1797681227.999129,
-  "529ddf9c3c56349f": 1797681229.2447035,
-  "9c0e71c3bfdb3eb6": 1797681230.0877478,
   "e971779ddcd151a2": 1797682894.6865134,
   "6d5327ac3aa2d088": 1797682894.6995032,
   "2ce8e26ca859d33c": 1797682895.3626823,
@@ -717,7 +712,10 @@
   "9d5959c2d5582ca4": 1798282559.4044554,
   "4970d306d307fe3b": 1798282560.2864408,
   "23e6265f48a43812": 1798283975.5218709,
-  "090f2658486d8beb": 1798283976.43203
+  "090f2658486d8beb": 1798283976.43203,
+  "792712849dc682a7": 1798286131.0780513,
+  "35ea10141b44f20f": 1798286133.8477402,
+  "f5f504e2fb7302c1": 1798286134.0955005
  },
  "posts": [
   {
@@ -3497,6 +3495,13 @@
    "title": "MapmyIndia’s Rohan Verma Seeks Govt Action Over WhatsApp’s Mappls Exclusion",
    "headline": "MapmyIndia seeks government intervention over WhatsApp location sharing exclusion",
    "file": "20261226-164938-090f26.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798286135.314703,
+   "title": "Who is R Anandakrishnan? Why the TVS veteran resigned from Sundaram Clayton board—and what’s next",
+   "headline": "TVS veteran R Anandakrishnan resigns from Sundaram Clayton board",
+   "file": "20261226-172535-f5f504.jpg",
    "status": "dry-run"
   }
  ]
