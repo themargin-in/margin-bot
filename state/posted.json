@@ -1,14 +1,5 @@
 {
  "seen": {
-  "ef62cdc391fd1075": 1797668799.9375918,
-  "77fef69e54eb2c21": 1797668800.0745533,
-  "aef57f0f950dd48a": 1797668801.5921137,
-  "bced1d1d438b4cd2": 1797670801.182387,
-  "49bfd263fdbe2d81": 1797670802.6809752,
-  "0e0adf764127d97b": 1797670809.734629,
-  "2193d7e7072435ef": 1797670811.7928212,
-  "8fa72f8a6954f604": 1797670814.5076535,
-  "508de57f58802268": 1797670820.1040323,
   "c664e7d5aa82446e": 1797672609.5616024,
   "9b8ede891a05af5f": 1797672609.879746,
   "aeaf3b1f8b8a5462": 1797672611.3462436,
@@ -720,7 +711,12 @@
   "3e28fefd6a69d1cb": 1798270087.3113055,
   "83a053710296eee8": 1798270088.3607795,
   "ea22d00e753bde1d": 1798272674.167999,
-  "75f3be4abfb0fff7": 1798272675.769364
+  "75f3be4abfb0fff7": 1798272675.769364,
+  "45b2c43c12b4757f": 1798275814.0739892,
+  "f232d7cd337ca8d9": 1798275814.2155373,
+  "1c593a67a650008d": 1798275815.0290687,
+  "5f1cc070662186be": 1798275816.4236982,
+  "795251b4f147f582": 1798275817.4827774
  },
  "posts": [
   {
@@ -3465,6 +3461,13 @@
    "title": "Who is Anupam Kumar? Why KFC and Pizza Hut India operator Devyani International CFO resigned, and what's next",
    "headline": "Devyani International CFO Anupam Kumar resigns",
    "file": "20261226-134120-75f3be.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798275824.1525998,
+   "title": "Higher Tax Collections Could Help Governments Meet FY27 Fiscal Targets: RBI",
+   "headline": "RBI says strong tax revenues can help governments meet fiscal goals",
+   "file": "20261226-143343-795251.jpg",
    "status": "dry-run"
   }
  ]
