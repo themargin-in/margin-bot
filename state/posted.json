@@ -1,7 +1,5 @@
 {
  "seen": {
-  "c9ada1a2493767cf": 1797662268.0620546,
-  "d92698a24e7b4073": 1797662269.9083712,
   "408cd9cbc983a747": 1797665826.1839988,
   "26b1f19e9c36c32c": 1797665826.204093,
   "3e5a2ff68f229ab6": 1797665826.3662615,
@@ -721,7 +719,11 @@
   "cb10dcf278259666": 1798264835.6132789,
   "982d52a2a6365386": 1798264835.9665508,
   "1b6626bef9dcf6bb": 1798264836.3239012,
-  "378480f631c9e109": 1798264837.0169268
+  "378480f631c9e109": 1798264837.0169268,
+  "dd4d7391a380b4f5": 1798270085.81049,
+  "009c01416ed94ab6": 1798270086.21676,
+  "3e28fefd6a69d1cb": 1798270087.3113055,
+  "83a053710296eee8": 1798270088.3607795
  },
  "posts": [
   {
@@ -3452,6 +3454,13 @@
    "title": "India's Fiscal Deficit Likely to Narrow to 4-4.1% in FY28, Government Debt Ratio May Fall",
    "headline": "India fiscal deficit projected to narrow to 4 percent by FY28",
    "file": "20261226-113041-378480.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798270089.6481404,
+   "title": "Indian oil companies face rising debt risks in FY27 as crude costs, LPG losses and capex pile up",
+   "headline": "Indian oil marketing companies face ₹1.4 lakh crore funding gap in FY27",
+   "file": "20261226-125809-83a053.jpg",
    "status": "dry-run"
   }
  ]
