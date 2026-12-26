@@ -1,8 +1,5 @@
 {
  "seen": {
-  "f8a590c32ff7cf7c": 1797693551.6147113,
-  "d4a77beb97d4ce63": 1797693552.0397158,
-  "4edee20927f38d5f": 1797693555.8176522,
   "d925bfc0eef4278a": 1797695708.4917166,
   "ae1ad2867fe16a77": 1797695710.1579967,
   "c5e6511d7308d8f0": 1797697229.840128,
@@ -706,7 +703,8 @@
   "6bd8556539ce7edf": 1798295184.250824,
   "eadac47b3b6c53fc": 1798297031.3401663,
   "f56700c1bea68005": 1798297031.682189,
-  "7de20b058190d4d6": 1798297036.6420484
+  "7de20b058190d4d6": 1798297036.6420484,
+  "df5add76af479e2e": 1798298562.8899193
  },
  "posts": [
   {
@@ -3528,6 +3526,13 @@
    "title": "India physical AI market projected to reach $8.8 bn by 2030",
    "headline": "India physical AI market projected to reach $8.8 billion by 2030",
    "file": "20261226-202719-7de20b.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798298564.2242243,
+   "title": "Sensex drops in early trade, Nifty below 25,400 amid negative cues",
+   "headline": "Sensex falls in early trade with Nifty dropping below 25,400",
+   "file": "20261226-205243-df5add.jpg",
    "status": "dry-run"
   }
  ]
