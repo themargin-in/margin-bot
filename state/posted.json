@@ -1,6 +1,5 @@
 {
  "seen": {
-  "6dd13c18e60fcb7b": 1797765393.3915975,
   "b5d4a1fc327aea0d": 1797767598.3645754,
   "b9036accd6cc8a60": 1797767600.083353,
   "bed6492c5a01b50b": 1797767601.7676582,
@@ -678,7 +677,11 @@
   "846c4c171a987193": 1798365642.366684,
   "cbbeb80ebea951f0": 1798365643.9474835,
   "49d9b8cb713f4afc": 1798368960.514563,
-  "39cb4f17c762f9af": 1798368964.2575912
+  "39cb4f17c762f9af": 1798368964.2575912,
+  "475e2429c37edfd2": 1798370845.0491471,
+  "51b519055a29ef30": 1798370845.1980867,
+  "3e30e3c46fd30b11": 1798370846.1197312,
+  "a68828b17b2d7ea7": 1798370847.0745897
  },
  "posts": [
   {
@@ -3633,6 +3636,13 @@
    "title": "Vedanta Aluminium share buyback record date this week: Check price, premium, size, route, and other details",
    "headline": "Vedanta Aluminium announces share buyback worth ₹3,400 crore",
    "file": "20261227-162607-39cb4f.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798370848.5337293,
+   "title": "17,000 jobs at risk? Realme faces backlash from Indian distributors over proposed shift in business model",
+   "headline": "Realme faces distributor backlash over proposed distribution model shift",
+   "file": "20261227-165728-a68828.jpg",
    "status": "dry-run"
   }
  ]
