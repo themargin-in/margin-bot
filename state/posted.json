@@ -1,9 +1,5 @@
 {
  "seen": {
-  "5dfeab0c3a0f161f": 1797742816.3190408,
-  "59e865078ad650e4": 1797742816.32858,
-  "c1f0e243ac5ac5a4": 1797742816.4145958,
-  "974df262ee3979a4": 1797742816.954053,
   "e5c516778a7b4af4": 1797744569.4410641,
   "3aa99aaf8a4b57e8": 1797744569.6480803,
   "f4f81d47ed68abf4": 1797744570.170157,
@@ -705,7 +701,9 @@
   "47a380724fc6e692": 1798341081.206013,
   "27103f934e3251a3": 1798344966.1859267,
   "df963ee0f6c23c11": 1798344967.0188856,
-  "e763a14646626d7e": 1798344967.8572068
+  "e763a14646626d7e": 1798344967.8572068,
+  "2f5c7f7178d77672": 1798348340.6068048,
+  "6ae7150ba8eeaa91": 1798348342.1691897
  },
  "posts": [
   {
@@ -3611,6 +3609,13 @@
    "title": "Merger News: Tata Steel receives NCLT order copy approving Neelachal Ispat merger with itself",
    "headline": "Tata Steel gets NCLT nod to merge Neelachal Ispat",
    "file": "20261227-094609-e763a1.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798348344.0423567,
+   "title": "India's forex reserves fall by $1.17B to $700.87B",
+   "headline": "India forex reserves decline amid external economic pressures",
+   "file": "20261227-104223-6ae715.jpg",
    "status": "dry-run"
   }
  ]
