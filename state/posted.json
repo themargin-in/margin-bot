@@ -1,8 +1,5 @@
 {
  "seen": {
-  "60c1edb45622f575": 1797752355.046366,
-  "2ee6fb4c1b1e3ebe": 1797752356.0912757,
-  "cfd79a0fd9863062": 1797752356.1551135,
   "fc84293fc50b7f4c": 1797755365.275163,
   "e6d85f7947b87b92": 1797755367.3925643,
   "ae9b258c7105de31": 1797757490.4141974,
@@ -696,7 +693,12 @@
   "616d1527f829c73d": 1798351392.765288,
   "f11ce73c3485292a": 1798351393.642233,
   "b234c14aebadcdbe": 1798356542.5582664,
-  "bafc45826051516c": 1798356546.053057
+  "bafc45826051516c": 1798356546.053057,
+  "815990d5c4fdcd37": 1798359187.1133,
+  "eb6b1ad91237aee3": 1798359188.1100547,
+  "f86ec09eb2c12f21": 1798359190.0268745,
+  "6b9fff67e964962e": 1798359193.494381,
+  "2706c4c991d0135c": 1798359195.3574736
  },
  "posts": [
   {
@@ -3623,6 +3625,13 @@
    "title": "Indias USD 315-bn IT industry faces AI-led disruption in 2027 as growth slows, visa curbs raise costs",
    "headline": "Indian IT sector braces for AI disruption and rising visa costs",
    "file": "20261227-125910-bafc45.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798359197.9195104,
+   "title": "FPIs turn cautious after record November buying; what will drive 2027 flows as Nifty falls 3.2% in 2026?",
+   "headline": "FPIs turn cautious following record November buying activity",
+   "file": "20261227-134317-2706c4.jpg",
    "status": "dry-run"
   }
  ]
