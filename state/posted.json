@@ -1,8 +1,5 @@
 {
  "seen": {
-  "8eb29a44c554d181": 1797776349.4432998,
-  "dac55d23cbaa6df6": 1797776349.546325,
-  "a1f9809994cb8ad6": 1797776352.0238252,
   "b8b7c76a63aa44c4": 1797779120.985755,
   "c11bc978f313470a": 1797779121.3232825,
   "dacb1bc0d794cd62": 1797779123.054028,
@@ -679,7 +676,8 @@
   "4eb9f0abd0c4629f": 1798374763.3500564,
   "aa13911c7ed7c524": 1798378599.0696893,
   "e1fe6aeec2ec2af3": 1798378599.1494312,
-  "d7a11c005ec68654": 1798378601.2719052
+  "d7a11c005ec68654": 1798378601.2719052,
+  "f1056eee161f0e81": 1798381356.2084112
  },
  "posts": [
   {
@@ -3662,6 +3660,13 @@
    "title": "PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?",
    "headline": "ONGC and PFC raise dividend payouts for financial year 2027",
    "file": "20261227-190642-d7a11c.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798381357.9110544,
+   "title": "New Infosys office attendance rules from January 1, 2027: Employees will now have to spend 6 hours in office –  Details",
+   "headline": "Infosys mandates six hours daily in office under new rules",
+   "file": "20261227-195237-f1056e.jpg",
    "status": "dry-run"
   }
  ]
