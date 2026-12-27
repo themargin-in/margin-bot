@@ -686,7 +686,9 @@
   "f98f0638bd9554e4": 1798392180.719751,
   "8d165334ad41b0ab": 1798394052.839048,
   "4e3916185315609d": 1798394053.8965096,
-  "0f4991c092940c45": 1798394055.0318542
+  "0f4991c092940c45": 1798394055.0318542,
+  "995b4b5e32231fc9": 1798395672.8434474,
+  "36be4b450d012d5f": 1798395674.1525369
  },
  "posts": [
   {
@@ -3725,6 +3727,13 @@
    "title": "Between December 21 and December 26, 2026, as many as 20 Indian startups from diverse sectors raised over $184 million in funding from investors. These sectors include Consumer tech, Foodtech, Petcare, Healthcare, EV, Fashion, Personal Care, Cleante",
    "headline": "Indian startups secure over $184 million across various sectors",
    "file": "20261227-232416-0f4991.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798395675.6484067,
+   "title": "Saraswat Bank’s digital channels, internet banking on hold amid cyber incident: How customers can keep accounts safe",
+   "headline": "Saraswat Bank suspends digital channels temporarily following cyber incident",
+   "file": "20261227-235115-36be4b.jpg",
    "status": "dry-run"
   }
  ]
