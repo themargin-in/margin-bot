@@ -1,10 +1,5 @@
 {
  "seen": {
-  "fc84293fc50b7f4c": 1797755365.275163,
-  "e6d85f7947b87b92": 1797755367.3925643,
-  "ae9b258c7105de31": 1797757490.4141974,
-  "64de7d8ccc07d12d": 1797757490.5807939,
-  "53cef9712367bce5": 1797757492.36366,
   "6d22c18ef8ee0a36": 1797760610.281775,
   "667c922f25ea6ca6": 1797760611.8636434,
   "0f6f09c078b7b739": 1797762152.404484,
@@ -698,7 +693,9 @@
   "eb6b1ad91237aee3": 1798359188.1100547,
   "f86ec09eb2c12f21": 1798359190.0268745,
   "6b9fff67e964962e": 1798359193.494381,
-  "2706c4c991d0135c": 1798359195.3574736
+  "2706c4c991d0135c": 1798359195.3574736,
+  "1492f3f33036bd9a": 1798362376.1591444,
+  "a36fd4e9e7d0c984": 1798362377.120741
  },
  "posts": [
   {
@@ -3632,6 +3629,13 @@
    "title": "FPIs turn cautious after record November buying; what will drive 2027 flows as Nifty falls 3.2% in 2026?",
    "headline": "FPIs turn cautious following record November buying activity",
    "file": "20261227-134317-2706c4.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798362378.9429302,
+   "title": "Puchkaman Raises Rs 1.85 Crore Seed Round",
+   "headline": "Puchkaman secures Rs 1.85 crore in seed funding",
+   "file": "20261227-143618-a36fd4.jpg",
    "status": "dry-run"
   }
  ]
