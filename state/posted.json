@@ -1,6 +1,5 @@
 {
  "seen": {
-  "9a248081ed69bc6d": 1797748861.5061765,
   "60c1edb45622f575": 1797752355.046366,
   "2ee6fb4c1b1e3ebe": 1797752356.0912757,
   "cfd79a0fd9863062": 1797752356.1551135,
@@ -695,7 +694,9 @@
   "2f5c7f7178d77672": 1798348340.6068048,
   "6ae7150ba8eeaa91": 1798348342.1691897,
   "616d1527f829c73d": 1798351392.765288,
-  "f11ce73c3485292a": 1798351393.642233
+  "f11ce73c3485292a": 1798351393.642233,
+  "b234c14aebadcdbe": 1798356542.5582664,
+  "bafc45826051516c": 1798356546.053057
  },
  "posts": [
   {
@@ -3615,6 +3616,13 @@
    "title": "Sensex, Nifty enter final trading week of 2026 after sharp losses: 7 key triggers to watch",
    "headline": "Sensex and Nifty enter final trading week of 2026",
    "file": "20261227-113314-f11ce7.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798356550.5696282,
+   "title": "Indias USD 315-bn IT industry faces AI-led disruption in 2027 as growth slows, visa curbs raise costs",
+   "headline": "Indian IT sector braces for AI disruption and rising visa costs",
+   "file": "20261227-125910-bafc45.jpg",
    "status": "dry-run"
   }
  ]
