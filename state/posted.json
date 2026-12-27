@@ -1,9 +1,5 @@
 {
  "seen": {
-  "6645c0ea5217c120": 1797772687.6777573,
-  "f5975bdde743fcd4": 1797772690.4094942,
-  "6a0b28c608c6a81b": 1797772690.5101476,
-  "b3a7b3466ce37a16": 1797772691.1431928,
   "8eb29a44c554d181": 1797776349.4432998,
   "dac55d23cbaa6df6": 1797776349.546325,
   "a1f9809994cb8ad6": 1797776352.0238252,
@@ -680,7 +676,10 @@
   "4e54b79e2547824d": 1798372690.5626786,
   "dbace06a5984f650": 1798374758.5810442,
   "13b85e82e0cfa921": 1798374760.901367,
-  "4eb9f0abd0c4629f": 1798374763.3500564
+  "4eb9f0abd0c4629f": 1798374763.3500564,
+  "aa13911c7ed7c524": 1798378599.0696893,
+  "e1fe6aeec2ec2af3": 1798378599.1494312,
+  "d7a11c005ec68654": 1798378601.2719052
  },
  "posts": [
   {
@@ -3656,6 +3655,13 @@
    "title": "Eternal stock in focus on Monday after hitting  ₹500 cr order milestone across Blinkit, Zomato, District on Christmas",
    "headline": "Eternal shares in focus after crossing ₹500 crore order milestone on Christmas",
    "file": "20261227-180245-4eb9f0.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798378602.5923638,
+   "title": "PSU dividend stocks: ONGC, PFC, Coal India, NMDC — high yield or rising payouts, what matters more?",
+   "headline": "ONGC and PFC raise dividend payouts for financial year 2027",
+   "file": "20261227-190642-d7a11c.jpg",
    "status": "dry-run"
   }
  ]
