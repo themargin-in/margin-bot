@@ -1,7 +1,5 @@
 {
  "seen": {
-  "2daa5106d4e49321": 1797769353.2203157,
-  "da010238badf1a12": 1797769355.0813217,
   "6645c0ea5217c120": 1797772687.6777573,
   "f5975bdde743fcd4": 1797772690.4094942,
   "6a0b28c608c6a81b": 1797772690.5101476,
@@ -679,7 +677,10 @@
   "3e30e3c46fd30b11": 1798370846.1197312,
   "a68828b17b2d7ea7": 1798370847.0745897,
   "b331727f702b0fc0": 1798372689.4598489,
-  "4e54b79e2547824d": 1798372690.5626786
+  "4e54b79e2547824d": 1798372690.5626786,
+  "dbace06a5984f650": 1798374758.5810442,
+  "13b85e82e0cfa921": 1798374760.901367,
+  "4eb9f0abd0c4629f": 1798374763.3500564
  },
  "posts": [
   {
@@ -3648,6 +3649,13 @@
    "title": "Forecast 2027: MCX Gold rates on losing streak for 3rd week; down 31% from 2026 peak - What do technical indicators say?",
    "headline": "MCX gold extends weekly losing streak amid US dollar strength",
    "file": "20261227-172811-4e54b7.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798374765.4511626,
+   "title": "Eternal stock in focus on Monday after hitting  ₹500 cr order milestone across Blinkit, Zomato, District on Christmas",
+   "headline": "Eternal shares in focus after crossing ₹500 crore order milestone on Christmas",
+   "file": "20261227-180245-4eb9f0.jpg",
    "status": "dry-run"
   }
  ]
