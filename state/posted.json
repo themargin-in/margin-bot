@@ -1,6 +1,5 @@
 {
  "seen": {
-  "503e17cb0b001ee4": 1797788358.434602,
   "bd300eea4af034f4": 1797791598.6099923,
   "7826fd76e6c00c32": 1797791598.616288,
   "679e521d3c52ae59": 1797791600.2937539,
@@ -684,7 +683,10 @@
   "09beb5781be50929": 1798390695.857973,
   "86b038bf7adcb088": 1798390696.8362024,
   "2c00551dd9e94e4e": 1798392179.7451327,
-  "f98f0638bd9554e4": 1798392180.719751
+  "f98f0638bd9554e4": 1798392180.719751,
+  "8d165334ad41b0ab": 1798394052.839048,
+  "4e3916185315609d": 1798394053.8965096,
+  "0f4991c092940c45": 1798394055.0318542
  },
  "posts": [
   {
@@ -3716,6 +3718,13 @@
    "title": "Yes Bank to consider fundraising amid reports of SMFG plans to up stake",
    "headline": "Yes Bank board to meet for fundraising amid stake-increase reports",
    "file": "20261227-225301-f98f06.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798394057.2651076,
+   "title": "Between December 21 and December 26, 2026, as many as 20 Indian startups from diverse sectors raised over $184 million in funding from investors. These sectors include Consumer tech, Foodtech, Petcare, Healthcare, EV, Fashion, Personal Care, Cleante",
+   "headline": "Indian startups secure over $184 million across various sectors",
+   "file": "20261227-232416-0f4991.jpg",
    "status": "dry-run"
   }
  ]
