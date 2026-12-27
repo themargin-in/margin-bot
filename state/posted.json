@@ -1,9 +1,5 @@
 {
  "seen": {
-  "dff887e3148ce1a3": 1797731961.7112079,
-  "1585d3ab3efe4463": 1797731962.1437063,
-  "43571b0d0c602df2": 1797731963.2022989,
-  "b3170667fd373467": 1797731964.0044346,
   "67e1bc755f02cdfc": 1797733840.8305874,
   "a0f069c4ab1b901d": 1797737127.0486655,
   "d032d81866d17667": 1797739418.139746,
@@ -706,7 +702,8 @@
   "10596338d06f1fb7": 1798335005.660189,
   "caa2a220ad6ca7ab": 1798335005.8662438,
   "8c691b1d41971a67": 1798335007.111557,
-  "25f0e9f3e1cd95a4": 1798335010.321614
+  "25f0e9f3e1cd95a4": 1798335010.321614,
+  "0ea9a0daab8f958f": 1798337791.688886
  },
  "posts": [
   {
@@ -3591,6 +3588,13 @@
    "title": "Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report",
    "headline": "Jio Payments Bank hit by alleged cyber fraud",
    "file": "20261227-070014-25f0e9.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798337793.226093,
+   "title": "US Markets: Nvidia stock has fallen 27% in 2026, but Wall Street sees 69% upside | Why are 40 analysts still bullish?",
+   "headline": "Nvidia considers renting AI chips as shares fall 27%",
+   "file": "20261227-074632-0ea9a0.jpg",
    "status": "dry-run"
   }
  ]
