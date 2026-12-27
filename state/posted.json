@@ -677,7 +677,9 @@
   "aa13911c7ed7c524": 1798378599.0696893,
   "e1fe6aeec2ec2af3": 1798378599.1494312,
   "d7a11c005ec68654": 1798378601.2719052,
-  "f1056eee161f0e81": 1798381356.2084112
+  "f1056eee161f0e81": 1798381356.2084112,
+  "2d5b77726bdc65ff": 1798383402.8331738,
+  "ab384076aa0bcef3": 1798383406.0218582
  },
  "posts": [
   {
@@ -3667,6 +3669,13 @@
    "title": "New Infosys office attendance rules from January 1, 2027: Employees will now have to spend 6 hours in office –  Details",
    "headline": "Infosys mandates six hours daily in office under new rules",
    "file": "20261227-195237-f1056e.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798383407.4644167,
+   "title": "YES Bank stock in focus on Monday over fundraising plan: Board to meet soon to explore preferential allotment for funds",
+   "headline": "YES Bank board to meet for fundraising via preferential allotment",
+   "file": "20261227-202647-ab3840.jpg",
    "status": "dry-run"
   }
  ]
