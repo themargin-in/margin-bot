@@ -1,15 +1,5 @@
 {
  "seen": {
-  "e5c516778a7b4af4": 1797744569.4410641,
-  "3aa99aaf8a4b57e8": 1797744569.6480803,
-  "f4f81d47ed68abf4": 1797744570.170157,
-  "8372fbc2dd5fb136": 1797744570.1888404,
-  "29165e41495da409": 1797746404.1020966,
-  "7fe3980ace612ac9": 1797746404.7506864,
-  "aca879d065ea72e0": 1797746405.7607281,
-  "cc79b96722a9156e": 1797746406.7143636,
-  "ade3d63dd266637a": 1797746408.2355206,
-  "77f53ab83c8d2422": 1797746409.3287725,
   "9a248081ed69bc6d": 1797748861.5061765,
   "60c1edb45622f575": 1797752355.046366,
   "2ee6fb4c1b1e3ebe": 1797752356.0912757,
@@ -703,7 +693,9 @@
   "df963ee0f6c23c11": 1798344967.0188856,
   "e763a14646626d7e": 1798344967.8572068,
   "2f5c7f7178d77672": 1798348340.6068048,
-  "6ae7150ba8eeaa91": 1798348342.1691897
+  "6ae7150ba8eeaa91": 1798348342.1691897,
+  "616d1527f829c73d": 1798351392.765288,
+  "f11ce73c3485292a": 1798351393.642233
  },
  "posts": [
   {
@@ -3616,6 +3608,13 @@
    "title": "India's forex reserves fall by $1.17B to $700.87B",
    "headline": "India forex reserves decline amid external economic pressures",
    "file": "20261227-104223-6ae715.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798351395.2049673,
+   "title": "Sensex, Nifty enter final trading week of 2026 after sharp losses: 7 key triggers to watch",
+   "headline": "Sensex and Nifty enter final trading week of 2026",
+   "file": "20261227-113314-f11ce7.jpg",
    "status": "dry-run"
   }
  ]
