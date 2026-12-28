@@ -1,13 +1,5 @@
 {
  "seen": {
-  "7566ce55f550fc52": 1797834081.647375,
-  "4ce2c86802adb864": 1797834081.7490764,
-  "77a5cfc98c36a037": 1797834081.8402252,
-  "22edac2636f438bf": 1797834081.986556,
-  "ecebef165815855c": 1797834082.1901886,
-  "5aceab7d43a38ca7": 1797834082.5491345,
-  "0a29d9478e905387": 1797834085.490046,
-  "a31385d70d8b85df": 1797834086.784459,
   "a29103315513e063": 1797839451.0219853,
   "e807bd7d28518c8e": 1797839451.1727617,
   "76aff5e1c0388747": 1797839451.2507038,
@@ -688,7 +680,12 @@
   "0e4f92f486a6e387": 1798433602.6571403,
   "942d454ceb75163b": 1798436845.296757,
   "9e4bac5880f7a69c": 1798436846.221467,
-  "cee4d16df465eacc": 1798436849.708263
+  "cee4d16df465eacc": 1798436849.708263,
+  "7cee0cb0f776bbfa": 1798440570.059915,
+  "4df8b8b8f9c83c55": 1798440570.3733506,
+  "920c65a6f89440ee": 1798440572.2269828,
+  "39352cc962d87973": 1798440575.1168075,
+  "670a8c581e1a95bf": 1798440575.1778505
  },
  "posts": [
   {
@@ -3776,6 +3773,13 @@
    "title": "Exclusive: Uppercase raises fresh funds from Equentis, India Accelerator, Accel, co-founders, others",
    "headline": "Direct-to-consumer luggage brand Uppercase raises fresh capital",
    "file": "20261228-111730-cee4d1.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798440576.8071842,
+   "title": "{Funding Alert} Home Care Startup Kleenest Eyes $3 Mn Investment from Sharrp Ventures",
+   "headline": "Home care startup Kleenest looks to raise three million dollars",
+   "file": "20261228-121936-670a8c.jpg",
    "status": "dry-run"
   }
  ]
