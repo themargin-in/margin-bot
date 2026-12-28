@@ -1,13 +1,5 @@
 {
  "seen": {
-  "33139159c2ba85a8": 1797852896.538406,
-  "c8532a68a37c956f": 1797852896.8905668,
-  "5bb702f1dbe1675f": 1797852896.9494286,
-  "9961544f18271004": 1797852896.9686112,
-  "38c953b0c406ac63": 1797852897.443578,
-  "3bf30ccd92b1a368": 1797852898.2865608,
-  "b704da8232058c59": 1797852900.6386073,
-  "acb9e4143495485d": 1797852908.3634813,
   "c44e9c938b17090b": 1797856705.7014954,
   "e7d0fc65e6c49e13": 1797856705.7982204,
   "9c953be2b507a9f1": 1797856706.8534055,
@@ -688,7 +680,13 @@
   "b33a39be831efd4e": 1798456435.4162893,
   "1906152d167d9b37": 1798456435.572158,
   "360b521a1233da1b": 1798456439.1501968,
-  "d6ef77fe66b1d696": 1798456443.4601908
+  "d6ef77fe66b1d696": 1798456443.4601908,
+  "68b33869bf0343a7": 1798459738.761676,
+  "46745fb2e5b7d8f7": 1798459738.7964652,
+  "dc0ceba72d341a5a": 1798459738.8275042,
+  "74e7acfb88f2b08a": 1798459740.504761,
+  "64791cd9e18554f9": 1798459746.5531507,
+  "fb672759bc7701ac": 1798459750.2669523
  },
  "posts": [
   {
@@ -3811,6 +3809,13 @@
    "title": "Proxy adviser questions independence of Sundaram Clayton board; shares slide 10%",
    "headline": "Proxy adviser questions board independence at Sundaram Clayton",
    "file": "20261228-164404-d6ef77.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798459751.6779275,
+   "title": "Swara Baby Products Limited Files Q2 Transcript, Revenue ₹407 Cr",
+   "headline": "Swara Baby Products posts quarterly revenue at ₹407 crore",
+   "file": "20261228-173911-fb6727.jpg",
    "status": "dry-run"
   }
  ]
