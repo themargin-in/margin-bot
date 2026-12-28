@@ -1,11 +1,5 @@
 {
  "seen": {
-  "fb0f075f330f430f": 1797860960.087407,
-  "26ecc1a4afcfea2c": 1797860960.1729681,
-  "0145022e7928db72": 1797860961.321435,
-  "57f285caedd10c75": 1797860967.9918501,
-  "98d376480c35ebba": 1797863931.3539166,
-  "2bca23eceabe957d": 1797863937.9025164,
   "52cd392ba5c2fddc": 1797867265.6384432,
   "38ac2f0a573ff4c6": 1797867268.594129,
   "34c7d49104d5704b": 1797867269.2546933,
@@ -687,7 +681,13 @@
   "3e50a3e1fbf13777": 1798464932.5384166,
   "70e04fcf7da523b7": 1798464935.2506678,
   "75664f7401f4e768": 1798464938.8962345,
-  "c6cd3d4658062819": 1798464939.8814874
+  "c6cd3d4658062819": 1798464939.8814874,
+  "638cd5328e44e09a": 1798468849.4004095,
+  "081d323faefda5e9": 1798468850.126319,
+  "d02b723f6a3eb265": 1798468851.5817795,
+  "5b283e83918fbd40": 1798468854.560845,
+  "2db958abac76dad6": 1798468857.022992,
+  "0449a6894ed3da40": 1798468858.1853046
  },
  "posts": [
   {
@@ -3824,6 +3824,13 @@
    "title": "Nifty Outlook for December 29: Bulls aim for 25,500 levels but recovery appears uncertain",
    "headline": "Nifty outlook points to uncertain recovery as bulls target 25,500",
    "file": "20261228-190543-c6cd3d.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798468861.4570417,
+   "title": "Kotak Bank gets RBI nod to re-designate two directors as Joint MDs",
+   "headline": "Kotak Mahindra Bank receives Reserve Bank of India approval for leadership changes",
+   "file": "20261228-201101-0449a6.jpg",
    "status": "dry-run"
   }
  ]
