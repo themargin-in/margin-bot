@@ -1,9 +1,5 @@
 {
  "seen": {
-  "52cd392ba5c2fddc": 1797867265.6384432,
-  "38ac2f0a573ff4c6": 1797867268.594129,
-  "34c7d49104d5704b": 1797867269.2546933,
-  "b77de3cc6dac4486": 1797867273.4168026,
   "34043496d5416cb0": 1797870697.755645,
   "7620ff49ff5176bd": 1797870697.773877,
   "71dec7dbb36d62b8": 1797870697.8643978,
@@ -687,7 +683,16 @@
   "d02b723f6a3eb265": 1798468851.5817795,
   "5b283e83918fbd40": 1798468854.560845,
   "2db958abac76dad6": 1798468857.022992,
-  "0449a6894ed3da40": 1798468858.1853046
+  "0449a6894ed3da40": 1798468858.1853046,
+  "d2bd42f0fa2414c4": 1798472158.713381,
+  "c6d9442830ba1cbc": 1798472158.7477508,
+  "c7db6ec3eefd2d0c": 1798472159.6300573,
+  "aa2afca6d38e4532": 1798472161.106207,
+  "d23e2a0ec484a3a8": 1798472161.8741198,
+  "236076d44b213acb": 1798472165.5144308,
+  "8bc545818527055c": 1798472166.5807557,
+  "66a028bffb096ba5": 1798472168.0782757,
+  "af49b91ad8dca0a2": 1798472169.457991
  },
  "posts": [
   {
@@ -3831,6 +3836,13 @@
    "title": "Kotak Bank gets RBI nod to re-designate two directors as Joint MDs",
    "headline": "Kotak Mahindra Bank receives Reserve Bank of India approval for leadership changes",
    "file": "20261228-201101-0449a6.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798472178.504881,
+   "title": "RBI Engaging With Global Central Banks on Digital Rupee Settlements",
+   "headline": "RBI explores cross-border digital rupee settlements with global central banks",
+   "file": "20261228-210618-af49b9.jpg",
    "status": "dry-run"
   }
  ]
