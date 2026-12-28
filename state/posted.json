@@ -1,8 +1,5 @@
 {
  "seen": {
-  "9255bfd06805bf08": 1797876237.2389853,
-  "64d414930d763f8a": 1797876237.4638562,
-  "4cb24d3ee3e6270c": 1797876238.6185431,
   "a778eb3f03617b53": 1797880562.0281296,
   "40e9f30a1e26126d": 1797880562.400559,
   "cda0d90d9cc9ee04": 1797880562.6765738,
@@ -687,7 +684,9 @@
   "39f8b3535c1ff105": 1798475864.56492,
   "477320acd0d0973c": 1798475868.1429288,
   "88416fbd0fe05ca2": 1798479215.3982337,
-  "760704ed1373a854": 1798479225.4624937
+  "760704ed1373a854": 1798479225.4624937,
+  "da10ee153796a9cf": 1798482628.0641239,
+  "8746b4524e7c4fe6": 1798482631.374125
  },
  "posts": [
   {
@@ -3852,6 +3851,13 @@
    "title": "Bengaluru-based defence tech startup UNMANND raises $5 million",
    "headline": "Defence tech startup UNMANND raises five million dollars",
    "file": "20261228-230351-760704.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798482636.8775618,
+   "title": "Venu Srinivasan, Vijay Singh exit two Tata trusts, vice-chairman roles under scrutiny",
+   "headline": "Venu Srinivasan and Vijay Singh exit two Tata Trusts",
+   "file": "20261229-000036-8746b4.jpg",
    "status": "dry-run"
   }
  ]
