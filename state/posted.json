@@ -1,9 +1,5 @@
 {
  "seen": {
-  "2ea1b797828e143b": 1797874043.7915282,
-  "23b6af4047cf4d94": 1797874043.828429,
-  "a0278577c786f666": 1797874045.0296326,
-  "bf3293795e32ee3e": 1797874051.1475606,
   "9255bfd06805bf08": 1797876237.2389853,
   "64d414930d763f8a": 1797876237.4638562,
   "4cb24d3ee3e6270c": 1797876238.6185431,
@@ -689,7 +685,9 @@
   "bbb33e51a6bbcd9d": 1798475858.675155,
   "e97b53c238db02b3": 1798475859.6650314,
   "39f8b3535c1ff105": 1798475864.56492,
-  "477320acd0d0973c": 1798475868.1429288
+  "477320acd0d0973c": 1798475868.1429288,
+  "88416fbd0fe05ca2": 1798479215.3982337,
+  "760704ed1373a854": 1798479225.4624937
  },
  "posts": [
   {
@@ -3847,6 +3845,13 @@
    "title": "Govt blocks 674 fraudulent loan apps, 3,207 listed in RBI directory",
    "headline": "Government blocks hundreds of illegal digital lending applications",
    "file": "20261228-220759-477320.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798479231.579964,
+   "title": "Bengaluru-based defence tech startup UNMANND raises $5 million",
+   "headline": "Defence tech startup UNMANND raises five million dollars",
+   "file": "20261228-230351-760704.jpg",
    "status": "dry-run"
   }
  ]
