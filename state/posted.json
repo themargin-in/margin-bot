@@ -1,9 +1,5 @@
 {
  "seen": {
-  "603911206f3b1784": 1797842766.3235984,
-  "c5d1f650c3a5fc88": 1797842756.696348,
-  "3923284422160a05": 1797842759.1074796,
-  "513281a270380705": 1797842765.1517725,
   "d9de3f2efd1ddb98": 1797846217.5080948,
   "023bd1506159ee40": 1797846217.872766,
   "429b6f7f46eed282": 1797846217.9439156,
@@ -682,7 +678,21 @@
   "51b27029f16c55ec": 1798445883.172245,
   "49fbd2de819da3f3": 1798445885.5226195,
   "2354af5c99c8140a": 1798445886.4364195,
-  "6b06951e398b66de": 1798445889.684542
+  "6b06951e398b66de": 1798445889.684542,
+  "59cdad58bef01fcc": 1798450221.488807,
+  "e40a53974b50d9a7": 1798450221.5268438,
+  "b085150f1ecb5d98": 1798450221.5652587,
+  "1af80099be7d4b13": 1798450221.630416,
+  "d53a4f140af2665c": 1798450221.80773,
+  "44375a78993ff3ea": 1798450221.8856344,
+  "2ee6fb4c1b1e3ebe": 1798450221.9278142,
+  "94c309c3bfd213f7": 1798450222.20411,
+  "c968c9de03c8ccc9": 1798450222.4871902,
+  "fcc07ec57fe0e9a4": 1798450224.2916913,
+  "401766a96d6c998d": 1798450226.9344425,
+  "2e8a2430189cab06": 1798450227.008887,
+  "6e12357a834e3006": 1798450227.2076366,
+  "4365d2a0fe22afc9": 1798450228.6231463
  },
  "posts": [
   {
@@ -3784,6 +3794,13 @@
    "title": "UNMANND Raises $5 Mn In seed Round Led By Accel, Speciale Invest",
    "headline": "Agritech startup UNMANND secures seed funding from Accel and Speciale Invest",
    "file": "20261228-134811-6b0695.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798450230.4945462,
+   "title": "RBI Digital Banking Fraud Rules From January 1, 2027: Zero Liability and Compensation Cap Announced",
+   "headline": "RBI announces zero liability rules for digital banking fraud",
+   "file": "20261228-150030-4365d2.jpg",
    "status": "dry-run"
   }
  ]
