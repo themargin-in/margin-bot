@@ -1,13 +1,5 @@
 {
  "seen": {
-  "34043496d5416cb0": 1797870697.755645,
-  "7620ff49ff5176bd": 1797870697.773877,
-  "71dec7dbb36d62b8": 1797870697.8643978,
-  "cc471693374a315d": 1797870698.4667501,
-  "aa4b30c3bd4e52a5": 1797870698.9570396,
-  "bbe88d8e91927531": 1797870705.2804515,
-  "35cc915b76a1c1e0": 1797870706.6774967,
-  "cf9d96716e120ace": 1797870708.051084,
   "2ea1b797828e143b": 1797874043.7915282,
   "23b6af4047cf4d94": 1797874043.828429,
   "a0278577c786f666": 1797874045.0296326,
@@ -692,7 +684,12 @@
   "236076d44b213acb": 1798472165.5144308,
   "8bc545818527055c": 1798472166.5807557,
   "66a028bffb096ba5": 1798472168.0782757,
-  "af49b91ad8dca0a2": 1798472169.457991
+  "af49b91ad8dca0a2": 1798472169.457991,
+  "86d6c765f9e710cb": 1798475858.6161442,
+  "bbb33e51a6bbcd9d": 1798475858.675155,
+  "e97b53c238db02b3": 1798475859.6650314,
+  "39f8b3535c1ff105": 1798475864.56492,
+  "477320acd0d0973c": 1798475868.1429288
  },
  "posts": [
   {
@@ -3843,6 +3840,13 @@
    "title": "RBI Engaging With Global Central Banks on Digital Rupee Settlements",
    "headline": "RBI explores cross-border digital rupee settlements with global central banks",
    "file": "20261228-210618-af49b9.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798475879.6122768,
+   "title": "Govt blocks 674 fraudulent loan apps, 3,207 listed in RBI directory",
+   "headline": "Government blocks hundreds of illegal digital lending applications",
+   "file": "20261228-220759-477320.jpg",
    "status": "dry-run"
   }
  ]
