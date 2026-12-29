@@ -1,8 +1,5 @@
 {
  "seen": {
-  "97e7447a62ff912a": 1797921427.6869776,
-  "6d8d9f9844761a62": 1797921428.315232,
-  "993654bf88dc960f": 1797921433.0810232,
   "0998b0474513ecc5": 1797926030.3871784,
   "549fb76380c19f43": 1797926030.650436,
   "f633f1b9a2baca5d": 1797926032.6610134,
@@ -666,7 +663,14 @@
   "9a4f2d8afcd64bce": 1798518540.4203668,
   "7bd30ecdc9339006": 1798524348.0842526,
   "66a7e29ad182c251": 1798524348.5983706,
-  "b99e226937559f39": 1798524350.109175
+  "b99e226937559f39": 1798524350.109175,
+  "8e60cd32d09760af": 1798530307.3490393,
+  "d2fa94b2b4bd5be2": 1798530307.9383743,
+  "bd1a3f2bfe72468d": 1798530308.926183,
+  "83ba3380faf14fa5": 1798530310.0123413,
+  "865319f6a085c9c8": 1798530311.5524652,
+  "f6350fc554f775ee": 1798530311.7427905,
+  "36231ed94a32e493": 1798530312.1361654
  },
  "posts": [
   {
@@ -3859,6 +3863,13 @@
    "title": "Pharma Stocks Rally Over 35% in 2026; Outperform Nifty as Divi's Labs, Laurus Labs and Gland Pharma Lead Gains",
    "headline": "Indian pharma stocks surge over thirty percent in twenty twenty six",
    "file": "20261229-113551-b99e22.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798530313.4178724,
+   "title": "Indian Stock Market Today: Sensex Sheds 543 Points",
+   "headline": "Sensex drops 543 points in Indian stock market trade",
+   "file": "20261229-131513-36231e.jpg",
    "status": "dry-run"
   }
  ]
