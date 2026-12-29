@@ -1,19 +1,5 @@
 {
  "seen": {
-  "87ebf729a0dbc95c": 1797914269.1376562,
-  "697366b9b5437fea": 1797914269.209358,
-  "ec34851614f892f2": 1797914271.0810783,
-  "f6350fc554f775ee": 1797914271.1652985,
-  "e8e1c5ba6461716a": 1797914271.3592153,
-  "89d9495ff257a02e": 1797914271.8073766,
-  "300476e76baf4bbd": 1797914272.5690084,
-  "ab9ab8a6028f8910": 1797917780.8265526,
-  "fef69dbff608a286": 1797917780.8710554,
-  "3d926f7017c4b1ea": 1797917784.3356664,
-  "13fa59fb4051fa50": 1797917784.5179002,
-  "bbc28bfd6a0775e2": 1797917785.0857344,
-  "21e77da6a0672d2e": 1797917786.5487454,
-  "215450811c5e0513": 1797917787.3441305,
   "97e7447a62ff912a": 1797921427.6869776,
   "6d8d9f9844761a62": 1797921428.315232,
   "993654bf88dc960f": 1797921433.0810232,
@@ -677,7 +663,10 @@
   "ea659e597f288d7f": 1798518537.8720791,
   "b4019f36443657a4": 1798518538.0546145,
   "f9d1f1e3afb4ca5d": 1798518540.1909652,
-  "9a4f2d8afcd64bce": 1798518540.4203668
+  "9a4f2d8afcd64bce": 1798518540.4203668,
+  "7bd30ecdc9339006": 1798524348.0842526,
+  "66a7e29ad182c251": 1798524348.5983706,
+  "b99e226937559f39": 1798524350.109175
  },
  "posts": [
   {
@@ -3863,6 +3852,13 @@
    "title": "RBI flags rising cyber threat from frontier AI, warns quantum computing could crack financial safeguards",
    "headline": "RBI warns frontier AI and quantum computing pose cyber threats",
    "file": "20261229-095901-9a4f2d.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798524351.980182,
+   "title": "Pharma Stocks Rally Over 35% in 2026; Outperform Nifty as Divi's Labs, Laurus Labs and Gland Pharma Lead Gains",
+   "headline": "Indian pharma stocks surge over thirty percent in twenty twenty six",
+   "file": "20261229-113551-b99e22.jpg",
    "status": "dry-run"
   }
  ]
