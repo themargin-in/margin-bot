@@ -1,12 +1,5 @@
 {
  "seen": {
-  "b157ecef7361e4e0": 1797935664.6122754,
-  "5c05d88e0715b860": 1797935664.7751818,
-  "7c0a961d1a585f83": 1797935665.846545,
-  "cef0e3a0a9379f58": 1797935669.268279,
-  "b8439f1cda7426f8": 1797935671.1598463,
-  "40b7673234d03616": 1797935671.1954274,
-  "2a60de3dd1a216d6": 1797935672.7899213,
   "39cea0450cce50b1": 1797938912.9082885,
   "ccd5fe7c112442e0": 1797938912.9663007,
   "98d071655812ade2": 1797938913.0241418,
@@ -666,7 +659,11 @@
   "edb3e1aa4bf2dcd2": 1798537240.271161,
   "554eff857e41398d": 1798537242.009987,
   "d223919f771bc159": 1798537242.3166919,
-  "20bfb60055fbc5d2": 1798537245.6142716
+  "20bfb60055fbc5d2": 1798537245.6142716,
+  "0edef1ece2975a08": 1798540704.676076,
+  "bdd5a3ab5072c582": 1798540705.437287,
+  "c3c7bf09f4a6ff51": 1798540705.5592287,
+  "816903c951d2dab7": 1798540712.865108
  },
  "posts": [
   {
@@ -3880,6 +3877,13 @@
    "title": "Emami shares rally 9% on heavy volumes, hit a four-week high; what's driving the FMCG stock higher?",
    "headline": "Emami shares jump 9% on heavy trading volume",
    "file": "20261229-151046-20bfb6.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798540714.610233,
+   "title": "India stocks lower at close of trade; Nifty 50 down 0.67%",
+   "headline": "Indian stock markets close lower with Nifty 50 declining",
+   "file": "20261229-160834-816903.jpg",
    "status": "dry-run"
   }
  ]
