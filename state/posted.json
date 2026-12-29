@@ -1,8 +1,5 @@
 {
  "seen": {
-  "a2b362b68e834c0a": 1797962542.562927,
-  "9699987b2ced4653": 1797962544.1528883,
-  "8ac380d6afc3dbf7": 1797962544.8240116,
   "49dd7b49a70a185e": 1797967304.4259386,
   "e66c952316615c46": 1797967310.1598594,
   "9d223380fff01edf": 1797967311.153014,
@@ -647,7 +644,12 @@
   "f1338d72e4ea69b6": 1798565506.0577288,
   "3428d42f6ba8b959": 1798565507.0290594,
   "ca0fcce1da350f98": 1798565509.5616975,
-  "a0eecc071741ede2": 1798565510.3417842
+  "a0eecc071741ede2": 1798565510.3417842,
+  "0fa2c4c587ed3ae4": 1798569095.039183,
+  "96776373f05d8954": 1798569095.1619985,
+  "266a8e7a5cd147e2": 1798569095.404707,
+  "935b28bf1eb6b9f8": 1798569099.6201003,
+  "ad2984a5c7b895ec": 1798569100.5761786
  },
  "posts": [
   {
@@ -3917,6 +3919,13 @@
    "title": "Reliance's new strategy leader has 21 years of Army experience: Who is Colonel Ashutosh Sharma?",
    "headline": "Former Indian Army Colonel Ashutosh Sharma joins Reliance Industries",
    "file": "20261229-230151-a0eecc.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798569103.741523,
+   "title": "How Newtral Is Using AI To End Manufacturers’ Compliance Woes",
+   "headline": "Bengaluru startup Newtral automates enterprise compliance using artificial intelligence",
+   "file": "20261230-000143-ad2984.jpg",
    "status": "dry-run"
   }
  ]
