@@ -1,9 +1,5 @@
 {
  "seen": {
-  "6a1c7fda275a031a": 1798018656.8184729,
-  "154d072478717a8a": 1798018660.306733,
-  "75e4007a9b776b4c": 1798018661.2662735,
-  "5b0bbc4752c47163": 1798018662.0012422,
   "fcccb6fa94fc9179": 1798022148.6176906,
   "4d4ed1609441b41f": 1798022148.9161637,
   "9f767221a72f37c2": 1798022149.1288693,
@@ -663,7 +659,14 @@
   "b59472bab0095ace": 1798620117.832318,
   "31cdca532dc3f765": 1798620121.5273378,
   "baa7e7928d5446cc": 1798620121.5772119,
-  "3fd7006df78aedbd": 1798620131.9266522
+  "3fd7006df78aedbd": 1798620131.9266522,
+  "9c67848f37409312": 1798623498.007131,
+  "265595fada4a57cc": 1798623491.8257618,
+  "7c4750a93c429b1e": 1798623491.874115,
+  "3079c31f1683b4b9": 1798623491.9014838,
+  "dc7cf675d0c2425b": 1798623494.1042883,
+  "541261e308a0e3cc": 1798623496.6934392,
+  "1879c02f71cd7a2f": 1798623497.2843919
  },
  "posts": [
   {
@@ -3989,6 +3992,13 @@
    "title": "Volume shocker: Kaynes tanks 10% on trades of 4 mn shares; hits 3-year low",
    "headline": "Kaynes shares drop 10 percent on heavy trading volume",
    "file": "20261230-141213-3fd700.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798623503.924951,
+   "title": "one8 Enters Physical Retail With First Store at THE: KIT in Jaipur",
+   "headline": "Virat Kohli's one8 opens first physical retail store in Jaipur",
+   "file": "20261230-150823-9c6784.jpg",
    "status": "dry-run"
   }
  ]
