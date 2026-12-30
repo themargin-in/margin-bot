@@ -1,9 +1,5 @@
 {
  "seen": {
-  "e3b49f9982b82ff0": 1797996990.5398073,
-  "f193035ac680b2e3": 1797996992.6538978,
-  "26f1ec5b5b62e279": 1797996993.3766422,
-  "b7e728e10f99f698": 1797996994.3369122,
   "dd8726840c77e7d8": 1798000742.3771086,
   "3a4e262c9abda78a": 1798000745.005113,
   "0ff19c5bbb6c25f9": 1798004214.1356175,
@@ -647,7 +643,9 @@
   "18fe0d4007225e99": 1798598277.0271091,
   "14fd229ab9bd5413": 1798598277.904885,
   "7d6b2c2466abd62d": 1798598281.6209352,
-  "a002138602841847": 1798598283.6139758
+  "a002138602841847": 1798598283.6139758,
+  "4c7217dcc09bb519": 1798602058.791801,
+  "929fa906c262d94d": 1798602060.209196
  },
  "posts": [
   {
@@ -3931,6 +3929,13 @@
    "title": "Johnson & Johnson moves ahead with $5.5 billion talc settlement: What it means for cancer claimants | Explained",
    "headline": "Johnson and Johnson proceeds with massive talc cancer lawsuit settlement",
    "file": "20261230-071947-54a987.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798602062.1385896,
+   "title": "Dividend, stock split, rights issue record date today: Indian Oil, Hypersoft Technologies, Avio Smart Market - Details",
+   "headline": "Indian Oil, Hypersoft Technologies and Avio Smart Market Set Corporate Action Dates",
+   "file": "20261230-091101-929fa9.jpg",
    "status": "dry-run"
   }
  ]
