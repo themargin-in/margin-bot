@@ -1,7 +1,5 @@
 {
  "seen": {
-  "dd8726840c77e7d8": 1798000742.3771086,
-  "3a4e262c9abda78a": 1798000745.005113,
   "0ff19c5bbb6c25f9": 1798004214.1356175,
   "21b30aac0ee6a7a5": 1798007937.8298748,
   "350ad2478ed76515": 1798012393.5869603,
@@ -645,7 +643,11 @@
   "7d6b2c2466abd62d": 1798598281.6209352,
   "a002138602841847": 1798598283.6139758,
   "4c7217dcc09bb519": 1798602058.791801,
-  "929fa906c262d94d": 1798602060.209196
+  "929fa906c262d94d": 1798602060.209196,
+  "149be19d7e364a9b": 1798605743.4016201,
+  "c2d32b52893f979d": 1798605744.751213,
+  "acc5d71dd2cd464e": 1798605744.8735716,
+  "536869fbf9811cc9": 1798605750.491704
  },
  "posts": [
   {
@@ -3936,6 +3938,13 @@
    "title": "Dividend, stock split, rights issue record date today: Indian Oil, Hypersoft Technologies, Avio Smart Market - Details",
    "headline": "Indian Oil, Hypersoft Technologies and Avio Smart Market Set Corporate Action Dates",
    "file": "20261230-091101-929fa9.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798605751.7462504,
+   "title": "Sandisk shares have crashed 70% from their peak | Is it time to buy the dip?",
+   "headline": "Sandisk shares plunge 70% from peak amid falling memory prices",
+   "file": "20261230-101231-536869.jpg",
    "status": "dry-run"
   }
  ]
