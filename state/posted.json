@@ -1,6 +1,5 @@
 {
  "seen": {
-  "0ff19c5bbb6c25f9": 1798004214.1356175,
   "21b30aac0ee6a7a5": 1798007937.8298748,
   "350ad2478ed76515": 1798012393.5869603,
   "2c9b34a113801813": 1798012393.6727996,
@@ -647,7 +646,11 @@
   "149be19d7e364a9b": 1798605743.4016201,
   "c2d32b52893f979d": 1798605744.751213,
   "acc5d71dd2cd464e": 1798605744.8735716,
-  "536869fbf9811cc9": 1798605750.491704
+  "536869fbf9811cc9": 1798605750.491704,
+  "be1e975c87e9924e": 1798609263.4142613,
+  "f0500bf32e96bb97": 1798609264.2795918,
+  "f67693666a8cf43d": 1798609265.5509102,
+  "d318561e1ab69b1c": 1798609274.1047227
  },
  "posts": [
   {
@@ -3945,6 +3948,13 @@
    "title": "Sandisk shares have crashed 70% from their peak | Is it time to buy the dip?",
    "headline": "Sandisk shares plunge 70% from peak amid falling memory prices",
    "file": "20261230-101231-536869.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798609280.4483387,
+   "title": "Ashoka Buildcon rises 8% as JV bags ₹2,758 crore Jaipur Metro orders",
+   "headline": "Ashoka Buildcon shares rise after joint venture secures metro orders",
+   "file": "20261230-111120-d31856.jpg",
    "status": "dry-run"
   }
  ]
