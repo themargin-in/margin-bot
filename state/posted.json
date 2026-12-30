@@ -1,6 +1,5 @@
 {
  "seen": {
-  "21b30aac0ee6a7a5": 1798007937.8298748,
   "350ad2478ed76515": 1798012393.5869603,
   "2c9b34a113801813": 1798012393.6727996,
   "a841eda3b51ac172": 1798012394.695421,
@@ -650,7 +649,16 @@
   "be1e975c87e9924e": 1798609263.4142613,
   "f0500bf32e96bb97": 1798609264.2795918,
   "f67693666a8cf43d": 1798609265.5509102,
-  "d318561e1ab69b1c": 1798609274.1047227
+  "d318561e1ab69b1c": 1798609274.1047227,
+  "3f7e846c82f54333": 1798612941.7874675,
+  "1b3533245fc58a61": 1798612941.9172885,
+  "c8c9af1555e4a5f4": 1798612942.2480335,
+  "b7741dbeb18fae61": 1798612942.569578,
+  "744558ae8168f37c": 1798612942.620815,
+  "1fcb0ef6196e3b4c": 1798612943.4274924,
+  "657b1d233e3ee561": 1798612943.5048673,
+  "0cefcb59db5bd8c3": 1798612945.1323338,
+  "1c2b3a6e7d46b3c1": 1798612946.3934848
  },
  "posts": [
   {
@@ -3955,6 +3963,13 @@
    "title": "Ashoka Buildcon rises 8% as JV bags ₹2,758 crore Jaipur Metro orders",
    "headline": "Ashoka Buildcon shares rise after joint venture secures metro orders",
    "file": "20261230-111120-d31856.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798612947.862004,
+   "title": "Nifty eyes 30,000; Sensex may cross 1,00,000 milestone in 2027: Analysts",
+   "headline": "Analysts project Nifty to reach 30,000 and Sensex 1,00,000 in 2027",
+   "file": "20261230-121227-1c2b3a.jpg",
    "status": "dry-run"
   }
  ]
