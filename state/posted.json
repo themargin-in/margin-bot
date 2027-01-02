@@ -1,15 +1,5 @@
 {
  "seen": {
-  "d72fb020cf3ce14b": 1798248749.9048579,
-  "8b02a272dc0eb8c0": 1798248750.0715551,
-  "91a76f7af05fc828": 1798248750.1268709,
-  "cbe60b2213a56112": 1798248750.2295902,
-  "a84422d5503d139e": 1798248750.3717177,
-  "96316b41cfca972f": 1798248750.660434,
-  "f4e629b027ab2d25": 1798248750.6615283,
-  "809ccc1fb9d73c62": 1798248752.790184,
-  "7cd6b2b6c14e424e": 1798252345.971213,
-  "ad537fb629163f56": 1798252346.7616844,
   "ec225a064d8a8ccf": 1798255783.7961493,
   "0d4523a9311e0eed": 1798255784.9715636,
   "9c38442b1d01fd1a": 1798255788.215012,
@@ -536,7 +526,10 @@
   "ef17eb7ccfba0c4a": 1798826051.546179,
   "978d35e1f6a039ec": 1798826053.5294316,
   "4734f50be1a3e0d5": 1798826054.434495,
-  "419015cbdd0673b3": 1798826055.107888
+  "419015cbdd0673b3": 1798826055.107888,
+  "d032d81866d17667": 1798859103.108745,
+  "df148208ce36a539": 1798859103.1920674,
+  "0a4250a3799df636": 1798859104.2158577
  },
  "posts": [
   {
@@ -3925,6 +3918,13 @@
    "title": "{Funding Alert} ProcMart Secures Rs 5.3 Mn Funding from Existing Investors",
    "headline": "ProcMart secures funding from existing investors",
    "file": "20270101-232416-419015.jpg",
+   "status": "dry-run"
+  },
+  {
+   "ts": 1798859105.7464864,
+   "title": "FSSAI raids on 8.25 lakh food units, seizes Rs 647 cr stocks, suspends 4,497 licences in 2026",
+   "headline": "FSSAI raids over 8 lakh food units and suspends thousands of licences",
+   "file": "20270102-083505-0a4250.jpg",
    "status": "dry-run"
   }
  ]
